@@ -115,13 +115,13 @@ body.ready .tag{opacity:1;transform:none}
 
 /* rooms */
 .stay{background:var(--stone)}
-.rooms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:36px}
+.rooms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:36px}
 .room img{aspect-ratio:3/2;width:100%;height:auto;object-fit:cover}
 .room h3{margin-top:22px}
 .rimg{display:block;overflow:hidden}.rimg img{transition:transform 1s cubic-bezier(.2,.8,.2,1)}.rimg:hover img{transform:scale(1.03)}
 .tlink{margin-left:18px;color:var(--olive);font-weight:500;text-underline-offset:4px}
 .room ul{padding-left:18px;margin:0 0 20px;color:var(--mute)}
-@media(max-width:760px){.rooms{grid-template-columns:1fr}}
+@media(max-width:1000px){.rooms{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:640px){.rooms{grid-template-columns:1fr}}
 
 /* offers */
 .offers .wrap{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,2fr);gap:clamp(24px,4vw,64px)}
@@ -314,10 +314,10 @@ a.ftv:hover{color:#fff}
 </div></section>
 
 <section class="band stay" id="stay"><div class="wrap">
-  <h2>Two ways to stay in the fields</h2>
+  <h2>Three ways to stay in the fields</h2>
   <p class="lede">Each bungalow is an antique wooden house with its own terrace. Rates depend on your dates, so we answer every request personally.</p>
   <div class="rooms" id="rooms"></div>
-  <p class="note" style="margin-top:18px">Capacity, bed set-up and breakfast to confirm with the owner.</p>
+  <p class="note" style="margin-top:18px">Room sizes, beds and capacity as listed on Expedia and Hotels.com, December 2026.</p>
 </div></section>
 
 <section class="exp" id="experiences" aria-roledescription="carousel" aria-label="Life at Hati Padi" tabindex="-1">
@@ -342,7 +342,7 @@ a.ftv:hover{color:#fff}
 <section class="xs" id="things" aria-label="Things to do">
   <p class="xs-k">At Hati Padi and around</p>
   <h2 class="xs-h">Slow days, <em>a few good things to do.</em></h2>
-  <div class="xr" id="xr"><article class="xc on" tabindex="0"><img src="images/offer-pickup.jpg" alt="Infinity pool over green paddies" loading="lazy"><span class="xc-tag"><i></i>On site</span><div class="xc-c"><h3>INFINITY POOL</h3><div class="xc-d"><div><p class="xc-t">Swim with the rice fields</p><p>An infinity pool that looks straight over the paddies. Best at sunrise, and again in the last light before dinner.</p><small>Open daily · hours to confirm</small><a class="btn" href="https://wa.me/6285238424055">Ask on WhatsApp <span aria-hidden="true">→</span></a></div></div></div></article><article class="xc" tabindex="0"><img src="images/offer-golden.jpg" alt="Massage table set with towels and flowers" loading="lazy"><span class="xc-tag"><i></i>On site</span><div class="xc-c"><h3>MASSAGE</h3><div class="xc-d"><div><p class="xc-t">Balinese massage</p><p>Book a treatment at the front desk and take it slowly, after a day out or a long flight in.</p><small>Ask us for treatments and times</small><a class="btn" href="https://wa.me/6285238424055">Ask on WhatsApp <span aria-hidden="true">→</span></a></div></div></div></article><article class="xc" tabindex="0"><img src="images/loc.jpg" alt="Dinner table set at dusk" loading="lazy"><span class="xc-tag"><i></i>On site</span><div class="xc-c"><h3>KITCHEN</h3><div class="xc-d"><div><p class="xc-t">Dinner from our kitchen</p><p>Indonesian and Balinese plates cooked in-house, served at the table or brought to your terrace.</p><small>Room service available</small><a class="btn" href="https://wa.me/6285238424055">Ask on WhatsApp <span aria-hidden="true">→</span></a></div></div></div></article><article class="xc" tabindex="0"><img src="images/exp-library.jpg" alt="Guest reading a book beside the pool" loading="lazy"><span class="xc-tag"><i></i>On site</span><div class="xc-c"><h3>LIBRARY</h3><div class="xc-d"><div><p class="xc-t">Library and garden</p><p>Borrow a book from the library, then find a quiet chair in the garden or by the water.</p><small>Free for guests</small><a class="btn" href="https://wa.me/6285238424055">Ask on WhatsApp <span aria-hidden="true">→</span></a></div></div></div></article><article class="xc" tabindex="0"><img src="images/exp-walk.jpg" alt="Rice fields and a thatched roof under blue sky" loading="lazy"><span class="xc-tag"><i></i>Around Kelusa</span><div class="xc-c"><h3>PADDIES</h3><div class="xc-d"><div><p class="xc-t">Walk the paddies</p><p>Village paths and subak channels start right outside. Go early, while the mist is still on the fields.</p><small>Ask us for a route (to confirm)</small><a class="btn" href="https://wa.me/6285238424055">Ask on WhatsApp <span aria-hidden="true">→</span></a></div></div></div></article></div>
+  <div class="xr" id="xr"><article class="xc on" tabindex="0"><img src="images/offer-pickup.jpg" alt="Infinity pool over green paddies" loading="lazy"><span class="xc-tag"><i></i>On site</span><div class="xc-c"><h3>INFINITY POOL</h3><div class="xc-d"><div><p class="xc-t">Swim with the rice fields</p><p>An infinity pool that looks straight over the paddies. Best at sunrise, and again in the last light before dinner.</p><small>Outdoor pool, free for guests</small><a class="btn" href="https://wa.me/6285238424055">Ask on WhatsApp <span aria-hidden="true">→</span></a></div></div></div></article><article class="xc" tabindex="0"><img src="images/offer-golden.jpg" alt="Massage table set with towels and flowers" loading="lazy"><span class="xc-tag"><i></i>On site</span><div class="xc-c"><h3>MASSAGE</h3><div class="xc-d"><div><p class="xc-t">Balinese massage</p><p>Book a treatment at the front desk and take it slowly, after a day out or a long flight in.</p><small>Ask us for treatments and times</small><a class="btn" href="https://wa.me/6285238424055">Ask on WhatsApp <span aria-hidden="true">→</span></a></div></div></div></article><article class="xc" tabindex="0"><img src="images/loc.jpg" alt="Dinner table set at dusk" loading="lazy"><span class="xc-tag"><i></i>On site</span><div class="xc-c"><h3>KITCHEN</h3><div class="xc-d"><div><p class="xc-t">Dinner from our kitchen</p><p>Indonesian and Balinese plates cooked in-house, served at the table or brought to your terrace.</p><small>Room service available</small><a class="btn" href="https://wa.me/6285238424055">Ask on WhatsApp <span aria-hidden="true">→</span></a></div></div></div></article><article class="xc" tabindex="0"><img src="images/exp-library.jpg" alt="Guest reading a book beside the pool" loading="lazy"><span class="xc-tag"><i></i>On site</span><div class="xc-c"><h3>LIBRARY</h3><div class="xc-d"><div><p class="xc-t">Library and garden</p><p>Borrow a book from the library, then find a quiet chair in the garden or by the water.</p><small>Free for guests</small><a class="btn" href="https://wa.me/6285238424055">Ask on WhatsApp <span aria-hidden="true">→</span></a></div></div></div></article><article class="xc" tabindex="0"><img src="images/exp-walk.jpg" alt="Rice fields and a thatched roof under blue sky" loading="lazy"><span class="xc-tag"><i></i>Around Kelusa</span><div class="xc-c"><h3>PADDIES</h3><div class="xc-d"><div><p class="xc-t">Walk the paddies</p><p>Village paths and subak channels start right outside. Go early, while the mist is still on the fields.</p><small>Ask us for a route</small><a class="btn" href="https://wa.me/6285238424055">Ask on WhatsApp <span aria-hidden="true">→</span></a></div></div></div></article></div>
 </section>
 
 <section class="pband"><img src="images/loc.jpg" alt="Dinner table set at dusk" loading="lazy"><div class="band wrap"><h2>Golden hour, then dinner.</h2><p>Around five the light drops behind the palms and the paddies turn amber. Stay on for dinner from our own kitchen.</p></div></section>
@@ -377,7 +377,7 @@ a.ftv:hover{color:#fff}
       <label>Check-in<input type="date" id="ci"></label>
       <label>Check-out<input type="date" id="co"></label>
       <label>Guests<select id="gu"><option>1 adult</option><option selected>2 adults</option><option>2 adults + 1 child</option><option>2 adults + 2 children</option><option>3 adults</option><option>4 or more</option></select></label>
-      <label>Bungalow<select id="bu"><option>Rice field view bungalow</option><option>Family bungalow</option><option>Not sure yet</option></select></label>
+      <label>Room<select id="bu"><option>Bungalow</option><option>Family Bungalow</option><option>Double Room</option><option>Not sure yet</option></select></label>
       <label class="full">Your name<input id="nm" autocomplete="name" placeholder="Name"></label>
       <label class="full">Anything else<textarea id="nt" placeholder="Airport transfer, arrival time, an offer you saw…"></textarea></label>
       <div class="preview full" id="pv"></div>
@@ -452,12 +452,14 @@ go(0);
 
 // ---------- rooms ----------
 const rooms=[
- {name:'Rice field view bungalow',d:'A private antique wooden house facing the paddies, with a terrace for slow mornings.',f:['Rice field view terrace','Room service from the kitchen','Free WiFi'],
+ {name:'Bungalow',d:'An antique wooden house with a four-poster bed and its own terrace over the garden and fields.',f:['35 m² · sleeps 2','1 queen bed','Garden view, sitting area'],
   art:pic('room-bungalow','Canopy bed with white netting in a sunlit room',1),u:'room-bungalow.html'},
- {name:'Family bungalow',d:'More room for families or friends travelling together, close to the pool and garden.',f:['Space for a family (capacity to confirm)','Near the pool and garden','Babysitting with a surcharge'],
-  art:pic('room-family','Bright bedroom with two beds',1),u:'room-family.html'}
+ {name:'Family Bungalow',d:'The largest house on the property, with room for a family or two couples travelling together.',f:['100 m² · sleeps 4','2 queen beds','Garden view, separate sitting area'],
+  art:pic('room-family','Bright bedroom with two beds',1),u:'room-family.html'},
+ {name:'Double Room',d:'A simple, comfortable room for two, a few steps from the pool and garden.',f:['25 m² · sleeps 2','1 queen bed','Garden view'],
+  art:pic('offer-long','Room with wooden furniture and patterned tiles',1),u:'room-double.html'}
 ];
-$('rooms').innerHTML=rooms.map(r=>`<article class="room"><a href="${r.u}" class="rimg">${r.art}</a><h3>${r.name}</h3><p>${r.d}</p><ul>${r.f.map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn ghost" href="${r.u}">View bungalow</a> <a class="tlink" href="#book" data-room="${r.name}">Ask for dates</a></article>`).join('');
+$('rooms').innerHTML=rooms.map(r=>`<article class="room"><a href="${r.u}" class="rimg">${r.art}</a><h3>${r.name}</h3><p>${r.d}</p><ul>${r.f.map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn ghost" href="${r.u}">View room</a> <a class="tlink" href="#book" data-room="${r.name}">Ask for dates</a></article>`).join('');
 
 // ---------- offers (samples) ----------
 const offers=[
@@ -484,10 +486,11 @@ $('igrid').innerHTML=ig.map((s,i)=>`<a href="https://www.instagram.com/" aria-la
 
 // ---------- faq ----------
 const faq=[
- ['Check-in and check-out','Check-in from 14:00. Check-out by 11:00 (to confirm; ask us about a late check-out).'],
- ['Airport transfer','We can arrange a car from Ngurah Rai airport, about 90 minutes. Around IDR 425,000 per car each way (to confirm).'],
- ['Is it good for children?','Yes. Family bungalows are available and babysitting can be arranged for a surcharge.'],
- ['Parking and WiFi','Both free for guests.'],
+ ['Check-in and check-out','Check-in from 14:00 until midnight. Check-out before 12:00. Express check-in and check-out are available, and the minimum check-in age is 17.'],
+ ['Airport transfer','We can arrange a round-trip airport shuttle from Ngurah Rai for a surcharge. The drive takes about 75 to 90 minutes.'],
+ ['Is it good for children?','Yes. The Family Bungalow sleeps 4 with two queen beds, and babysitting can be arranged for a surcharge.'],
+ ['Parking and WiFi','Free self-parking and free WiFi in every room.'],
+ ['Breakfast','Cooked-to-order breakfast is available for a surcharge.'],
  ['Payment','Visa and Mastercard accepted.'],
  ['Pets','Sorry, pets are not allowed.']
 ];
@@ -502,7 +505,7 @@ $('ci').min=ymd(t);$('co').min=ymd(t);$('ci').value=ymd(a);$('co').value=ymd(b);
 const fmt=s=>s?parse(s).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}):'-';
 let offer='';
 const build=()=>{const n=$('ci').value&&$('co').value?Math.round((parse($('co').value)-parse($('ci').value))/864e5):0;
- const msg=`Hi Hati Padi, I'd like to ask about availability.\n\nCheck-in: ${fmt($('ci').value)}\nCheck-out: ${fmt($('co').value)}${n>0?` (${n} night${n>1?'s':''})`:''}\nGuests: ${$('gu').value}\nBungalow: ${$('bu').value}${offer?`\nOffer: ${offer}`:''}\nName: ${$('nm').value||'-'}${$('nt').value?`\nNotes: ${$('nt').value}`:''}`;
+ const msg=`Hi Hati Padi, I'd like to ask about availability.\n\nCheck-in: ${fmt($('ci').value)}\nCheck-out: ${fmt($('co').value)}${n>0?` (${n} night${n>1?'s':''})`:''}\nGuests: ${$('gu').value}\nRoom: ${$('bu').value}${offer?`\nOffer: ${offer}`:''}\nName: ${$('nm').value||'-'}${$('nt').value?`\nNotes: ${$('nt').value}`:''}`;
  $('pv').textContent=msg;$('go').href=`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`};
 ['ci','co','gu','bu','nm','nt'].forEach(id=>$(id).addEventListener('input',build));
 $('ci').addEventListener('change',()=>{if($('co').value<=$('ci').value){const d=parse($('ci').value);$('co').value=ymd(new Date(d.getFullYear(),d.getMonth(),d.getDate()+2))}build()});
@@ -552,7 +555,7 @@ const places=[
  {k:'camp',n:'Campuhan Ridge Walk',t:'~20 min',side:'l',cam:[634,302,170],html:`<p>An easy paved path along a grassy ridge between two river valleys, right at the edge of Ubud.</p><ul><li>About 2 km, mostly flat</li><li>Best at sunrise or late afternoon light</li><li>Ends near rice-field cafés in Bangkiang Sidem</li></ul>`},
  {k:'pal',n:'Ubud Palace',t:'~20 min',side:'r',cam:[637,304,175],html:`<p>Puri Saren Agung, the royal palace in the centre of Ubud and the heart of its arts scene.</p><ul><li>Carved stone gates and courtyards</li><li>Evening Legong and Barong dance performances</li><li>Ubud Art Market right across the street</li></ul>`},
  {k:'mf',n:'Sacred Monkey Forest',t:'~25 min',side:'r',cam:[634,308,185],html:`<p>A temple forest sanctuary home to hundreds of long-tailed macaques, at the south end of Ubud.</p><ul><li>Moss-covered temples and giant banyan trees</li><li>A walkway across a jungle ravine</li><li>Keep sunglasses and snacks out of reach</li></ul>`},
- {k:'dps',n:'Ngurah Rai Airport',t:'~75–90 min',side:'r',cam:[505,300,1060],html:`<p>Bali's international airport in the south, about 45 km and 75 to 90 minutes from the paddies.</p><ul><li>We can arrange a car, about IDR 425,000 each way (to confirm)</li><li>Allow extra time in afternoon traffic</li><li>Share your flight time when you book</li></ul>`}
+ {k:'dps',n:'Ngurah Rai Airport',t:'~75–90 min',side:'r',cam:[505,300,1060],html:`<p>Bali's international airport in the south, about 45 km and 75 to 90 minutes from the paddies.</p><ul><li>We can arrange a round-trip airport shuttle (surcharge)</li><li>Allow extra time in afternoon traffic</li><li>Share your flight time when you book</li></ul>`}
 ];
 const ctx=[['Bali Sea',560,-40,1],['Indian Ocean',420,560,1],['Mount Batur',722,130,1],['Denpasar',604,436,1],['Kuta',552,480,1],['Singaraja',511,52,1],['Ubud',662,318],['Payangan',604,255]];
 $('steps').innerHTML=places.map((p,i)=>`<li data-i="${i}"><button type="button">${p.n}${i?`<em>${p.t}</em>`:''}</button><div class="sbody"><div>${p.html}</div></div></li>`).join('');

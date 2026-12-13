@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" href="/images/logo.jpg">
-<title>Rice field view bungalow · Hati Padi Cottages</title>
+<title>Bungalow · Hati Padi Cottages</title>
 <meta name="claude:search" content="Prototype one-page website for a small boutique stay of antique wooden bungalows in Balinese rice fields. A full-screen slider introduces staying, eating, swimming and unwinding; below are bungalows, special offers, guest reviews, location, an Instagram grid and a WhatsApp booking form. Soft greige and olive-gold palette from the logo, elegant serif headlines. Hotel landing page, villa website, direct-booking page.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Instrument+Sans:wght@400;500;600&family=Cormorant+Garamond:ital,wght@1,300;1,400&display=swap" rel="stylesheet">
@@ -115,11 +115,13 @@ body.ready .tag{opacity:1;transform:none}
 
 /* rooms */
 .stay{background:var(--stone)}
-.rooms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:36px}
+.rooms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:36px}
 .room img{aspect-ratio:3/2;width:100%;height:auto;object-fit:cover}
 .room h3{margin-top:22px}
+.rimg{display:block;overflow:hidden}.rimg img{transition:transform 1s cubic-bezier(.2,.8,.2,1)}.rimg:hover img{transform:scale(1.03)}
+.tlink{margin-left:18px;color:var(--olive);font-weight:500;text-underline-offset:4px}
 .room ul{padding-left:18px;margin:0 0 20px;color:var(--mute)}
-@media(max-width:760px){.rooms{grid-template-columns:1fr}}
+@media(max-width:1000px){.rooms{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:640px){.rooms{grid-template-columns:1fr}}
 
 /* offers */
 .offers .wrap{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,2fr);gap:clamp(24px,4vw,64px)}
@@ -134,26 +136,34 @@ body.ready .tag{opacity:1;transform:none}
 .offer .btn{align-self:flex-start;margin-top:auto}
 @media(max-width:860px){.offers .wrap{grid-template-columns:1fr}.oleft .arr{order:3}}
 
-/* reviews */
-.rev{background:var(--sage)}
-.rev h2{text-align:center}
-.rsum{display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:44px;text-align:center}
-.rgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,3vw,44px)}
-.gscore{font:56px/1 Marcellus,serif;color:var(--olive)}
-.gstars{color:#B8995A;letter-spacing:4px;font-size:18px}
-.gmeta{font-size:15px;color:var(--mute)}
-.rc{margin:0;padding:26px 0 0;border-top:1px solid var(--line)}
-.rhead{display:flex;align-items:center;gap:12px}
-.rav{width:40px;height:40px;border-radius:50%;background:var(--olive);color:#fff;display:grid;place-items:center;font:18px Marcellus,serif;flex:none}
-.rhead b{display:block;font-weight:600;font-size:15px;line-height:1.3}
-.rhead small{display:block;font-size:12.5px;color:var(--mute)}
-.glogo{width:18px;height:18px;margin-left:auto;flex:none}
-.stars{color:#B8995A;letter-spacing:3px;font-size:15px;margin:16px 0 10px}
-.stars span{color:#e2dbcd}
-.rc blockquote{margin:0;font-size:15.5px;line-height:1.65;color:var(--ink)}
-.rc figcaption{margin-top:12px;font-size:12px;color:var(--mute);opacity:.8}
-@media(max-width:960px){.rgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:520px){.rgrid{grid-template-columns:1fr}}
+/* things to do */
+.xs{max-width:1400px;margin:0 auto;padding:clamp(80px,9vw,130px) max(5vw,16px) clamp(64px,7vw,100px)}
+.xs-k{margin:0;font:500 12px "Instrument Sans",sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+.xs-h{margin:14px 0 0;font-size:clamp(34px,4.2vw,56px);color:var(--olive)}
+.xs-h em{font-family:"Cormorant Garamond",Marcellus,serif;font-style:italic;font-weight:300}
+.xr{display:flex;gap:12px;height:clamp(460px,44vw,620px);margin-top:clamp(32px,4vw,56px)}
+.xc{position:relative;flex:1 1 0;min-width:0;border-radius:20px;overflow:hidden;cursor:pointer;transition:flex-grow .8s cubic-bezier(.2,.8,.2,1);outline:none}
+.xc.on{flex-grow:2.4}
+.xc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.xc:hover img,.xc.on img{transform:scale(1.04)}
+.xc::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(36,26,16,.05) 35%,rgba(36,26,16,.85) 100%);transition:background .6s}
+.xc.on::after{background:linear-gradient(180deg,rgba(36,26,16,.1) 15%,rgba(36,26,16,.5) 55%,rgba(36,26,16,.9) 100%)}
+.xc::before{content:"";position:absolute;z-index:1;inset:0 0 auto 0;height:110px;background:linear-gradient(180deg,rgba(36,26,16,.4),transparent);pointer-events:none}
+.xc:focus-visible{box-shadow:0 0 0 3px #B8995A}
+.xc-tag{position:absolute;z-index:2;top:clamp(18px,2vw,26px);left:clamp(20px,2.2vw,34px);display:flex;align-items:center;gap:8px;font:500 11.5px "Instrument Sans",sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#fff;white-space:nowrap}
+.xc-tag i{width:6px;height:6px;border-radius:50%;background:#C9CF9A;box-shadow:0 0 0 3px rgba(201,207,154,.3)}
+.xc-c{position:absolute;z-index:2;left:clamp(20px,2.2vw,34px);right:clamp(20px,2.2vw,34px);bottom:clamp(22px,2.4vw,34px);color:#fff}
+.xc h3{margin:0;font:clamp(22px,2.3vw,36px)/1 Marcellus,serif;letter-spacing:.08em;color:#fff;white-space:nowrap}
+.xc-d{display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows .7s cubic-bezier(.2,.8,.2,1),opacity .4s}
+.xc-d>div{overflow:hidden;min-width:0}
+.xc.on .xc-d{grid-template-rows:1fr;opacity:1;transition:grid-template-rows .7s cubic-bezier(.2,.8,.2,1),opacity .5s .25s}
+.xc p.xc-t{margin:16px 0 0;font:italic 400 clamp(24px,2vw,30px)/1.2 "Cormorant Garamond",serif;color:#fff}
+.xc:not(.on) h3{font-size:clamp(17px,1.5vw,24px);letter-spacing:.12em}
+.xc h3{transition:font-size .6s}
+.xc p{margin:8px 0 0;max-width:42ch;font-size:15.5px;line-height:1.6;color:rgba(255,255,255,.88)}
+.xc small{display:block;margin-top:10px;font-size:13px;color:#E3D3B0}
+.xc .btn{margin-top:18px;background:#fff;color:var(--olive);min-height:44px;font-size:14.5px}
+@media(max-width:820px){.xr{flex-direction:column;height:auto;gap:10px}.xc{flex:none;height:96px;transition:height .7s cubic-bezier(.2,.8,.2,1)}.xc.on{height:470px}.xc h3{font-size:24px}}
 
 /* photo band */
 .pband{position:relative;min-height:clamp(380px,55vw,620px);display:grid;align-items:end;color:#fff;overflow:hidden}
@@ -316,18 +326,18 @@ nav ul a{opacity:.6}
   <ul id="navl"><li><a href="index.html#stay">Stay</a></li><li><a href="index.html#experiences">Experiences</a></li><li><a href="index.html#offers">Offers</a></li></ul>
 </nav>
 <main class="rp">
- <div class="rgal"><img src="images/room-bungalow.jpg" alt="Canopy bed with white netting in a sunlit wooden room"><img src="images/hero-stay.jpg" alt="Wooden bungalow interior with bed and terrace doors" loading="lazy"><img src="images/room-bath.jpg" alt="Bright bathroom with plants" loading="lazy"><img src="images/exp-walk.jpg" alt="Rice fields outside the bungalow" loading="lazy"><img src="images/ig3.jpg" alt="Floating breakfast in the pool" loading="lazy"></div>
+ <div class="rgal"><img src="images/room-bungalow.jpg" alt="Canopy bed with white netting in a sunlit wooden room"><img src="images/hero-stay.jpg" alt="Wooden bungalow interior with bed and terrace doors" loading="lazy"><img src="images/room-bath.jpg" alt="Bright bathroom with plants" loading="lazy"><img src="images/exp-walk.jpg" alt="Rice fields near the bungalows" loading="lazy"><img src="images/ig3.jpg" alt="Floating breakfast in the pool" loading="lazy"></div>
  <div class="rmain">
   <div>
-   <p class="crumb"><a href="index.html#stay">Stay</a> &nbsp;/&nbsp; Rice field view bungalow</p>
-   <h1>Rice field view bungalow</h1>
-   <dl class="facts"><div><dt>Guests</dt><dd>Up to 2</dd></div><div><dt>Bed</dt><dd>King or twin</dd></div><div><dt>View</dt><dd>Rice fields</dd></div><div><dt>Check-in</dt><dd>From 14:00</dd></div></dl>
-   <p class="rdesc">An antique wooden Indonesian house set on its own in the paddies, with a private terrace that looks straight across the rice fields. Mornings start slow here: breakfast on the terrace, the sound of water in the irrigation channels, and nothing to do until you decide otherwise.</p>
+   <p class="crumb"><a href="index.html#stay">Stay</a> &nbsp;/&nbsp; Bungalow</p>
+   <h1>Bungalow</h1>
+   <dl class="facts"><div><dt>Size</dt><dd>35 m²</dd></div><div><dt>Guests</dt><dd>Sleeps 2</dd></div><div><dt>Bed</dt><dd>1 queen bed</dd></div><div><dt>View</dt><dd>Garden</dd></div></dl>
+   <p class="rdesc">An antique wooden Indonesian house with a four-poster bed, a separate sitting area and its own terrace over the garden. Mornings start slow here: coffee on the terrace, the sound of water in the irrigation channels, and nothing to do until you decide otherwise.</p>
    <h2>Your stay includes</h2>
-   <ul class="ilist"><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l3.6 3.5L16 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Daily breakfast</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l3.6 3.5L16 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Private terrace facing the paddies</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l3.6 3.5L16 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Infinity pool and garden access</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l3.6 3.5L16 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Towels, soap and shampoo</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l3.6 3.5L16 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Free WiFi</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l3.6 3.5L16 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Free parking</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l3.6 3.5L16 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Room service from the kitchen<small>Meals charged separately</small></span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l3.6 3.5L16 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Library to borrow books</span></li></ul>
+   <ul class="ilist"><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l3.6 3.5L16 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Free WiFi in the room</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l3.6 3.5L16 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Free bottled water</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l3.6 3.5L16 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Separate sitting area</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l3.6 3.5L16 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Ceiling fan</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l3.6 3.5L16 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Bathroom with shower and bidet</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l3.6 3.5L16 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Daily housekeeping</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l3.6 3.5L16 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Outdoor pool, garden and library</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l3.6 3.5L16 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Free self-parking</span></li></ul>
    <h2>Not included</h2>
-   <ul class="ilist ex"><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Airport transfer<small>Arranged on request</small></span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Lunch, dinner and drinks</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Massage and treatments</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Day trips and drivers<small>Arranged on request</small></span></li></ul>
-   <p class="rnote">Check-in from 14:00, check-out by 11:00. No pets. Visa and Mastercard accepted. Capacity, beds and breakfast to confirm with the owner.</p>
+   <ul class="ilist ex"><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Breakfast<small>Cooked to order, surcharge</small></span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Airport shuttle<small>Round trip, surcharge</small></span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Massage and spa treatments</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Restaurant and bar</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Laundry and dry cleaning</span></li></ul>
+   <p class="rnote">Check-in from 14:00 until midnight, check-out before 12:00. Minimum check-in age 17. No pets. Visa and Mastercard accepted. Room details as listed on Expedia and Hotels.com.</p>
   </div>
   <aside class="rbook" id="book">
    <h2>Ask about your dates</h2>
@@ -336,7 +346,7 @@ nav ul a{opacity:.6}
     <label>Check-in<input type="date" id="ci"></label>
     <label>Check-out<input type="date" id="co"></label>
     <label>Guests<select id="gu"><option>1 adult</option><option selected>2 adults</option><option>2 adults + 1 child</option><option>2 adults + 2 children</option><option>3 adults</option><option>4 or more</option></select></label>
-    <label>Bungalow<select id="bu"><option selected>Rice field view bungalow</option><option>Family bungalow</option><option>Not sure yet</option></select></label>
+    <label>Room<select id="bu"><option selected>Bungalow</option><option>Family Bungalow</option><option>Double Room</option><option>Not sure yet</option></select></label>
     <label class="full">Your name<input id="nm" autocomplete="name" placeholder="Name"></label>
     <label class="full">Anything else<textarea id="nt" placeholder="Arrival time, airport transfer…"></textarea></label>
     <div class="preview full" id="pv"></div>
@@ -346,7 +356,7 @@ nav ul a{opacity:.6}
  </div>
  <section class="band others"><div class="wrap">
   <img src="images/room-family.jpg" alt="Bright bedroom with two beds" loading="lazy">
-  <div><p class="k">Also at Hati Padi</p><h2>Family bungalow</h2><p class="lede">More room for families or friends travelling together.</p><a class="btn ghost" href="room-family.html">View bungalow</a></div>
+  <div><p class="k">Also at Hati Padi</p><h2>Family Bungalow</h2><p class="lede">The largest house at Hati Padi, with two queen beds and a separate sitting area, made for families or two couples travelling together.</p><a class="btn ghost" href="room-family.html">View room</a></div>
  </div></section>
 </main>
 <footer class="ft" id="contact">
@@ -365,7 +375,7 @@ nav ul a{opacity:.6}
   <div class="ftbar"><span class="ftlogo"><img src="data:image/jpeg;base64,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" alt="Hati Padi"><span>Hati Padi<small>Cottages · Ubud</small></span></span><span class="ftcopy">© 2026 Hati Padi Cottages &nbsp;|&nbsp; Kelusa, Bali</span></div>
  </div>
 </footer>
-<div class="credit">Prototype · stock photography from Unsplash (free licence) until the owner sends real photos · reviews and Instagram connect live once deployed.</div>
+<div class="credit">Prototype · stock photography from Unsplash (free licence) until the owner sends real photos · Instagram connects live once deployed.</div>
 <a class="wa" href="https://wa.me/6285238424055" aria-label="Chat on WhatsApp"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg></a>
 <script>
 {const $=id=>document.getElementById(id),WA='6285238424055',pad=n=>String(n).padStart(2,'0');
@@ -375,7 +385,7 @@ const t=new Date(),a=new Date(t.getFullYear(),t.getMonth(),t.getDate()+14),b=new
 $('ci').min=ymd(t);$('co').min=ymd(t);$('ci').value=ymd(a);$('co').value=ymd(b);
 const fmt=s=>s?parse(s).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}):'-';
 const build=()=>{const n=$('ci').value&&$('co').value?Math.round((parse($('co').value)-parse($('ci').value))/864e5):0;
- const msg=`Hi Hati Padi, I'd like to ask about availability.\n\nCheck-in: ${fmt($('ci').value)}\nCheck-out: ${fmt($('co').value)}${n>0?` (${n} night${n>1?'s':''})`:''}\nGuests: ${$('gu').value}\nBungalow: ${$('bu').value}\nName: ${$('nm').value||'-'}${$('nt').value?`\nNotes: ${$('nt').value}`:''}`;
+ const msg=`Hi Hati Padi, I'd like to ask about availability.\n\nCheck-in: ${fmt($('ci').value)}\nCheck-out: ${fmt($('co').value)}${n>0?` (${n} night${n>1?'s':''})`:''}\nGuests: ${$('gu').value}\nRoom: ${$('bu').value}\nName: ${$('nm').value||'-'}${$('nt').value?`\nNotes: ${$('nt').value}`:''}`;
  $('pv').textContent=msg;$('go').href=`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`};
 ['ci','co','gu','bu','nm','nt'].forEach(id=>$(id).addEventListener('input',build));
 $('ci').addEventListener('change',()=>{if($('co').value<=$('ci').value){const d=parse($('ci').value);$('co').value=ymd(new Date(d.getFullYear(),d.getMonth(),d.getDate()+2))}build()});
