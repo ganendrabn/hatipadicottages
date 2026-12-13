@@ -11,8 +11,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Instrument+Sans:wght@400;500;600&family=Cormorant+Garamond:ital,wght@1,300;1,400&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;
---paper:#FFFFFF;--stone:#F5F3EF;--sage:#F5F3EF;--ink:#1E1E1E;--mute:#5f5d59;
---gold:#8C6D3A;--goldbtn:#1E1E1E;--goldsoft:#B8995A;--line:#e4dfd6}
+--paper:#FFFFFF;--stone:#F5F3EF;--sage:#F5F3EF;--ink:#3A2C20;--mute:#6E5A47;--olive:#4F5528;--olivesoft:#6B7340;
+--gold:#8C6D3A;--goldbtn:#3A2C20;--goldsoft:#B8995A;--line:#e4dfd6}
 
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
@@ -21,6 +21,7 @@ body{margin:0;background:var(--paper);color:var(--ink);font:16.5px/1.6 "Instrume
 h1,h2,h3{font-family:Marcellus,"Optima",Georgia,serif;font-weight:400;line-height:1.08;margin:0 0 .45em}
 h2{font-size:clamp(34px,4.4vw,52px)}
 h3{font-size:26px}
+h2,h3{color:var(--olive)}
 p{margin:0 0 1em;max-width:62ch}
 a{color:inherit}
 svg,img{max-width:100%;display:block}
@@ -52,7 +53,7 @@ nav ul a{text-decoration:none;color:var(--ink);opacity:.6;transition:opacity .3s
 #intro{position:fixed;inset:0;z-index:100;background:#fff;display:grid;place-items:center;transition:transform 1s cubic-bezier(.7,0,.2,1)}
 #intro .lg{display:grid;justify-items:center;gap:18px;opacity:0;transform:scale(.92);transition:opacity .9s ease,transform 1.4s cubic-bezier(.2,.7,.2,1)}
 #intro img{width:clamp(130px,16vw,190px);height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover}
-#intro span{font:15px "Instrument Sans",sans-serif;letter-spacing:.32em;text-transform:uppercase;color:#5f5d59}
+#intro span{font:15px "Instrument Sans",sans-serif;letter-spacing:.32em;text-transform:uppercase;color:var(--mute)}
 #intro.in .lg{opacity:1;transform:none}
 #intro.out{transform:translateY(-100%)}
 #intro.out .lg{opacity:0}
@@ -63,6 +64,12 @@ nav ul a{text-decoration:none;color:var(--ink);opacity:.6;transition:opacity .3s
 .zoom{position:absolute;inset:0;transform:scale(var(--z,1.12));transition:transform 2.2s cubic-bezier(.2,.7,.2,1)}
 body:not(.ready) .zoom{--z:1.2!important}
 .zoom img{width:100%;height:100%;object-fit:cover}
+.tag{position:absolute;left:0;right:0;bottom:clamp(40px,9vh,96px);z-index:3;text-align:center;color:#fff;padding:0 20px;opacity:0;transform:translateY(18px);transition:opacity 1.2s .5s,transform 1.2s .5s}
+body.ready .tag{opacity:1;transform:none}
+.tagk,.tagl{max-width:none;margin-inline:auto}
+.tagk{font:500 12px "Instrument Sans",sans-serif;letter-spacing:.34em;text-transform:uppercase;margin:0 0 14px;color:rgba(255,255,255,.88)}
+.tagl{font:clamp(48px,8.4vw,128px)/1 Marcellus,serif;margin:0;letter-spacing:-.01em;text-shadow:0 2px 30px rgba(0,0,0,.25)}
+.tagl em{font-family:"Cormorant Garamond",Marcellus,serif;font-style:italic;font-weight:300}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 /* experiences slider */
 .exp{position:relative;height:min(92svh,860px);min-height:560px;overflow:hidden;background:#2a2826;color:#fff;isolation:isolate}
@@ -85,7 +92,7 @@ body:not(.ready) .zoom{--z:1.2!important}
 .copy p{color:#efece4;max-width:44ch;margin:0 auto;min-height:3.2em}
 .copy .row{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
 .copy .btn.ghost{color:#fff}
-.copy .btn:not(.ghost){background:#fff;color:#1E1E1E}
+.copy .btn:not(.ghost){background:#fff;color:var(--ink)}
 .prog{display:flex;flex-direction:column;align-items:center;gap:10px;padding-top:18px}
 .bars{display:flex;gap:6px}
 .bars button{all:unset;cursor:pointer;width:clamp(48px,7vw,92px);height:16px;display:grid;align-items:center}
@@ -132,9 +139,19 @@ body:not(.ready) .zoom{--z:1.2!important}
 .rev h2{text-align:center}
 .rsum{display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:44px;text-align:center}
 .rgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,3vw,44px)}
-.rc .sk{height:11px;border-radius:6px;background:color-mix(in srgb,var(--ink) 14%,transparent);margin-bottom:12px}
-.rc b{display:block;margin-top:22px;font-weight:600;font-size:15px}
-.stars{color:var(--gold);letter-spacing:4px;font-size:15px;opacity:.5}
+.gscore{font:56px/1 Marcellus,serif;color:var(--olive)}
+.gstars{color:#B8995A;letter-spacing:4px;font-size:18px}
+.gmeta{font-size:15px;color:var(--mute)}
+.rc{margin:0;padding:26px 0 0;border-top:1px solid var(--line)}
+.rhead{display:flex;align-items:center;gap:12px}
+.rav{width:40px;height:40px;border-radius:50%;background:var(--olive);color:#fff;display:grid;place-items:center;font:18px Marcellus,serif;flex:none}
+.rhead b{display:block;font-weight:600;font-size:15px;line-height:1.3}
+.rhead small{display:block;font-size:12.5px;color:var(--mute)}
+.glogo{width:18px;height:18px;margin-left:auto;flex:none}
+.stars{color:#B8995A;letter-spacing:3px;font-size:15px;margin:16px 0 10px}
+.stars span{color:#e2dbcd}
+.rc blockquote{margin:0;font-size:15.5px;line-height:1.65;color:var(--ink)}
+.rc figcaption{margin-top:12px;font-size:12px;color:var(--mute);opacity:.8}
 @media(max-width:960px){.rgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.rgrid{grid-template-columns:1fr}}
 
@@ -214,12 +231,12 @@ form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 36px;ma
 label{display:grid;gap:4px;font:500 11.5px "Instrument Sans",sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--mute)}
 .full{grid-column:1/-1}
 input,select,textarea{font:17px "Instrument Sans",sans-serif;letter-spacing:0;text-transform:none;min-height:46px;padding:8px 0;border:0;border-bottom:1px solid #d9d3c8;border-radius:0;background:transparent;color:var(--ink);width:100%;transition:border-color .3s}
-input:focus,select:focus,textarea:focus{outline:0;border-bottom-color:#1E1E1E}
+input:focus,select:focus,textarea:focus{outline:0;border-bottom-color:var(--olive)}
 select{appearance:none;-webkit-appearance:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%231E1E1E' stroke-width='1.3'/%3E%3C/svg%3E") right 2px center no-repeat}
-::placeholder{color:#b3ada3}
+::placeholder{color:#b9ab98}
 textarea{min-height:46px;resize:vertical}
 .preview{font-size:14px;line-height:1.7;border-left:2px solid #6B7340;padding:2px 0 2px 16px;white-space:pre-wrap;color:var(--mute)}
-form .btn{background:#1E1E1E}
+form .btn{background:var(--olive)}
 @media(max-width:860px){.book .wrap{grid-template-columns:1fr}}
 @media(max-width:480px){form{grid-template-columns:1fr;gap:24px}}
 details{border-bottom:1px solid var(--line);padding:16px 0}
@@ -246,7 +263,7 @@ details p{margin:10px 0 0;color:var(--mute)}
 .ftv{display:block;color:rgba(233,228,218,.82);font-size:15.5px;line-height:1.75;text-decoration:none;margin:0}
 a.ftv:hover{color:#fff}
 .ftpill{display:inline-flex;align-items:center;min-height:56px;padding:0 34px;border:1px solid rgba(255,255,255,.75);border-radius:999px;color:#fff;text-decoration:none;font:500 12px "Instrument Sans",sans-serif;letter-spacing:.3em;text-transform:uppercase;transition:background .3s,color .3s}
-.ftpill:hover{background:#fff;color:#1E1E1E}
+.ftpill:hover{background:#fff;color:var(--olive)}
 .ftbar{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;padding-top:30px}
 .ftlogo{display:flex;align-items:center;gap:14px;font:20px Marcellus,serif;color:#fff;letter-spacing:.08em}
 .ftlogo img{width:48px;height:48px;border-radius:50%;opacity:.9}
@@ -255,7 +272,7 @@ a.ftv:hover{color:#fff}
 @media(max-width:860px){.ftcols{grid-template-columns:1fr 1fr}.ftcta{grid-column:1/-1}.ftintro{text-align:left}}
 @media(max-width:520px){.credit{padding-bottom:96px}.ftcols{grid-template-columns:1fr}.ftbig{font-size:clamp(56px,17vw,80px)}}
 
-.wa{position:fixed;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));z-index:30;width:60px;height:60px;border-radius:50%;background:#1E1E1E;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.wa{position:fixed;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));z-index:30;width:60px;height:60px;border-radius:50%;background:var(--olive);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
 .wa svg{width:30px;height:30px}
 </style>
 </head>
@@ -271,6 +288,7 @@ a.ftv:hover{color:#fff}
 
 <div class="cwrap"><header class="hero" id="top">
   <div class="frame" id="frame"><div class="zoom" id="zoom"><img src="images/hero-swim.jpg" alt="Private pool beside a white villa"></div>
+  <div class="tag"><p class="tagk">Hati Padi Cottages · Ubud, Bali</p><p class="tagl">Escape to the <em>paddies</em></p></div>
   <h1 class="vh">Hati Padi Cottages, antique wooden bungalows in the rice fields near Ubud</h1>
   </div>
 </header></div>
@@ -313,8 +331,9 @@ a.ftv:hover{color:#fff}
 
 <section class="band rev" id="reviews"><div class="wrap">
   <h2>What our guests say</h2>
-  <div class="rsum"><span class="ph">Live from Google Reviews once deployed</span></div>
+  <div class="rsum"><span class="gscore">4.7</span><span class="gstars" aria-hidden="true">★★★★★</span><span class="gmeta">274 reviews on Google</span></div>
   <div class="rgrid" id="rgrid"></div>
+  <p class="note" style="text-align:center;margin:36px auto 0">Mockup from current Google reviews (trimmed). Connects live to Google after launch.</p>
 </div></section>
 
 <section class="pband"><img src="images/loc.jpg" alt="Dinner table set at dusk" loading="lazy"><div class="band wrap"><h2>Golden hour, then dinner.</h2><p>Around five the light drops behind the palms and the paddies turn amber. Stay on for dinner from our own kitchen.</p></div></section>
@@ -447,7 +466,11 @@ rail.addEventListener('scroll',oupd,{passive:true});const railRO=new ResizeObser
 rail.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();ostep(1)}if(e.key==='ArrowLeft'){e.preventDefault();ostep(-1)}});
 
 // ---------- reviews (placeholders for live Google data) ----------
-$('rgrid').innerHTML=[0,1,2,3].map(i=>`<div class="rc">${[100,94,98,88,96,70-i*8].map(w=>`<div class="sk" style="width:${w}%"></div>`).join('')}<b>Guest name | Google Reviews | Month year</b><div class="stars" aria-hidden="true">★★★★★</div></div>`).join('');
+const RV=[['Kak Redza','Local Guide',5,'5 years ago','A very calming place to stay. If you are tired of the noise of the city, I really recommend staying here. At night especially, the atmosphere and the sounds of the night creatures lull you into a deeper sleep.'],
+ ['Ilfi Achmad Nugraha','Local Guide',5,'6 years ago','A very comfortable villa in the middle of the rice fields, with a peaceful atmosphere. The wooden concept makes you feel like you are living in a village in the old days. Very traditional, but never outdated.'],
+ ['Wita','Local Guide',4,'5 years ago','Countryside views that refresh the eyes, a pool, clean rooms with a unique, very Instagrammable design, soap, shampoo and towels provided, and some adorable cats.'],
+ ['Prabu Rachwandy','',5,'9 years ago','Very recommended place in Ubud. Highly recommended for newlyweds looking for a quiet atmosphere.']];
+$('rgrid').innerHTML=RV.map(r=>`<figure class="rc"><div class="rhead"><span class="rav">${r[0][0]}</span><span><b>${r[0]}</b><small>${r[1]?r[1]+' · ':''}${r[3]}</small></span><svg class="glogo" viewBox="0 0 24 24" aria-label="Google"><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.5a5.6 5.6 0 0 1-2.4 3.6v3h3.9c2.2-2.1 3.5-5.1 3.5-8.8Z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-2.9l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.1 0-5.8-2.1-6.7-5H1.3v3.1A12 12 0 0 0 12 24Z"/><path fill="#FBBC05" d="M5.3 14.3a7.2 7.2 0 0 1 0-4.6V6.6h-4a12 12 0 0 0 0 10.8l4-3.1Z"/><path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4A12 12 0 0 0 1.3 6.6l4 3.1c.9-2.9 3.6-4.9 6.7-4.9Z"/></svg></div><div class="stars" aria-label="${r[2]} out of 5">${'★'.repeat(r[2])}<span>${'★'.repeat(5-r[2])}</span></div><blockquote>${r[4]}</blockquote><figcaption>Translated from Indonesian by Google</figcaption></figure>`).join('').replace(/<figcaption>Translated from Indonesian by Google<\/figcaption><\/figure>$/,'<figcaption>Originally in English and Indonesian</figcaption></figure>');
 
 // ---------- location ----------
 
@@ -516,9 +539,9 @@ if(RM)zoom.style.transition='none';
 // ---------- location story ----------
 {
 const svg=$('svmap'),box=$('smap'),ov=$('ov'),routes=$('routes');
-const PT={"hp": [631.7, 276.7], "teg": [651.1, 271.5], "camp": [632.6, 324.3], "pal": [638.9, 327.2], "mf": [635.9, 336.1], "dps": [568.5, 507.9]};
+const PT={"hp": [631.3, 284.8], "teg": [651.1, 271.5], "camp": [632.6, 324.3], "pal": [638.9, 327.2], "mf": [635.9, 336.1], "dps": [568.5, 507.9]};
 const places=[
- {k:'hp',n:'Hati Padi Cottages',t:'Kelusa, Payangan',cam:[630,290,260],side:'l',html:`<p>Kelusa sits in the green hills of Payangan. Close enough for dinner in Ubud, far enough to hear only water moving between the terraces.</p><p><b>Jl. Raya Kelusa No. 18, Payangan, Gianyar, Bali 80572</b></p><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Hati+Padi+Cottages+Kelusa+Payangan+Bali">Open in Google Maps</a>`},
+ {k:'hp',n:'Hati Padi Cottages',t:'Kelusa, Payangan',cam:[631,296,260],side:'l',html:`<p>Kelusa sits in the green hills of Payangan. Close enough for dinner in Ubud, far enough to hear only water moving between the terraces.</p><p><b>Jl. Raya Kelusa No. 18, Payangan, Gianyar, Bali 80572</b></p><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Hati+Padi+Cottages+Kelusa+Payangan+Bali">Open in Google Maps</a>`},
  {k:'teg',n:'Tegallalang Rice Terrace',t:'~15 min',side:'r',cam:[644,280,150],html:`<p>Bali's most photographed rice terraces, carved into a steep valley and still watered by the centuries-old subak irrigation system.</p><ul><li>Go at sunrise, before the tour buses</li><li>Valley swings and walking trails between the paddies</li><li>Cafés along the ridge with terrace views</li></ul>`},
  {k:'camp',n:'Campuhan Ridge Walk',t:'~20 min',side:'l',cam:[634,302,170],html:`<p>An easy paved path along a grassy ridge between two river valleys, right at the edge of Ubud.</p><ul><li>About 2 km, mostly flat</li><li>Best at sunrise or late afternoon light</li><li>Ends near rice-field cafés in Bangkiang Sidem</li></ul>`},
  {k:'pal',n:'Ubud Palace',t:'~20 min',side:'r',cam:[637,304,175],html:`<p>Puri Saren Agung, the royal palace in the centre of Ubud and the heart of its arts scene.</p><ul><li>Carved stone gates and courtyards</li><li>Evening Legong and Barong dance performances</li><li>Ubud Art Market right across the street</li></ul>`},
