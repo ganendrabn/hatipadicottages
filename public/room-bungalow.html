@@ -282,10 +282,19 @@ a.ftv:hover{color:#fff}
 </style>
 <style>
 nav ul a{opacity:.6}
-.rp{padding-top:96px}
-.rgal{max-width:1400px;margin:0 auto;padding:0 max(5vw,16px);display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:repeat(2,clamp(160px,19vw,270px));gap:10px}
-.rgal img{width:100%;height:100%;object-fit:cover;border-radius:4px}
-.rgal img:first-child{grid-row:1/3}
+.rp{padding-top:0}
+.rhero{position:relative;height:100vh;height:100svh;min-height:520px;overflow:hidden;background:#141311}
+.rslides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.045);transition:opacity 1.2s ease,transform 7s ease}
+.rslides img.on{opacity:1;transform:scale(1)}
+.rhero::after{content:"";position:absolute;inset:auto 0 0 0;height:34%;background:linear-gradient(to top,rgba(20,19,17,.42),rgba(20,19,17,0));pointer-events:none}
+.rhctl{position:absolute;z-index:2;right:max(calc(5vw + 64px),96px);bottom:clamp(26px,3.4vw,40px);display:flex;align-items:center;gap:16px;color:#fff}
+.rhn{font:500 12px "Instrument Sans",sans-serif;letter-spacing:.2em;font-variant-numeric:tabular-nums;opacity:.9}
+.rhn b{font-weight:500}
+.rhbar{position:relative;width:clamp(70px,9vw,130px);height:1px;background:rgba(255,255,255,.35)}
+.rhbar i{position:absolute;left:0;top:0;height:100%;background:#fff;transition:width .8s cubic-bezier(.65,.05,.25,1)}
+.rhctl button{width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.55);background:rgba(255,255,255,.08);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff;display:grid;place-items:center;cursor:pointer;padding:0;transition:background .3s}
+.rhctl button:hover{background:rgba(255,255,255,.22)}
+.rhctl svg{width:18px;height:18px}
 .rmain{max-width:1400px;margin:0 auto;padding:clamp(40px,5vw,72px) max(5vw,16px) clamp(64px,8vw,110px);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(320px,1fr);gap:clamp(40px,7vw,110px);align-items:start}
 .crumb{font:500 11.5px "Instrument Sans",sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--mute);margin:0 0 18px}
 .crumb a{color:inherit;text-decoration:none}.crumb a:hover{color:var(--olive)}
@@ -308,15 +317,17 @@ nav ul a{opacity:.6}
 .rbook form{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 26px;margin-top:30px}
 .rbook .btn{background:var(--olive);width:100%}
 .others{background:var(--stone)}
-.others .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(28px,5vw,72px);align-items:center}
-.others img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:4px}
-.others p.k{font:500 11.5px "Instrument Sans",sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--mute);margin:0 0 12px}
-.pz{position:fixed;inset:0;z-index:90;overflow:hidden;background:#141311;pointer-events:none}
-.pz img{width:100%;height:100%;object-fit:cover}
-.pz{top:0;left:0;width:100vw;height:100vh;inset:auto}
-.pz.anim{transition:top .9s cubic-bezier(.65,.05,.25,1),left .9s cubic-bezier(.65,.05,.25,1),width .9s cubic-bezier(.65,.05,.25,1),height .9s cubic-bezier(.65,.05,.25,1),border-radius .9s,opacity .4s}
-@media(max-width:900px){.rmain{grid-template-columns:1fr}.rbook{position:static}.others .wrap{grid-template-columns:1fr}}
-@media(max-width:620px){.rgal{grid-template-columns:1fr 1fr;grid-template-rows:240px 140px 140px}.rgal img:first-child{grid-column:1/3;grid-row:auto}.rgal img:nth-child(n+4){display:none}.ilist{grid-template-columns:1fr}.rbook form{grid-template-columns:1fr}}
+.others .k{font:500 11.5px "Instrument Sans",sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--mute);margin:0 0 12px}
+.others h2{margin:0 0 clamp(28px,4vw,48px)}
+.ogrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.ocard img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px;display:block}
+.ocard h3{font-size:clamp(24px,2.4vw,32px);margin:22px 0 8px}
+.ocard p{margin:0 0 20px;color:var(--mute);max-width:46ch}
+.ocard .rimg{display:block;overflow:hidden;border-radius:4px}
+.ocard .rimg img{transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.ocard:hover .rimg img{transform:scale(1.03)}
+@media(max-width:900px){.rmain{grid-template-columns:1fr}.rbook{position:static}.ogrid{grid-template-columns:1fr}}
+@media(max-width:620px){.rhctl{right:auto;left:16px;bottom:30px}.rhctl button{width:40px;height:40px}.ilist{grid-template-columns:1fr}.rbook form{grid-template-columns:1fr}}
 </style>
 </head>
 <body class="ready rpage">
@@ -325,7 +336,10 @@ nav ul a{opacity:.6}
   <ul id="navl"><li><a href="index.html#stay">Stay</a></li><li><a href="index.html#experiences">Experiences</a></li><li><a href="index.html#offers">Offers</a></li></ul>
 </nav>
 <main class="rp">
- <div class="rgal"><img src="images/room-bungalow.jpg" alt="Canopy bed with white netting in a sunlit wooden room"><img src="images/hero-stay.jpg" alt="Wooden bungalow interior with bed and terrace doors" loading="lazy"><img src="images/room-bath.jpg" alt="Bright bathroom with plants" loading="lazy"><img src="images/exp-walk.jpg" alt="Rice fields near the bungalows" loading="lazy"><img src="images/ig3.jpg" alt="Floating breakfast in the pool" loading="lazy"></div>
+ <header class="rhero" aria-label="Photos">
+  <div class="rslides"><img src="images/room-bungalow.jpg" alt="Canopy bed with white netting in a sunlit wooden room" class="on"><img src="images/hero-stay.jpg" alt="Wooden bungalow interior with bed and terrace doors"><img src="images/room-bath.jpg" alt="Bright bathroom with plants"><img src="images/exp-walk.jpg" alt="Rice fields near the bungalows"><img src="images/ig3.jpg" alt="Floating breakfast in the pool"></div>
+  <div class="rhctl"><span class="rhn"><b id="hn">01</b> / 05</span><span class="rhbar"><i id="hb"></i></span><button type="button" id="hp" aria-label="Previous photo"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12 4.5 6.5 10 12 15.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button><button type="button" id="hx" aria-label="Next photo"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4.5 13.5 10 8 15.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button></div>
+ </header>
  <div class="rmain">
   <div>
    <p class="crumb"><a href="index.html#stay">Stay</a> &nbsp;/&nbsp; Bungalow</p>
@@ -345,7 +359,7 @@ nav ul a{opacity:.6}
     <label>Check-in<input type="date" id="ci"></label>
     <label>Check-out<input type="date" id="co"></label>
     <label>Guests<select id="gu"><option>1 adult</option><option selected>2 adults</option><option>2 adults + 1 child</option><option>2 adults + 2 children</option><option>3 adults</option><option>4 or more</option></select></label>
-    <label>Room<select id="bu"><option selected>Bungalow</option><option>Family Bungalow</option><option>Double Room</option><option>Not sure yet</option></select></label>
+    <label>Add an experience<select id="bu"><option>None for now</option><option>Balinese massage</option><option>Dinner by the pool</option><option>Massage + dinner package</option><option>Daily breakfast</option></select></label>
     <label class="full">Your name<input id="nm" autocomplete="name" placeholder="Name"></label>
     <label class="full">Anything else<textarea id="nt" placeholder="Arrival time, airport transfer…"></textarea></label>
     <div class="preview full" id="pv"></div>
@@ -354,8 +368,8 @@ nav ul a{opacity:.6}
   </aside>
  </div>
  <section class="band others"><div class="wrap">
-  <img src="images/room-family.jpg" alt="Bright bedroom with two beds" loading="lazy">
-  <div><p class="k">Also at Hati Padi</p><h2>Family Bungalow</h2><p class="lede">The largest house at Hati Padi, with two queen beds and a separate sitting area, made for families or two couples travelling together.</p><a class="btn ghost" href="room-family.html">View room</a></div>
+  <p class="k">Also at Hati Padi</p><h2>The other rooms</h2>
+  <div class="ogrid"><article class="ocard"><a class="rimg" href="room-family.html"><img src="images/room-family.jpg" alt="Bright bedroom with two beds" loading="lazy"></a><h3>Family Bungalow</h3><p>The largest house at Hati Padi, with two queen beds and a separate sitting area, made for families or two couples travelling together.</p><a class="btn ghost" href="room-family.html">View room</a></article><article class="ocard"><a class="rimg" href="room-double.html"><img src="images/offer-long.jpg" alt="Room with wooden furniture and patterned tiles" loading="lazy"></a><h3>Double Room</h3><p>A simple, comfortable room for two, a few steps from the pool and garden.</p><a class="btn ghost" href="room-double.html">View room</a></article></div>
  </div></section>
 </main>
 <footer class="ft" id="contact">
@@ -377,10 +391,25 @@ nav ul a{opacity:.6}
 <div class="credit">Prototype · stock photography from Unsplash (free licence) until the owner sends real photos · Instagram connects live once deployed.</div>
 <a class="wa" href="https://wa.me/6285238424055" aria-label="Chat on WhatsApp"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg></a>
 <script>
-{let z=null;try{z=sessionStorage.getItem('hpzoom');sessionStorage.removeItem('hpzoom')}catch(_){}
- if(z&&!matchMedia('(prefers-reduced-motion:reduce)').matches){const pz=document.createElement('div');pz.className='pz';pz.innerHTML='<img alt="">';pz.firstChild.src=z;document.body.appendChild(pz);
-  const tgt=document.querySelector('.rgal img');requestAnimationFrame(()=>requestAnimationFrame(()=>{const r=tgt.getBoundingClientRect();pz.classList.add('anim');
-   Object.assign(pz.style,{top:r.top+'px',left:r.left+'px',width:r.width+'px',height:r.height+'px',borderRadius:'4px'});setTimeout(()=>pz.style.opacity='0',900);setTimeout(()=>pz.remove(),1400)}))}}
+{const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;let z=null;try{z=sessionStorage.getItem('hpzoom');sessionStorage.removeItem('hpzoom')}catch(_){}
+ if(z&&!RM){const pz=document.createElement('div');pz.className='pz go';pz.style.cssText='visibility:visible;clip-path:none;transition:opacity .7s ease';pz.innerHTML='<img alt="">';pz.firstChild.src=z;document.body.appendChild(pz);
+  const h=document.querySelector('.rslides img');let d=0;const done=()=>{if(d++)return;pz.style.opacity='0';setTimeout(()=>pz.remove(),800)};
+  if(h.complete)requestAnimationFrame(()=>requestAnimationFrame(done));else{h.addEventListener('load',done);setTimeout(done,1600)}}
+ const s=[...document.querySelectorAll('.rslides img')],n=s.length,hn=document.getElementById('hn'),hb=document.getElementById('hb');let i=0,tm;
+ const go=j=>{s[i].classList.remove('on');i=(j+n)%n;s[i].classList.add('on');hn.textContent=String(i+1).padStart(2,'0');hb.style.width=((i+1)/n*100)+'%';clearInterval(tm);if(!RM)tm=setInterval(()=>go(i+1),6500)};
+ document.getElementById('hp').onclick=()=>go(i-1);document.getElementById('hx').onclick=()=>go(i+1);
+ let tx=null;const hero=document.querySelector('.rhero');hero.addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});
+ hero.addEventListener('touchend',e=>{if(tx===null)return;const dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>40)go(dx<0?i+1:i-1);tx=null});
+ hb.style.width=(1/n*100)+'%';tm=RM?0:setInterval(()=>go(i+1),6500);
+ const pz=document.createElement('div');pz.className='pz';pz.innerHTML='<img alt="">';document.body.appendChild(pz);
+ const ins=(r,rad)=>`inset(${r.top}px ${innerWidth-r.right}px ${innerHeight-r.bottom}px ${r.left}px round ${rad}px)`;
+ document.addEventListener('click',e=>{const a=e.target.closest('.ocard a');if(!a||e.metaKey||e.ctrlKey||e.shiftKey)return;const img=a.closest('.ocard').querySelector('img');
+  e.preventDefault();const href=a.getAttribute('href');if(RM){location.href=href;return}
+  pz.firstChild.src=img.currentSrc||img.src;pz.classList.remove('anim','go');pz.style.clipPath=ins(img.getBoundingClientRect(),4);pz.style.visibility='visible';
+  void pz.offsetWidth;pz.classList.add('anim','go');pz.style.clipPath='inset(0px 0px 0px 0px round 0px)';
+  try{sessionStorage.setItem('hpzoom',pz.firstChild.src)}catch(_){}
+  setTimeout(()=>{location.href=href},880)});
+ addEventListener('pageshow',e=>{if(e.persisted){pz.style.visibility='hidden';pz.classList.remove('anim','go')}})}
 {const $=id=>document.getElementById(id),WA='6285238424055',pad=n=>String(n).padStart(2,'0');
 const ymd=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
 const parse=s=>{const [Y,M,D]=s.split('-').map(Number);return new Date(Y,M-1,D)};
@@ -388,7 +417,7 @@ const t=new Date(),a=new Date(t.getFullYear(),t.getMonth(),t.getDate()+14),b=new
 $('ci').min=ymd(t);$('co').min=ymd(t);$('ci').value=ymd(a);$('co').value=ymd(b);
 const fmt=s=>s?parse(s).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}):'-';
 const build=()=>{const n=$('ci').value&&$('co').value?Math.round((parse($('co').value)-parse($('ci').value))/864e5):0;
- const msg=`Hi Hati Padi, I'd like to ask about availability.\n\nCheck-in: ${fmt($('ci').value)}\nCheck-out: ${fmt($('co').value)}${n>0?` (${n} night${n>1?'s':''})`:''}\nGuests: ${$('gu').value}\nRoom: ${$('bu').value}\nName: ${$('nm').value||'-'}${$('nt').value?`\nNotes: ${$('nt').value}`:''}`;
+ const msg=`Hi Hati Padi, I'd like to ask about availability.\n\nCheck-in: ${fmt($('ci').value)}\nCheck-out: ${fmt($('co').value)}${n>0?` (${n} night${n>1?'s':''})`:''}\nGuests: ${$('gu').value}\nRoom: Bungalow\nAdd-on: ${$('bu').value}\nName: ${$('nm').value||'-'}${$('nt').value?`\nNotes: ${$('nt').value}`:''}`;
  $('pv').textContent=msg;$('go').href=`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`};
 ['ci','co','gu','bu','nm','nt'].forEach(id=>$(id).addEventListener('input',build));
 $('ci').addEventListener('change',()=>{if($('co').value<=$('ci').value){const d=parse($('ci').value);$('co').value=ymd(new Date(d.getFullYear(),d.getMonth(),d.getDate()+2))}build()});
