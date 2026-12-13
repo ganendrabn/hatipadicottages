@@ -328,7 +328,7 @@ a.ftv:hover{color:#fff}
   <div class="oleft">
     <h2>Special invitations and offers</h2>
     <p class="lede">Stay a little longer, book a little more directly. Offers for guests who come straight to us.</p>
-    <span class="ph" style="align-self:flex-start">Sample offers, to replace with the owner's real ones</span>
+    <span class="ph" style="align-self:flex-start">Proposed offers, for the owner to confirm</span>
     <div class="arr"><button class="circ" id="op" aria-label="Previous offer">←</button><button class="circ" id="on" aria-label="Next offer">→</button></div>
   </div>
   <div class="orail" id="orail" tabindex="0" aria-label="Offers"></div>
@@ -459,12 +459,11 @@ $('rooms').innerHTML=rooms.map(r=>`<article class="room"><a href="${r.u}" class=
 
 // ---------- offers (samples) ----------
 const offers=[
- {t:'Stay longer, pay less',d:'Book four nights or more directly with us and ask about our long-stay rate.',a:pic('offer-long','Light living room with rattan details',1)},
- {t:'Airport pickup on us',d:'A direct-booking perk: we collect you from Ngurah Rai when you stay three nights or more.',a:pic('offer-pickup','Pool surrounded by tropical plants',1)},
- {t:'Golden hour for two',d:'Massage for two followed by dinner by the pool as the fields turn amber.',a:pic('offer-golden','Balinese oil massage',1)},
- {t:'Family days in the fields',d:'Family bungalow, babysitting on request and a slow pace for little ones.',a:pic('offer-family','Guest relaxing at the pool',1)},
+ {t:'Stay longer, slow down',d:'Four nights or more, booked direct: breakfast every morning and a late check-out on your last day.',a:pic('offer-long','Light living room with rattan details',1),u:'offer-long-stay.html'},
+ {t:'Golden hour for two',d:'Balinese massage for two, then dinner by the pool as the fields turn amber. Two nights or more.',a:pic('offer-golden','Balinese oil massage',1),u:'offer-golden-hour.html'},
+ {t:'Family days in the fields',d:'Family Bungalow for three nights or more, breakfast for four and a babysitting session for the grown-ups.',a:pic('offer-family','Guest relaxing at the pool',1),u:'offer-family.html'},
 ];
-$('orail').innerHTML=offers.map(o=>`<article class="offer"><h3>${o.t}</h3>${o.a}<p>${o.d}</p><a class="btn" href="#book" data-offer="${o.t}">View offer</a></article>`).join('');
+$('orail').innerHTML=offers.map(o=>`<article class="offer"><h3>${o.t}</h3><a href="${o.u}" class="rimg">${o.a}</a><p>${o.d}</p><a class="btn" href="${o.u}">View offer</a></article>`).join('');
 const rail=$('orail');
 const ostep=d=>rail.scrollBy({left:d*(rail.firstElementChild.offsetWidth+28),behavior:RM?'auto':'smooth'});
 $('op').onclick=()=>ostep(-1);$('on').onclick=()=>ostep(1);
@@ -540,8 +539,8 @@ $('rgrid').innerHTML=RV.map(r=>`<figure class="rc"><div class="rhead"><span clas
 // ---------- zoom-in to room page ----------
 {const pz=document.createElement('div');pz.className='pz';pz.innerHTML='<img alt="">';document.body.appendChild(pz);
  const ins=(r,rad)=>`inset(${r.top}px ${innerWidth-r.right}px ${innerHeight-r.bottom}px ${r.left}px round ${rad}px)`;
- document.addEventListener('click',e=>{const a=e.target.closest('a[href^="room-"]');if(!a||e.metaKey||e.ctrlKey||e.shiftKey)return;
-  const card=a.closest('.room'),img=card&&card.querySelector('img');if(!img)return;e.preventDefault();
+ document.addEventListener('click',e=>{const a=e.target.closest('a[href^="room-"],a[href^="offer-"]');if(!a||e.metaKey||e.ctrlKey||e.shiftKey)return;
+  const card=a.closest('.room,.offer'),img=card&&card.querySelector('img');if(!img)return;e.preventDefault();
   const href=a.getAttribute('href');if(RM){location.href=href;return}
   pz.firstChild.src=img.currentSrc||img.src;pz.classList.remove('anim','go');pz.style.clipPath=ins(img.getBoundingClientRect(),4);pz.style.visibility='visible';
   void pz.offsetWidth;pz.classList.add('anim','go');pz.style.clipPath='inset(0px 0px 0px 0px round 0px)';
