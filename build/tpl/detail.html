@@ -1,0 +1,82 @@
+{% extends "base.html" %}
+{% block main %}
+<main class="rp">
+ <header class="rhero" aria-label="{{ L.ui.photos }}">
+  <div class="rslides">{% for g in item.gallery %}<img src="{{ rel }}images/{{ g.f }}.jpg" alt="{{ g.alt }}"{{ ' class="on" fetchpriority="high"'|safe if loop.first else ' loading="lazy"'|safe }}>{% endfor %}</div>
+  <div class="rhctl"><span class="rhn"><b id="hn">01</b> / {{ '%02d' % item.gallery|length }}</span><span class="rhbar"><i id="hb"></i></span><button type="button" id="hp" aria-label="{{ L.ui.photo_prev }}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12 4.5 6.5 10 12 15.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button><button type="button" id="hx" aria-label="{{ L.ui.photo_next }}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4.5 13.5 10 8 15.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button></div>
+ </header>
+ <div class="rmain">
+  <article>
+   <div class="crumb"><a href="{{ hp }}#{{ 'stay' if kind=='room' else 'offers' }}">{{ U.crumb }}</a> &nbsp;/&nbsp; <span>{{ item.name }}</span></div>
+   <h1>{{ item.name }}</h1>
+   <dl class="facts">{% for f in item.facts %}<div><dt>{{ f[0] }}</dt><dd>{{ f[1] }}</dd></div>{% endfor %}</dl>
+   <p class="rdesc">{{ item.desc }}</p>
+   {% if kind=='offer' %}<p class="ptag">{{ U.tag }}</p>{% endif %}
+   <h2>{{ U.includes }}</h2>
+   <ul class="ilist">{% for a in item.inc %}<li>{{ check|safe }}<span>{{ a[0] }}{% if a[1] %}<small>{{ a[1] }}</small>{% endif %}</span></li>{% endfor %}</ul>
+   <h2>{{ U.excludes }}</h2>
+   <ul class="ilist ex">{% for a in item.exc %}<li>{{ dash|safe }}<span>{{ a[0] }}{% if a[1] %}<small>{{ a[1] }}</small>{% endif %}</span></li>{% endfor %}</ul>
+   {% if kind=='offer' %}<h2>{{ U.terms }}</h2>
+   <ul class="ilist terms">{% for t in item.terms %}<li>{{ dash|safe }}<span>{{ t }}</span></li>{% endfor %}</ul>{% endif %}
+   <p class="rnote">{{ U.policy }}</p>
+  </article>
+  <aside class="rbook" id="book">
+   <h2>{{ L.form.detail_h }}</h2>
+   <p class="lede">{{ L.form.detail_lede }}</p>
+   <form id="f">
+    <label>{{ L.form.ci }}<input type="date" id="ci"></label>
+    <label>{{ L.form.co }}<input type="date" id="co"></label>
+    <label>{{ L.form.guests }}<select id="gu">{% for g in L.form.gopts %}<option{{ ' selected' if loop.index0 == 1 else '' }}>{{ g }}</option>{% endfor %}</select></label>
+    {% if item.room_select %}<label>{{ L.form.room }}<select id="rm">{% for r in rooms %}<option>{{ r.name }}</option>{% endfor %}<option>{{ L.form.not_sure }}</option></select></label>
+    <label class="full">{{ L.form.addon }}<select id="bu">{% for a in item.addons %}<option>{{ a }}</option>{% endfor %}</select></label>
+    {% else %}<label>{{ L.form.addon }}<select id="bu">{% for a in item.addons %}<option>{{ a }}</option>{% endfor %}</select></label>{% endif %}
+    <label class="full">{{ L.form.name }}<input id="nm" autocomplete="name" placeholder="{{ L.form.name_ph }}"></label>
+    <label class="full">{{ L.form.notes }}<textarea id="nt" placeholder="{{ L.form.notes_ph }}"></textarea></label>
+    <div class="preview full" id="pv"></div>
+    <a class="btn full" id="go" href="https://wa.me/6285238424055" rel="noopener">{{ wasvg|safe }} {{ L.form.send }}</a>
+   </form>
+  </aside>
+ </div>
+ <section class="band others"><div class="wrap">
+  <p class="k">{{ U.also_k }}</p><h2>{{ U.also_h }}</h2>
+  <div class="ogrid">{% for o in others %}<article class="ocard"><a class="rimg" href="{{ o.link }}"><img src="{{ rel }}images/{{ o.img }}.jpg" alt="{{ o.alt }}" loading="lazy"></a><h3>{{ o.name }}</h3><p>{{ o.short }}</p><a class="btn ghost" href="{{ o.link }}">{{ L.ui.view_room if kind=='room' else L.ui.view_offer }}</a></article>{% endfor %}</div>
+ </div></section>
+</main>
+{% endblock %}
+{% block scripts %}
+<script>
+{const C={{ C|tojson }},M=C.msg;
+ const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;let z=null;try{z=sessionStorage.getItem('hpzoom');sessionStorage.removeItem('hpzoom')}catch(_){}
+ if(z&&!RM){const pz=document.createElement('div');pz.className='pz go';pz.style.cssText='visibility:visible;clip-path:none;transition:opacity .7s ease';pz.innerHTML='<img alt="">';pz.firstChild.src=z;document.body.appendChild(pz);
+  const h=document.querySelector('.rslides img');let d=0;const done=()=>{if(d++)return;pz.style.opacity='0';setTimeout(()=>pz.remove(),800)};
+  if(h.complete)requestAnimationFrame(()=>requestAnimationFrame(done));else{h.addEventListener('load',done);setTimeout(done,1600)}}
+ const s=[...document.querySelectorAll('.rslides img')],n=s.length,hn=document.getElementById('hn'),hb=document.getElementById('hb');let i=0,tm;
+ const go=j=>{s[i].classList.remove('on');i=(j+n)%n;s[i].classList.add('on');hn.textContent=String(i+1).padStart(2,'0');hb.style.width=((i+1)/n*100)+'%';clearInterval(tm);if(!RM)tm=setInterval(()=>go(i+1),6500)};
+ document.getElementById('hp').onclick=()=>go(i-1);document.getElementById('hx').onclick=()=>go(i+1);
+ let tx=null;const hero=document.querySelector('.rhero');hero.addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});
+ hero.addEventListener('touchend',e=>{if(tx===null)return;const dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>40)go(dx<0?i+1:i-1);tx=null});
+ hb.style.width=(1/n*100)+'%';tm=RM?0:setInterval(()=>go(i+1),6500);
+ const pz=document.createElement('div');pz.className='pz';pz.innerHTML='<img alt="">';document.body.appendChild(pz);
+ const ins=(r,rad)=>`inset(${r.top}px ${innerWidth-r.right}px ${innerHeight-r.bottom}px ${r.left}px round ${rad}px)`;
+ document.addEventListener('click',e=>{const a=e.target.closest('.ocard a');if(!a||e.metaKey||e.ctrlKey||e.shiftKey)return;const img=a.closest('.ocard').querySelector('img');
+  e.preventDefault();const href=a.getAttribute('href');if(RM){location.href=href;return}
+  pz.firstChild.src=img.currentSrc||img.src;pz.classList.remove('anim','go');pz.style.clipPath=ins(img.getBoundingClientRect(),4);pz.style.visibility='visible';
+  void pz.offsetWidth;pz.classList.add('anim','go');pz.style.clipPath='inset(0px 0px 0px 0px round 0px)';
+  try{sessionStorage.setItem('hpzoom',pz.firstChild.src)}catch(_){}
+  setTimeout(()=>{location.href=href},880)});
+ addEventListener('pageshow',e=>{if(e.persisted){pz.style.visibility='hidden';pz.classList.remove('anim','go')}});
+ const $=id=>document.getElementById(id),WA='6285238424055',pad=n=>String(n).padStart(2,'0');
+ const ymd=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+ const parse=s=>{const [Y,Mo,D]=s.split('-').map(Number);return new Date(Y,Mo-1,D)};
+ const t=new Date(),a=new Date(t.getFullYear(),t.getMonth(),t.getDate()+14),b=new Date(a.getFullYear(),a.getMonth(),a.getDate()+3);
+ $('ci').min=ymd(t);$('co').min=ymd(t);$('ci').value=ymd(a);$('co').value=ymd(b);
+ const fmt=s=>s?parse(s).toLocaleDateString(C.locale,{day:'numeric',month:'short',year:'numeric'}):'-';
+ const build=()=>{const n=$('ci').value&&$('co').value?Math.round((parse($('co').value)-parse($('ci').value))/864e5):0;
+  const msg=`${M.hi}\n\n${M.ci}: ${fmt($('ci').value)}\n${M.co}: ${fmt($('co').value)}${n>0?` (${n} ${M.pl?M.pl[new Intl.PluralRules(C.locale).select(n)]||M.nights:(n>1?M.nights:M.night)})`:''}\n${M.guests}: ${$('gu').value}\n`+(C.offer?`${M.offer}: ${C.offer}\n`:'')+(C.room?`${M.room}: ${C.room}\n`:'')+($('rm')?`${M.room}: ${$('rm').value}\n`:'')+`${M.addon}: ${$('bu').value}\n${M.name}: ${$('nm').value||'-'}${$('nt').value?`\n${M.notes}: ${$('nt').value}`:''}`;
+  $('pv').textContent=msg;$('go').href=`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`};
+ ['ci','co','gu','bu','rm','nm','nt'].filter(id=>$(id)).forEach(id=>$(id).addEventListener('input',build));
+ $('ci').addEventListener('change',()=>{if($('co').value<=$('ci').value){const d=parse($('ci').value);$('co').value=ymd(new Date(d.getFullYear(),d.getMonth(),d.getDate()+2))}build()});
+ $('f').addEventListener('submit',e=>e.preventDefault());
+ build();}
+</script>
+{% endblock %}

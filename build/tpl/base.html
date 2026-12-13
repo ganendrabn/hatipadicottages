@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="{{ L.hreflang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ title }}</title>
+<meta name="description" content="{{ desc }}">
+{% if noindex %}<meta name="robots" content="noindex, nofollow">
+{% endif %}<link rel="canonical" href="{{ canon }}">
+{% for a in alternates %}<link rel="alternate" hreflang="{{ a.h }}" href="{{ a.url }}">
+{% endfor %}<link rel="alternate" hreflang="x-default" href="{{ xdefault }}">
+<meta property="og:type" content="{{ og_type }}">
+<meta property="og:site_name" content="Hati Padi Cottages">
+<meta property="og:title" content="{{ title }}">
+<meta property="og:description" content="{{ desc }}">
+<meta property="og:url" content="{{ canon }}">
+<meta property="og:image" content="{{ og_image }}">
+<meta property="og:image:alt" content="{{ og_alt }}">
+<meta property="og:locale" content="{{ L.og_locale }}">
+{% for a in alternates if a.og != L.og_locale %}<meta property="og:locale:alternate" content="{{ a.og }}">
+{% endfor %}<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" type="image/svg+xml" href="{{ rel }}images/logo.svg">
+<link rel="icon" type="image/png" sizes="512x512" href="{{ rel }}images/logo-512.png">
+<link rel="apple-touch-icon" href="{{ rel }}images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Instrument+Sans:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,500;1,300;1,400{{ font_extra }}&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="{{ rel }}images/{{ lcp }}.jpg">
+<style>
+{{ css|safe }}
+</style>
+{% for ld in ldjson %}<script type="application/ld+json">{{ ld|safe }}</script>
+{% endfor %}</head>
+<body class="{{ body_class }}">
+{% block intro %}{% endblock %}
+<nav id="nav" class="{{ nav_class }}" aria-label="{{ L.ui.nav_label }}">
+  <a class="logo" href="{{ home }}{{ '#top' if is_home else '' }}"><img src="{{ rel }}images/logo.svg" alt="{{ L.ui.logo_alt }}" width="34" height="34"><span>Hati Padi</span></a>
+  <ul id="navl"><li><a href="{{ hp }}#stay">{{ L.ui.nav[0] }}</a></li><li><a href="{{ hp }}#experiences">{{ L.ui.nav[1] }}</a></li><li><a href="{{ hp }}#offers">{{ L.ui.nav[2] }}</a></li></ul>{% if is_home %}<i class="ndot" id="ndot" aria-hidden="true"></i>{% endif %}
+</nav>
+<div class="tb" id="tb">
+ <div class="clk" title="{{ L.ui.clock }}"><small class="lbl">{{ L.ui.bali }}</small><time id="tbt">--:--</time><small class="gmt">GMT+8</small></div><span class="sep"></span>
+ <button class="lb" type="button" aria-haspopup="true" aria-expanded="false" aria-label="{{ L.ui.lang }}"><svg viewBox="0 0 20 20" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="10" cy="10" r="7.5"/><path d="M2.5 10h15M10 2.5c2.2 2.3 2.2 12.7 0 15M10 2.5c-2.2 2.3-2.2 12.7 0 15"/></g></svg><b>{{ L.short }}</b><svg class="cv" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></button>
+ <ul aria-label="{{ L.ui.lang }}">{% for a in alternates %}<li><a href="{{ a.rel }}" hreflang="{{ a.h }}" lang="{{ a.h }}"{% if a.h == L.hreflang %} aria-current="true"{% endif %}>{{ a.label }}<small>{{ a.short }}</small></a></li>{% endfor %}</ul>
+</div>
+{% block main %}{% endblock %}
+<footer class="ft" id="contact">
+ <div class="ftbg" aria-hidden="true"><img src="{{ rel }}images/loc.jpg" alt="" loading="lazy"></div>
+ <div class="ftin">
+  <div class="fthead">
+   <div><p class="ftlab">{{ L.footer.contact }}</p><a class="ftbig" href="https://wa.me/6285238424055">{{ L.footer.come[0] }}<em>{{ L.footer.come[1] }}</em>{{ L.footer.come[2] }}<svg class="arr" viewBox="0 0 48 48" aria-hidden="true"><path d="M10 38 38 10M16 10h22v22" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></div>
+   <p class="ftintro">{{ L.footer.intro }}</p>
+  </div>
+  <div class="ftcols">
+   <div><p class="ftlab">{{ L.footer.bookings }}</p><a class="ftv" href="https://wa.me/6285238424055">WhatsApp +62 852 3842 4055</a><a class="ftv" href="{{ hp }}#book">{{ L.footer.book_direct }}</a></div>
+   <div><p class="ftlab">{{ L.footer.visit }}</p><p class="ftsub">Hati Padi Cottages</p><p class="ftv">Jl. Raya Kelusa No. 18,<br>Payangan, Gianyar, Bali 80572</p></div>
+   <div><p class="ftlab">{{ L.footer.explore }}</p><a class="ftv" href="{{ hp }}#stay">{{ L.footer.stay }}</a><a class="ftv" href="{{ hp }}#location">{{ L.footer.location }}</a><a class="ftv" href="{{ hp }}#instagram">Instagram</a></div>
+   <div class="ftcta"><a class="ftpill" href="https://wa.me/6285238424055">{{ L.ui.wa_label }}</a></div>
+  </div>
+  <div class="ftbar"><span class="ftlogo"><img src="{{ rel }}images/logo-white.svg" alt="" width="44" height="44" loading="lazy"><span>Hati Padi<small>{{ L.footer.small }}</small></span></span><span class="ftcopy">{{ L.footer['copy'] }}</span></div>
+ </div>
+</footer>
+<div class="credit">{{ L.footer.credit }}</div>
+<a class="wa" href="https://wa.me/6285238424055" aria-label="{{ L.ui.wa_label }}">{{ wasvg|safe }}</a>
+<script>
+{const tb=document.getElementById('tb'),btn=tb.querySelector('.lb');
+ btn.onclick=e=>{e.stopPropagation();btn.setAttribute('aria-expanded',tb.classList.toggle('open'))};
+ document.addEventListener('click',e=>{if(!tb.contains(e.target)){tb.classList.remove('open');btn.setAttribute('aria-expanded',false)}});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'){tb.classList.remove('open');btn.setAttribute('aria-expanded',false)}});
+ tb.querySelectorAll('ul a').forEach(a=>a.addEventListener('click',()=>{try{localStorage.setItem('hplang',a.getAttribute('hreflang'))}catch(_){}}));
+ const nav=document.getElementById('nav');if(nav)tb.style.setProperty('--tbh',nav.offsetHeight+'px');
+ const f=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Makassar',hour:'2-digit',minute:'2-digit',hour12:false});
+ const tick=()=>{const [h,m]=f.format(new Date()).split(':');document.getElementById('tbt').innerHTML=h+'<i>:</i>'+m};tick();setInterval(tick,10000)}
+</script>
+{% block scripts %}{% endblock %}
+</body>
+</html>

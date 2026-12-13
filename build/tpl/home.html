@@ -1,0 +1,243 @@
+{% extends "base.html" %}
+{% set H = L.home %}
+{% block intro %}<div id="intro" aria-hidden="true"><div class="lg"><img src="{{ rel }}images/logo.svg" alt="" width="160" height="160"><span>Hati Padi Cottages</span></div></div>{% endblock %}
+{% block main %}
+<main>
+<div class="cwrap"><header class="hero" id="top">
+  <div class="frame" id="frame"><div class="zoom" id="zoom"><img src="{{ rel }}images/hero-swim.jpg" alt="{{ H.cover_alt }}" fetchpriority="high"></div>
+  <div class="tag"><p class="tagk">{{ H.kicker }}</p><p class="tagl">{{ H.tag[0] }}<em>{{ H.tag[1] }}</em>{{ H.tag[2] }}</p></div>
+  <h1 class="vh">{{ H.h1 }}</h1>
+  </div>
+</header></div>
+
+<section class="band intro"><div class="wrap">
+  <div class="mark"><img src="{{ rel }}images/intro.jpg" alt="{{ H.intro_alt }}" loading="lazy"></div>
+  <div>
+    <h2>{{ H.intro_h[0] }}<em>{{ H.intro_h[1] }}</em>{{ H.intro_h[2] }}</h2>
+    <p class="lede">{{ H.intro_lede }}</p>
+    <p>{{ H.intro_p }}</p>
+    <ul class="facil">{% for f in H.facil %}<li>{{ f }}</li>{% endfor %}</ul>
+  </div>
+</div></section>
+
+<section class="band stay" id="stay"><div class="wrap">
+  <h2>{{ H.stay_h }}</h2>
+  <p class="lede">{{ H.stay_lede }}</p>
+  <div class="rooms" id="rooms">{% for r in rooms %}<article class="room"><a href="{{ r.link }}" class="rimg"><img src="{{ rel }}images/{{ r.img }}.jpg" alt="{{ r.alt }}" loading="lazy"></a><h3>{{ r.name }}</h3><p>{{ r.short }}</p><ul>{% for x in r.card %}<li>{{ x }}</li>{% endfor %}</ul><a class="btn ghost" href="{{ r.link }}">{{ L.ui.view_room }}</a> <a class="tlink" href="#book" data-room="{{ r.name }}">{{ L.ui.ask_dates }}</a></article>{% endfor %}</div>
+  <p class="note" style="margin-top:18px">{{ H.stay_note }}</p>
+</div></section>
+
+<section class="exp" id="experiences" aria-roledescription="carousel" aria-label="{{ H.exp_label }}" tabindex="-1">
+  <div id="bgs"></div>
+  <div class="hc">
+    <div class="track" id="track"></div>
+    <div class="copy" aria-live="polite"><h2 id="sh">{{ H.slides[0].h }}</h2><p id="sp">{{ H.slides[0].p }}</p></div>
+    <div class="prog"><div class="bars" id="bars"></div><div class="count" id="count"></div></div>
+  </div>
+</section>
+
+<section class="band offers" id="offers"><div class="wrap">
+  <div class="oleft">
+    <h2>{{ H.off_h }}</h2>
+    <p class="lede">{{ H.off_lede }}</p>
+    <span class="ph" style="align-self:flex-start">{{ H.off_badge }}</span>
+    <div class="arr"><button class="circ" id="op" aria-label="{{ L.ui.prev_offer }}">←</button><button class="circ" id="on" aria-label="{{ L.ui.next_offer }}">→</button></div>
+  </div>
+  <div class="orail" id="orail" tabindex="0" aria-label="{{ H.off_label }}">{% for o in offers %}<article class="offer"><h3>{{ o.name }}</h3><a href="{{ o.link }}" class="rimg"><img src="{{ rel }}images/{{ o.img }}.jpg" alt="{{ o.alt }}" loading="lazy"></a><p>{{ o.short }}</p><a class="btn" href="{{ o.link }}">{{ L.ui.view_offer }}</a></article>{% endfor %}</div>
+</div></section>
+
+<section class="band rev" id="reviews"><div class="wrap">
+  <h2>{{ H.rev_h }}</h2>
+  <div class="rsum"><span class="gscore">4.7</span><span class="gstars" aria-hidden="true">★★★★★</span><span class="gmeta">{{ H.rev_count }} {{ gword|safe }}</span></div>
+  <div class="rgrid" id="rgrid">{% for r in reviews %}<figure class="rc"><div class="rhead"><span class="rav">{{ r.who[0] }}</span><span><b>{{ r.who }}</b><small>{{ r.m }}</small></span>{{ glogo|safe }}</div><div class="stars" aria-label="{{ r.stars }}/5">{{ '★' * r.stars }}<span>{{ '★' * (5 - r.stars) }}</span></div><blockquote>{{ r.t }}</blockquote><figcaption>{{ H.rev_orig if loop.last else H.rev_from }}</figcaption></figure>{% endfor %}</div>
+  <p class="note" style="text-align:center;margin:36px auto 0">{{ H.rev_note }}</p>
+</div></section>
+
+<section class="pband"><img src="{{ rel }}images/loc.jpg" alt="{{ H.pband_alt }}" loading="lazy"><div class="band wrap"><h2>{{ H.pband_h }}</h2><p>{{ H.pband_p }}</p></div></section>
+
+<section class="story" id="location" aria-label="{{ H.loc_label }}">
+ <div class="stk">
+  <div class="sleft">
+   <h2 class="stitle">{{ H.loc_h }}</h2>
+   <ol class="steps" id="steps">{% for p in places %}<li data-i="{{ loop.index0 }}"><button type="button">{{ p.n }}{% if not loop.first %}<em>{{ p.t }}</em>{% endif %}</button><div class="sbody"><div><p>{{ p.p }}</p>{% if loop.first %}<p><b>Jl. Raya Kelusa No. 18, Payangan, Gianyar, Bali 80572</b></p><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Hati+Padi+Cottages+Kelusa+Payangan+Bali">{{ H.maps_btn }}</a>{% else %}<ul>{% for x in p.li %}<li>{{ x }}</li>{% endfor %}</ul>{% endif %}</div></div></li>{% endfor %}</ol>
+   <p class="note snote">{{ H.loc_note }}</p>
+  </div>
+  <div class="smap" id="smap">
+   {{ mapsvg|safe }}
+   <div class="ov" id="ov"></div>
+  </div>
+ </div>
+</section>
+
+<section class="band ig" id="instagram"><div class="wrap">
+  <div class="ighead">
+    <div><h2 style="margin:0">{{ H.ig_h }}</h2><p class="note" style="margin:8px 0 0">{{ H.ig_note }}</p></div>
+    <a class="btn ghost" href="https://www.instagram.com/" rel="noopener">{{ H.ig_btn }}</a>
+  </div>
+  <div class="igrid" id="igrid">{% for i in range(1,7) %}<a href="https://www.instagram.com/" rel="noopener" aria-label="{{ H.ig_alt }} {{ i }}"><img src="{{ rel }}images/ig{{ i }}.jpg" alt="{{ H.ig_alt }} {{ i }}" loading="lazy"></a>{% endfor %}</div>
+</div></section>
+
+<section class="band book" id="book"><div class="wrap">
+  <div>
+    <h2>{{ H.book_h }}</h2>
+    <p class="lede">{{ H.book_lede }}</p>
+    <form id="f">
+      <label>{{ L.form.ci }}<input type="date" id="ci"></label>
+      <label>{{ L.form.co }}<input type="date" id="co"></label>
+      <label>{{ L.form.guests }}<select id="gu">{% for g in L.form.gopts %}<option{{ ' selected' if loop.index0 == 1 else '' }}>{{ g }}</option>{% endfor %}</select></label>
+      <label>{{ L.form.room }}<select id="bu">{% for r in rooms %}<option>{{ r.name }}</option>{% endfor %}<option>{{ L.form.not_sure }}</option></select></label>
+      <label class="full">{{ L.form.name }}<input id="nm" autocomplete="name" placeholder="{{ L.form.name_ph }}"></label>
+      <label class="full">{{ L.form.notes }}<textarea id="nt" placeholder="{{ L.form.notes_ph }}"></textarea></label>
+      <div class="preview full" id="pv"></div>
+      <a class="btn full" id="go" href="https://wa.me/6285238424055" rel="noopener">{{ wasvg|safe }} {{ L.form.send }}</a>
+      <p class="note full" style="margin:0">{{ L.form.wa_note }}</p>
+    </form>
+  </div>
+  <div><h3>{{ H.faq_h }}</h3><div id="faq">{% for q in H.faq %}<details{{ ' open' if loop.first else '' }}><summary>{{ q[0] }}</summary><p>{{ q[1] }}</p></details>{% endfor %}</div></div>
+</div></section>
+</main>
+{% endblock %}
+{% block scripts %}
+<script>
+{
+const C={{ C|tojson }};
+const WA='6285238424055';
+const $=id=>document.getElementById(id);
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const IMG='{{ rel }}images/';
+const pic=(f,alt,ld)=>`<img src="${IMG}${f}.jpg" alt="${alt}"${ld?' loading="lazy"':''}>`;
+// ---------- experiences slider ----------
+const slides=C.slides;
+const DUR=6500;
+$('bgs').innerHTML=slides.map(s=>`<div class="bg">${pic(s.img,s.alt,1)}</div>`).join('');
+$('track').innerHTML=slides.map((s,i)=>`<button data-i="${i}" aria-label="${C.show} ${s.w}">${s.w}</button>`).join('');
+$('bars').innerHTML=slides.map((s,i)=>`<button data-i="${i}" aria-label="${C.slide} ${i+1}"><i></i></button>`).join('');
+const hero=$('experiences'),bgs=[...$('bgs').children],words=[...$('track').children],bars=[...$('bars').children];
+hero.style.setProperty('--dur',DUR+'ms');
+let cur=0,timer=null;
+const center=()=>{const w=words[cur];$('track').style.transform=`translateX(${hero.clientWidth/2-(w.offsetLeft+w.offsetWidth/2)}px)`};
+const go=i=>{cur=(i+slides.length)%slides.length;const s=slides[cur];
+ bgs.forEach((b,j)=>b.classList.toggle('on',j===cur));words.forEach((b,j)=>b.classList.toggle('on',j===cur));
+ bars.forEach((b,j)=>{b.classList.remove('on');b.classList.toggle('done',j<cur);void b.offsetWidth;if(j===cur)b.classList.add('on')});
+ $('sh').textContent=s.h;$('sp').textContent=s.p;
+ $('count').textContent=`${cur+1} / ${slides.length}`;center();
+ clearTimeout(timer);if(!RM&&!hero.classList.contains('paused'))timer=setTimeout(()=>go(cur+1),DUR)};
+[...words,...bars].forEach(b=>b.addEventListener('click',()=>go(+b.dataset.i)));
+hero.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1)});
+let sx=null;hero.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
+hero.addEventListener('touchend',e=>{if(sx==null)return;const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)go(cur+(d<0?1:-1));sx=null});
+const heroRO=new ResizeObserver(center);heroRO.observe(hero);
+const visIO=new IntersectionObserver(es=>{for(const e of es){hero.classList.toggle('paused',!e.isIntersecting||RM);if(e.isIntersecting&&!RM)go(cur);else clearTimeout(timer)}},{threshold:.3});visIO.observe(hero);
+if(RM)hero.classList.add('paused');
+document.fonts&&document.fonts.ready.then(center);
+go(0);
+// ---------- offers rail ----------
+const rail=$('orail');
+const ostep=d=>rail.scrollBy({left:d*(rail.firstElementChild.offsetWidth+28),behavior:RM?'auto':'smooth'});
+$('op').onclick=()=>ostep(-1);$('on').onclick=()=>ostep(1);
+const oupd=()=>{$('op').disabled=rail.scrollLeft<4;$('on').disabled=rail.scrollLeft+rail.clientWidth>=rail.scrollWidth-4};
+rail.addEventListener('scroll',oupd,{passive:true});const railRO=new ResizeObserver(oupd);railRO.observe(rail);
+rail.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();ostep(1)}if(e.key==='ArrowLeft'){e.preventDefault();ostep(-1)}});
+// ---------- booking → WhatsApp ----------
+const M=C.msg;
+const pad=n=>String(n).padStart(2,'0');
+const ymd=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const parse=s=>{const [Y,Mo,D]=s.split('-').map(Number);return new Date(Y,Mo-1,D)};
+const t=new Date(),a=new Date(t.getFullYear(),t.getMonth(),t.getDate()+14),b=new Date(a.getFullYear(),a.getMonth(),a.getDate()+3);
+$('ci').min=ymd(t);$('co').min=ymd(t);$('ci').value=ymd(a);$('co').value=ymd(b);
+const fmt=s=>s?parse(s).toLocaleDateString(C.locale,{day:'numeric',month:'short',year:'numeric'}):'-';
+const build=()=>{const n=$('ci').value&&$('co').value?Math.round((parse($('co').value)-parse($('ci').value))/864e5):0;
+ const msg=`${M.hi}\n\n${M.ci}: ${fmt($('ci').value)}\n${M.co}: ${fmt($('co').value)}${n>0?` (${n} ${M.pl?M.pl[new Intl.PluralRules(C.locale).select(n)]||M.nights:(n>1?M.nights:M.night)})`:''}\n${M.guests}: ${$('gu').value}\n${M.room}: ${$('bu').value}\n${M.name}: ${$('nm').value||'-'}${$('nt').value?`\n${M.notes}: ${$('nt').value}`:''}`;
+ $('pv').textContent=msg;$('go').href=`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`};
+['ci','co','gu','bu','nm','nt'].forEach(id=>$(id).addEventListener('input',build));
+$('ci').addEventListener('change',()=>{if($('co').value<=$('ci').value){const d=parse($('ci').value);$('co').value=ymd(new Date(d.getFullYear(),d.getMonth(),d.getDate()+2))}build()});
+$('f').addEventListener('submit',e=>e.preventDefault());
+document.querySelectorAll('[data-room]').forEach(el=>el.addEventListener('click',()=>{$('bu').value=el.dataset.room;build()}));
+build();
+// ---------- intro loader ----------
+const intro=$('intro');
+const hold=RM?300:1500;
+requestAnimationFrame(()=>intro.classList.add('in'));
+setTimeout(()=>{intro.classList.add('out');document.body.classList.add('ready')},hold+400);
+setTimeout(()=>intro.remove(),hold+1500);
+// ---------- cover zoom-out on scroll ----------
+const wrap=document.querySelector('.cwrap'),frame=$('frame'),zoom=$('zoom'),nav=$('nav');
+let tick=false;
+const onScroll=()=>{tick=false;
+ const vh=innerHeight,range=wrap.offsetHeight-vh,p=Math.min(1,Math.max(0,scrollY/Math.max(1,range)));
+ const small=innerWidth<700;
+ frame.style.setProperty('--s',(1-p*(small?.1:.16)).toFixed(4));
+ frame.style.setProperty('--r',(p*(small?18:32)).toFixed(1)+'px');
+ if(document.body.classList.contains('ready'))zoom.style.setProperty('--z',(1+(1-p)*.12).toFixed(4));
+ nav.classList.toggle('solid',scrollY>innerHeight*.6)};
+addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});
+addEventListener('resize',onScroll);
+setTimeout(onScroll,hold+450);
+if(RM)zoom.style.transition='none';
+// ---------- zoom-in to room / offer page ----------
+{const pz=document.createElement('div');pz.className='pz';pz.innerHTML='<img alt="">';document.body.appendChild(pz);
+ const ins=(r,rad)=>`inset(${r.top}px ${innerWidth-r.right}px ${innerHeight-r.bottom}px ${r.left}px round ${rad}px)`;
+ document.addEventListener('click',e=>{const a=e.target.closest('.room a.rimg,.room a.btn,.offer a.rimg,.offer a.btn');if(!a||e.metaKey||e.ctrlKey||e.shiftKey)return;
+  const card=a.closest('.room,.offer'),img=card&&card.querySelector('img');if(!img)return;e.preventDefault();
+  const href=a.getAttribute('href');if(RM){location.href=href;return}
+  pz.firstChild.src=img.currentSrc||img.src;pz.classList.remove('anim','go');pz.style.clipPath=ins(img.getBoundingClientRect(),4);pz.style.visibility='visible';
+  void pz.offsetWidth;pz.classList.add('anim','go');pz.style.clipPath='inset(0px 0px 0px 0px round 0px)';
+  try{sessionStorage.setItem('hpzoom',pz.firstChild.src)}catch(_){}
+  setTimeout(()=>{location.href=href},880)});
+ addEventListener('pageshow',e=>{if(e.persisted){pz.style.visibility='hidden';pz.classList.remove('anim','go')}})}
+// ---------- nav scrollspy dot ----------
+{const links=[...document.querySelectorAll('#navl a')],dot=$('ndot'),secs=links.map(a=>document.querySelector(a.getAttribute('href').replace(/^[^#]*/,'')));
+ const spy=()=>{let act=-1;const y=innerHeight*.45;secs.forEach((s,i)=>{const r=s.getBoundingClientRect();if(r.top<=y&&r.bottom>y)act=i});
+  links.forEach((a,i)=>a.classList.toggle('on',i===act));
+  if(act<0){dot.classList.remove('show');return}const a=links[act],nr=nav.getBoundingClientRect(),ar=a.getBoundingClientRect();
+  dot.style.transform=`translateX(${ar.left-nr.left+ar.width/2}px)`;dot.classList.add('show')};
+ addEventListener('scroll',spy,{passive:true});addEventListener('resize',spy);setTimeout(spy,300)}
+// ---------- location story ----------
+{
+const svg=$('svmap'),box=$('smap'),ov=$('ov'),routes=$('routes');
+const PT={"hp": [631.3, 284.8], "teg": [651.1, 271.5], "camp": [632.6, 324.3], "pal": [638.9, 327.2], "mf": [635.9, 336.1], "dps": [568.5, 507.9]};
+const GEO=[{k:'hp',cam:[631,296,260],side:'l'},{k:'teg',side:'r',cam:[644,280,150]},{k:'camp',side:'l',cam:[634,302,170]},{k:'pal',side:'r',cam:[637,304,175]},{k:'mf',side:'r',cam:[634,308,185]},{k:'dps',side:'r',cam:[505,300,1060]}];
+const places=GEO.map((g,i)=>Object.assign({},g,C.places[i]));
+const CXY=[[560,-40,1],[420,560,1],[722,130,1],[604,436,1],[552,480,1],[511,52,1],[662,318],[604,255]];
+const ctx=CXY.map((c,i)=>[C.ctx[i],...c]);
+const lis=[...$('steps').children];
+ov.innerHTML=ctx.map(c=>`<span class="ctx" data-far="${c[3]||0}" data-x="${c[1]}" data-y="${c[2]}">${c[0]}</span>`).join('')+places.map((p,i)=>`<div class="mk ${p.k==='hp'?'hp on':''} ${p.side==='l'?'left':''}" data-side="${p.side}" data-i="${i}" data-x="${PT[p.k][0]}" data-y="${PT[p.k][1]}"><i></i><b>${p.n}<small>${p.t}</small></b></div>`).join('');
+const mks=[...ov.querySelectorAll('.mk')],ctxs=[...ov.querySelectorAll('.ctx')];
+routes.innerHTML=places.slice(1).map(p=>`<path class="rt" data-k="${p.k}"/>`).join('');
+const rts=[...routes.children];let lines=places.slice(1).map(p=>[PT.hp,PT[p.k]]),cum=[];
+const mkCum=()=>{cum=lines.map(l=>{const c=[0];for(let j=1;j<l.length;j++)c.push(c[j-1]+Math.hypot(l[j][0]-l[j-1][0],l[j][1]-l[j-1][1]));return c})};mkCum();
+const prog=lines.map(()=>0),tgt=lines.map(()=>0);
+const drawRoute=i=>{const l=lines[i],c=cum[i],T=c[c.length-1]*prog[i];if(prog[i]<=0){rts[i].setAttribute('d','');return}
+ let d='M'+l[0][0]+' '+l[0][1];for(let j=1;j<l.length;j++){if(c[j]<=T){d+='L'+l[j][0]+' '+l[j][1]}else{const f=(T-c[j-1])/(c[j]-c[j-1]||1);d+='L'+(l[j-1][0]+(l[j][0]-l[j-1][0])*f).toFixed(2)+' '+(l[j-1][1]+(l[j][1]-l[j-1][1])*f).toFixed(2);break}}rts[i].setAttribute('d',d)};
+const roadEls=[...$('roads').children];
+fetch('{{ rel }}data/map.json').then(r=>r.json()).then(m=>{roadEls[0].setAttribute('d',m.roads.min);roadEls[1].setAttribute('d',m.roads.mid);roadEls[2].setAttribute('d',m.roads.maj);
+ lines=places.slice(1).map(p=>[PT.hp,...m.routes[p.k],PT[p.k]]);mkCum();rts.forEach((r,i)=>drawRoute(i));place()}).catch(()=>{});
+let cam=places[0].cam.slice(),from=cam.slice(),to=cam.slice(),t0=0,DUR=RM?1:1300;
+const ease=x=>x<.5?4*x*x*x:1-((-2*x+2)**3)/2;
+const place=()=>{const W=box.clientWidth,Hh=box.clientHeight;if(!W)return;const w=cam[2]*(W<560?(cam[2]<600?1.5:.98):1),h=w*Hh/W,x0=cam[0]-w/2,y0=cam[1]-h/2;
+ svg.setAttribute('viewBox',`${x0} ${y0} ${w} ${h}`);
+ const cl=v=>Math.max(0,Math.min(1,v));roadEls[0].style.opacity=cl((520-w)/240);roadEls[1].style.opacity=cl((1100-w)/500);
+ ctxs.forEach(c=>c.style.opacity=(c.dataset.far==='1'?cl((w-380)/250):cl((560-w)/200)));
+ for(const el of [...mks,...ctxs]){const px=(+el.dataset.x-x0)/w*W;el.style.left=px+'px';el.style.top=((+el.dataset.y-y0)/h*Hh)+'px';
+  if(el.classList.contains('mk')){const lw=el.lastElementChild.offsetWidth+24;const pref=el.dataset.side==='l';el.classList.toggle('left',pref?px-lw>=0||px+lw>W:px+lw>W)}}};
+let raf=null;
+const loop=now=>{const k=Math.min(1,(now-t0)/DUR),e=ease(k);for(let j=0;j<3;j++)cam[j]=from[j]+(to[j]-from[j])*e;
+ let busy=k<1;prog.forEach((v,i)=>{if(v!==tgt[i]){const step=RM?1:(i===4?.008:.022);prog[i]=tgt[i]>v?Math.min(tgt[i],v+step):Math.max(tgt[i],v-step*2);busy=true}drawRoute(i)});
+ place();raf=busy?requestAnimationFrame(loop):null};
+let cur=-1;
+const setStep=i=>{if(i===cur)return;cur=i;
+ lis.forEach((l,j)=>{l.classList.toggle('on',j===i);l.classList.toggle('done',j<i)});
+ ov.classList.toggle('z',i>0);mks.forEach((m,j)=>{m.classList.toggle('on',j===0||j===i);m.classList.toggle('off',j>i)});
+ rts.forEach((r,j)=>r.classList.toggle('on',j+1===i));
+ tgt.forEach((_,j)=>tgt[j]=j+1<=i?1:0);
+ from=cam.slice();to=places[i].cam.slice();DUR=RM?1:(i===5?2600:1300);t0=performance.now();if(!raf)raf=requestAnimationFrame(loop)};
+const story=$('location');
+const onS=()=>{const r=story.getBoundingClientRect(),range=story.offsetHeight-innerHeight;const p=Math.min(.999,Math.max(0,-r.top/Math.max(1,range)));setStep(Math.floor(p*places.length))};
+addEventListener('scroll',onS,{passive:true});
+lis.forEach((l,i)=>l.querySelector('button').addEventListener('click',()=>{const range=story.offsetHeight-innerHeight;scrollTo({top:story.offsetTop+range*(i+.5)/places.length,behavior:RM?'auto':'smooth'})}));
+const mapRO=new ResizeObserver(place);mapRO.observe(box);
+setStep(0);onS();
+}
+}
+</script>
+{% endblock %}

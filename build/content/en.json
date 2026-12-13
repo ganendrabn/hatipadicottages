@@ -1,0 +1,797 @@
+{
+ "lang": "en",
+ "hreflang": "en",
+ "locale": "en-GB",
+ "og_locale": "en_GB",
+ "label": "English",
+ "short": "EN",
+ "meta": {
+  "home_title": "Hati Padi Cottages | Rice-Field Bungalows near Ubud, Bali",
+  "home_desc": "Seven antique timber bungalows in the rice fields of Kelusa, twenty minutes north of Ubud. Infinity pool, Balinese massage and a kitchen of our own. Book direct.",
+  "suffix": "Hati Padi Cottages, Ubud",
+  "schema_desc": "A small boutique stay of seven antique timber bungalows in the rice fields of Kelusa, Payangan, twenty minutes north of Ubud, Bali, with an infinity pool, restaurant, Balinese massage and a library."
+ },
+ "ui": {
+  "nav": [
+   "Stay",
+   "Experiences",
+   "Offers"
+  ],
+  "nav_label": "Main",
+  "lang": "Language",
+  "bali": "Bali",
+  "clock": "Local time in Bali (WITA, GMT+8)",
+  "logo_alt": "Hati Padi Cottages logo",
+  "wa_label": "Chat on WhatsApp",
+  "photos": "Photos",
+  "photo_prev": "Previous photo",
+  "photo_next": "Next photo",
+  "view_room": "View the room",
+  "view_offer": "View the offer",
+  "ask_dates": "Ask about dates",
+  "prev_offer": "Previous offer",
+  "next_offer": "Next offer",
+  "show": "Show",
+  "slide": "Slide",
+  "dur": "~{} min"
+ },
+ "home": {
+  "kicker": "Hati Padi Cottages · Ubud, Bali",
+  "tag": [
+   "Escape to the ",
+   "paddies",
+   ""
+  ],
+  "h1": "Hati Padi Cottages: antique timber bungalows in the rice fields of Ubud, Bali",
+  "cover_alt": "Pool beside a white villa among tropical plants",
+  "intro_alt": "Thatched bungalows around a small pool",
+  "intro_h": [
+   "“Hati padi” means ",
+   "the heart of the rice.",
+   ""
+  ],
+  "intro_lede": "Seven antique Indonesian houses of carved timber, set among the rice terraces of Kelusa, twenty minutes north of Ubud.",
+  "intro_p": "We kept it small on purpose. Swim to the very edge of the paddies, dine from our own kitchen, give an afternoon to a Balinese massage or a book from the library. Airport transfers and days out around Ubud, we arrange for you.",
+  "facil": [
+   "Infinity pool",
+   "Restaurant and in-room dining",
+   "Balinese massage",
+   "Library",
+   "Tropical garden",
+   "Complimentary Wi-Fi",
+   "Complimentary parking",
+   "Babysitting on request"
+  ],
+  "stay_h": "Three ways to stay among the fields",
+  "stay_lede": "Each bungalow is an antique timber house with a terrace of its own. Rates follow the season and your dates, so every enquiry is answered personally.",
+  "stay_note": "Room sizes, beds and capacity as listed on Expedia and Hotels.com, December 2026.",
+  "exp_label": "Life at Hati Padi",
+  "slides": [
+   {
+    "w": "Stay",
+    "h": "Antique houses among the paddies",
+    "p": "Seven timber bungalows, each with a terrace that opens onto the rice.",
+    "b1": "Check availability",
+    "b2": "See the bungalows",
+    "alt": "Canopy bed in a timber bungalow with garden views"
+   },
+   {
+    "w": "Dine",
+    "h": "Our kitchen, at your table or on your terrace",
+    "p": "Dishes cooked to order in the restaurant, or carried to your bungalow.",
+    "b1": "Plan your stay",
+    "b2": "See the offers",
+    "alt": "Breakfast on a wooden terrace table"
+   },
+   {
+    "w": "Swim",
+    "h": "An infinity pool above the fields",
+    "p": "Swim to the edge and look out over the terraces, with nothing in between.",
+    "b1": "Check availability",
+    "b2": "Find us",
+    "alt": "Pool beside a white villa"
+   },
+   {
+    "w": "Unwind",
+    "h": "Golden hour, a massage, a good book",
+    "p": "Balinese massage on the estate, a quiet library, and the fields turning amber around five.",
+    "b1": "Plan your stay",
+    "b2": "Read the reviews",
+    "alt": "White bedroom with linen bedding"
+   }
+  ],
+  "off_h": "Invitations and offers",
+  "off_lede": "Reserved for guests who book with us directly: a little more time, a few more gestures.",
+  "off_badge": "Proposed offers, for the owner to confirm",
+  "off_label": "Offers",
+  "rev_h": "What our guests say",
+  "rev_count": "274 reviews on",
+  "rev_note": "A selection of current Google reviews, lightly shortened. This section connects live to Google at launch.",
+  "rev_from": "Translated from Indonesian",
+  "rev_orig": "Originally in English and Indonesian",
+  "reviews": [
+   {
+    "m": "Local Guide · 5 years ago",
+    "t": "A very calming place to stay. If you are tired of the noise of the city, I really recommend staying here. At night especially, the atmosphere and the sounds of the night creatures lull you into a deeper sleep."
+   },
+   {
+    "m": "Local Guide · 6 years ago",
+    "t": "A very comfortable villa in the middle of the rice fields, with a peaceful atmosphere. The wooden concept makes you feel like you are living in a village in the old days. Very traditional, but never outdated."
+   },
+   {
+    "m": "Local Guide · 5 years ago",
+    "t": "Countryside views that refresh the eyes, a pool, clean rooms with a unique, very Instagrammable design, soap, shampoo and towels provided, and some adorable cats."
+   },
+   {
+    "m": "9 years ago",
+    "t": "Very recommended place in Ubud. Highly recommended for newlyweds looking for a quiet atmosphere."
+   }
+  ],
+  "pband_alt": "Dinner table set at dusk",
+  "pband_h": "Golden hour, then dinner.",
+  "pband_p": "Around five, the light slips behind the palms and the paddies turn to amber. Stay on for dinner from our own kitchen.",
+  "loc_label": "Location and nearby places",
+  "loc_h": "Quiet fields, close to everything",
+  "loc_note": "Approximate drive times from Hati Padi, outside heavy traffic. Scroll to explore.",
+  "maps_btn": "Open in Google Maps",
+  "places": [
+   {
+    "n": "Hati Padi Cottages",
+    "t": "Kelusa, Payangan",
+    "p": "Kelusa lies in the green hills of Payangan: close enough for dinner in Ubud, far enough to hear only water moving between the terraces.",
+    "li": []
+   },
+   {
+    "n": "Tegallalang Rice Terrace",
+    "t": "15",
+    "p": "Bali’s most photographed rice terraces, carved into a steep valley and still watered by the centuries-old subak system.",
+    "li": [
+     "Arrive at sunrise, before the tour buses",
+     "Valley swings and footpaths between the paddies",
+     "Cafés along the ridge with views over the terraces"
+    ]
+   },
+   {
+    "n": "Campuhan Ridge Walk",
+    "t": "20",
+    "p": "An easy paved path along a grassy ridge between two river valleys, at the edge of Ubud.",
+    "li": [
+     "About 2 km, mostly flat",
+     "Best at sunrise or in late-afternoon light",
+     "Ends near the rice-field cafés of Bangkiang Sidem"
+    ]
+   },
+   {
+    "n": "Ubud Palace",
+    "t": "20",
+    "p": "Puri Saren Agung, the royal palace at the centre of Ubud and the heart of its artistic life.",
+    "li": [
+     "Carved stone gateways and courtyards",
+     "Legong and Barong dance in the evenings",
+     "Ubud Art Market just across the street"
+    ]
+   },
+   {
+    "n": "Sacred Monkey Forest",
+    "t": "25",
+    "p": "A temple forest sanctuary at the southern edge of Ubud, home to hundreds of long-tailed macaques.",
+    "li": [
+     "Moss-covered temples and giant banyan trees",
+     "A walkway across a jungle ravine",
+     "Keep sunglasses and snacks out of reach"
+    ]
+   },
+   {
+    "n": "Ngurah Rai International Airport",
+    "t": "75–90",
+    "p": "Bali’s international airport, in the south of the island, about 45 km and 75 to 90 minutes from the paddies.",
+    "li": [
+     "Round-trip airport transfers on request (surcharge)",
+     "Allow extra time in afternoon traffic",
+     "Share your flight time when you enquire"
+    ]
+   }
+  ],
+  "ctx": [
+   "Bali Sea",
+   "Indian Ocean",
+   "Mount Batur",
+   "Denpasar",
+   "Kuta",
+   "Singaraja",
+   "Ubud",
+   "Payangan"
+  ],
+  "ig_h": "Follow along on Instagram",
+  "ig_note": "Handle to confirm · the grid shows the latest posts once live",
+  "ig_btn": "Follow on Instagram",
+  "ig_alt": "Instagram post",
+  "book_h": "Ask us about your dates",
+  "book_lede": "Fill in the details and WhatsApp opens with your message ready to send. No payment, no obligation.",
+  "faq_h": "Good to know",
+  "faq": [
+   [
+    "Check-in and check-out",
+    "Check-in from 14:00 until midnight; check-out before 12:00. Express check-in and check-out are available. The minimum check-in age is 17."
+   ],
+   [
+    "Airport transfers",
+    "We arrange round-trip transfers from Ngurah Rai International Airport for a surcharge. The drive takes around 75 to 90 minutes."
+   ],
+   [
+    "Is Hati Padi suitable for children?",
+    "Yes. The Family Bungalow sleeps four in two queen beds, and babysitting can be arranged for a surcharge."
+   ],
+   [
+    "Parking and Wi-Fi",
+    "Complimentary parking on site and complimentary Wi-Fi in every room."
+   ],
+   [
+    "Breakfast",
+    "Breakfast is cooked to order and available for a surcharge."
+   ],
+   [
+    "Payment",
+    "We accept Visa and Mastercard."
+   ],
+   [
+    "Pets",
+    "We are unable to welcome pets."
+   ]
+  ]
+ },
+ "form": {
+  "ci": "Check-in",
+  "co": "Check-out",
+  "guests": "Guests",
+  "gopts": [
+   "1 adult",
+   "2 adults",
+   "2 adults + 1 child",
+   "2 adults + 2 children",
+   "3 adults",
+   "4 or more"
+  ],
+  "room": "Room",
+  "not_sure": "Not sure yet",
+  "name": "Your name",
+  "name_ph": "Name",
+  "notes": "Anything else",
+  "notes_ph": "Airport transfer, arrival time, an offer you saw…",
+  "send": "Send on WhatsApp",
+  "wa_note": "WhatsApp +62 852 3842 4055 (to confirm)",
+  "addon": "Add an experience",
+  "detail_h": "Ask about your dates",
+  "detail_lede": "No payment here. WhatsApp opens with your message ready, and we reply personally.",
+  "msg": {
+   "hi": "Hello Hati Padi, I would like to ask about availability.",
+   "ci": "Check-in",
+   "co": "Check-out",
+   "night": "night",
+   "nights": "nights",
+   "guests": "Guests",
+   "room": "Room",
+   "offer": "Offer",
+   "addon": "Add-on",
+   "name": "Name",
+   "notes": "Notes"
+  }
+ },
+ "footer": {
+  "contact": "Contact",
+  "come": [
+   "Come ",
+   "stay",
+   ""
+  ],
+  "intro": "Seven antique timber bungalows in the rice fields of Kelusa. Tell us your dates; every message is answered personally.",
+  "bookings": "Bookings",
+  "visit": "Visit",
+  "explore": "Explore",
+  "book_direct": "Book direct",
+  "stay": "Stay",
+  "location": "Location",
+  "small": "Cottages · Ubud",
+  "copy": "© 2026 Hati Padi Cottages | Kelusa, Bali",
+  "credit": "Prototype · stock photography from Unsplash until the owner’s own photographs arrive · Instagram connects live at launch."
+ },
+ "room_ui": {
+  "crumb": "Stay",
+  "includes": "Your stay includes",
+  "excludes": "Not included",
+  "policy": "Check-in from 14:00 until midnight, check-out before 12:00. Minimum check-in age 17. Pets are not permitted. Visa and Mastercard accepted. Room details as listed on Expedia and Hotels.com.",
+  "also_k": "Also at Hati Padi",
+  "also_h": "The other rooms",
+  "facts": [
+   "Size",
+   "Guests",
+   "Bed",
+   "View"
+  ],
+  "facts_family": [
+   "Size",
+   "Guests",
+   "Beds",
+   "View"
+  ],
+  "addons": [
+   "Nothing for now",
+   "Balinese massage",
+   "Dinner by the pool",
+   "Massage and dinner",
+   "Daily breakfast"
+  ]
+ },
+ "rooms": {
+  "bungalow": {
+   "name": "Bungalow",
+   "short": "An antique timber house with a four-poster bed and a private terrace over the garden and the fields.",
+   "card": [
+    "35 m² · sleeps 2",
+    "1 queen bed",
+    "Garden view, sitting area"
+   ],
+   "title": "Bungalow with Four-Poster Bed and Garden Terrace",
+   "meta": "A 35 m² antique timber bungalow for two near Ubud: four-poster queen bed, sitting area and a private terrace over the garden and rice fields. Book direct.",
+   "facts": [
+    "35 m²",
+    "Sleeps 2",
+    "1 queen bed",
+    "Garden"
+   ],
+   "desc": "An antique Indonesian house of carved timber, with a four-poster bed, a quiet sitting area and a terrace of its own above the garden. Mornings begin slowly here: coffee on the terrace, water running through the irrigation channels, and nothing to do until you decide otherwise.",
+   "inc": [
+    [
+     "Complimentary Wi-Fi",
+     ""
+    ],
+    [
+     "Complimentary bottled water",
+     ""
+    ],
+    [
+     "Separate sitting area",
+     ""
+    ],
+    [
+     "Ceiling fan",
+     ""
+    ],
+    [
+     "Bathroom with shower and bidet",
+     ""
+    ],
+    [
+     "Daily housekeeping",
+     ""
+    ],
+    [
+     "Infinity pool, garden and library",
+     ""
+    ],
+    [
+     "Complimentary parking",
+     ""
+    ]
+   ],
+   "exc": [
+    [
+     "Breakfast",
+     "Cooked to order, surcharge"
+    ],
+    [
+     "Airport transfer",
+     "Round trip, surcharge"
+    ],
+    [
+     "Massage and spa treatments",
+     ""
+    ],
+    [
+     "Restaurant and bar",
+     ""
+    ],
+    [
+     "Laundry and dry cleaning",
+     ""
+    ]
+   ],
+   "alts": [
+    "Canopy bed with white netting in a sunlit timber room",
+    "Timber bungalow interior with bed and terrace doors",
+    "Bright bathroom with plants",
+    "Rice fields near the bungalows",
+    "Floating breakfast in the pool"
+   ]
+  },
+  "family": {
+   "name": "Family Bungalow",
+   "short": "The largest house on the estate, generous enough for a family or two couples travelling together.",
+   "card": [
+    "100 m² · sleeps 4",
+    "2 queen beds",
+    "Garden view, separate sitting area"
+   ],
+   "title": "Family Bungalow for Four near Ubud",
+   "meta": "The largest house at Hati Padi: 100 m², two queen beds and a separate sitting area for families or two couples, steps from the infinity pool. Book direct.",
+   "facts": [
+    "100 m²",
+    "Sleeps 4",
+    "2 queen beds",
+    "Garden"
+   ],
+   "desc": "The largest house on the estate, with two queen beds and a separate sitting area, made for families or two couples travelling together. Children swim in the pool while you linger on the terrace over coffee. The same antique timber and rice-field quiet, with a great deal more room.",
+   "inc": [
+    [
+     "Complimentary Wi-Fi",
+     ""
+    ],
+    [
+     "Complimentary bottled water",
+     ""
+    ],
+    [
+     "Separate sitting area",
+     ""
+    ],
+    [
+     "Ceiling fans",
+     ""
+    ],
+    [
+     "Bathroom with shower and bidet",
+     ""
+    ],
+    [
+     "Daily housekeeping",
+     ""
+    ],
+    [
+     "Infinity pool, garden and library",
+     ""
+    ],
+    [
+     "Complimentary parking",
+     ""
+    ]
+   ],
+   "exc": [
+    [
+     "Breakfast",
+     "Cooked to order, surcharge"
+    ],
+    [
+     "Babysitting",
+     "Surcharge"
+    ],
+    [
+     "Airport transfer",
+     "Round trip, surcharge"
+    ],
+    [
+     "Massage and spa treatments",
+     ""
+    ],
+    [
+     "Restaurant and bar",
+     ""
+    ]
+   ],
+   "alts": [
+    "Bright bedroom with two beds",
+    "Living area with wooden furniture",
+    "Bright bathroom with plants",
+    "Guest relaxing by the pool",
+    "Breakfast bowl on a wooden table"
+   ]
+  },
+  "double": {
+   "name": "Double Room",
+   "short": "A calm, comfortable room for two, a few steps from the pool and the garden.",
+   "card": [
+    "25 m² · sleeps 2",
+    "1 queen bed",
+    "Garden view"
+   ],
+   "title": "Double Room for Two by the Garden",
+   "meta": "A 25 m² double room near Ubud with a queen bed and a sitting area, a few steps from the pool and garden of Hati Padi. Book direct on WhatsApp.",
+   "facts": [
+    "25 m²",
+    "Sleeps 2",
+    "1 queen bed",
+    "Garden"
+   ],
+   "desc": "A calm, comfortable room for two, a few steps from the pool and the garden. Everything you need for a few quiet nights in Kelusa, at the same unhurried pace, with the rice fields just beyond the garden wall.",
+   "inc": [
+    [
+     "Complimentary Wi-Fi",
+     ""
+    ],
+    [
+     "Complimentary bottled water",
+     ""
+    ],
+    [
+     "Sitting area",
+     ""
+    ],
+    [
+     "Ceiling fan",
+     ""
+    ],
+    [
+     "Bathroom with shower and bidet",
+     ""
+    ],
+    [
+     "Daily housekeeping",
+     ""
+    ],
+    [
+     "Infinity pool, garden and library",
+     ""
+    ],
+    [
+     "Complimentary parking",
+     ""
+    ]
+   ],
+   "exc": [
+    [
+     "Breakfast",
+     "Cooked to order, surcharge"
+    ],
+    [
+     "Airport transfer",
+     "Round trip, surcharge"
+    ],
+    [
+     "Massage and spa treatments",
+     ""
+    ],
+    [
+     "Restaurant and bar",
+     ""
+    ],
+    [
+     "Laundry and dry cleaning",
+     ""
+    ]
+   ],
+   "alts": [
+    "Room with wooden furniture and patterned tiles",
+    "Bright bedroom with white linen",
+    "Bright bathroom with plants",
+    "Infinity pool above green paddies",
+    "Breakfast by the pool"
+   ]
+  }
+ },
+ "offer_ui": {
+  "crumb": "Offers",
+  "tag": "Proposed offer · for the owner to confirm",
+  "includes": "The offer includes",
+  "excludes": "Not included",
+  "terms": "Terms",
+  "policy": "Check-in from 14:00 until midnight, check-out before 12:00. Minimum check-in age 17. Pets are not permitted. Visa and Mastercard accepted.",
+  "also_k": "Also at Hati Padi",
+  "also_h": "Other offers"
+ },
+ "offers": {
+  "long": {
+   "name": "Stay longer, slow down",
+   "short": "Four nights or more, booked direct: breakfast each morning and a late check-out on your final day.",
+   "title": "Stay Longer: Daily Breakfast and Late Check-out",
+   "meta": "Stay four nights or more at Hati Padi Cottages near Ubud, booked direct, with daily breakfast for two and a late check-out on your final day.",
+   "facts_l": [
+    "Minimum stay",
+    "Rooms",
+    "Booking",
+    "Valid"
+   ],
+   "facts": [
+    "4 nights",
+    "All room types",
+    "Direct only",
+    "All year (to confirm)"
+   ],
+   "desc": "The paddies make more sense after a few days. Stay four nights or more, book with us directly, and breakfast is on us each morning, with a later check-out on your final day so there is no rush to leave the terrace.",
+   "inc": [
+    [
+     "Daily breakfast for two",
+     "Normally a surcharge"
+    ],
+    [
+     "Late check-out on your final day",
+     "Until 14:00, subject to availability"
+    ],
+    [
+     "Complimentary Wi-Fi and parking",
+     ""
+    ],
+    [
+     "Infinity pool, garden and library",
+     ""
+    ]
+   ],
+   "exc": [
+    [
+     "Airport transfer",
+     "Surcharge"
+    ],
+    [
+     "Massage and spa treatments",
+     ""
+    ],
+    [
+     "Lunch, dinner and drinks",
+     ""
+    ]
+   ],
+   "terms": [
+    "Minimum of four consecutive nights.",
+    "Book directly via WhatsApp; cannot be combined with other offers.",
+    "Late check-out depends on the following booking.",
+    "Proposed offer; details to be confirmed with the owner."
+   ],
+   "alts": [
+    "Light living room with rattan details",
+    "Canopy bed in a timber bungalow",
+    "Breakfast by the pool",
+    "Rice fields around Kelusa",
+    "Guest reading by the pool"
+   ],
+   "addons": [
+    "Nothing for now",
+    "Balinese massage",
+    "Dinner by the pool",
+    "Massage and dinner"
+   ]
+  },
+  "golden": {
+   "name": "Golden hour for two",
+   "short": "A Balinese massage for two, then dinner by the pool as the fields turn amber. Two nights or more.",
+   "title": "Golden Hour for Two: Massage and Dinner by the Pool",
+   "meta": "A romantic stay near Ubud: two nights or more in a Bungalow, Balinese massage for two, dinner by the pool at dusk, daily breakfast and flowers on arrival.",
+   "facts_l": [
+    "Minimum stay",
+    "Room",
+    "Ideal for",
+    "Valid"
+   ],
+   "facts": [
+    "2 nights",
+    "Bungalow",
+    "Couples",
+    "All year (to confirm)"
+   ],
+   "desc": "For couples, honeymooners and anyone in need of a slower weekend. Give the late afternoon to a Balinese massage for two, then sit down to dinner by the pool as the light falls behind the palms and the fields turn amber.",
+   "inc": [
+    [
+     "Balinese massage for two",
+     "60 minutes (to confirm)"
+    ],
+    [
+     "Dinner for two by the pool",
+     "Set menu, one evening"
+    ],
+    [
+     "Daily breakfast for two",
+     ""
+    ],
+    [
+     "Flowers in the room on arrival",
+     ""
+    ]
+   ],
+   "exc": [
+    [
+     "Drinks with dinner",
+     ""
+    ],
+    [
+     "Airport transfer",
+     "Surcharge"
+    ],
+    [
+     "Additional treatments",
+     ""
+    ]
+   ],
+   "terms": [
+    "Minimum of two consecutive nights in a Bungalow.",
+    "Massage and dinner are reserved for one evening of your stay.",
+    "Book directly via WhatsApp; cannot be combined with other offers.",
+    "Proposed offer; details to be confirmed with the owner."
+   ],
+   "alts": [
+    "Balinese oil massage",
+    "Dinner table set at dusk",
+    "Canopy bed in a timber bungalow",
+    "Floating breakfast in the pool",
+    "Bright bathroom with plants"
+   ],
+   "addons": [
+    "Nothing for now",
+    "An additional massage",
+    "A second dinner by the pool"
+   ]
+  },
+  "family": {
+   "name": "Family days in the fields",
+   "short": "Three nights or more in the Family Bungalow, breakfast for four and a babysitting session so the grown-ups get an evening too.",
+   "title": "Family Days in the Fields: Family Bungalow Offer",
+   "meta": "Three nights or more in the 100 m² Family Bungalow near Ubud, with daily breakfast for four and a babysitting session so the grown-ups get an evening too.",
+   "facts_l": [
+    "Minimum stay",
+    "Room",
+    "Sleeps",
+    "Valid"
+   ],
+   "facts": [
+    "3 nights",
+    "Family Bungalow",
+    "Up to 4",
+    "School holidays (to confirm)"
+   ],
+   "desc": "The Family Bungalow sleeps four, the pool is a few steps away, and the rice fields make the finest playground for miles. Stay three nights or more and we add breakfast for the whole family and a babysitting session, so the grown-ups have an evening of their own.",
+   "inc": [
+    [
+     "Daily breakfast for up to four",
+     ""
+    ],
+    [
+     "One babysitting session",
+     "2 hours (to confirm)"
+    ],
+    [
+     "Family Bungalow, 100 m²",
+     "Two queen beds"
+    ],
+    [
+     "Infinity pool, garden and library",
+     ""
+    ]
+   ],
+   "exc": [
+    [
+     "Airport transfer",
+     "Surcharge"
+    ],
+    [
+     "Additional babysitting",
+     "Surcharge"
+    ],
+    [
+     "Lunch, dinner and drinks",
+     ""
+    ]
+   ],
+   "terms": [
+    "Minimum of three consecutive nights in the Family Bungalow.",
+    "Babysitting is booked in advance, subject to availability.",
+    "Book directly via WhatsApp; cannot be combined with other offers.",
+    "Proposed offer; details to be confirmed with the owner."
+   ],
+   "alts": [
+    "Guest relaxing by the pool",
+    "Family Bungalow with two queen beds",
+    "Breakfast bowl on a wooden table",
+    "Infinity pool above green paddies",
+    "Rice fields around Kelusa"
+   ],
+   "addons": [
+    "Nothing for now",
+    "Balinese massage",
+    "Dinner by the pool",
+    "Additional babysitting"
+   ]
+  }
+ },
+ "e404": {
+  "title": "Page not found",
+  "h": "This path leads into the paddies.",
+  "p": "The page you are looking for has moved or no longer exists.",
+  "btn": "Back to the homepage"
+ }
+}
