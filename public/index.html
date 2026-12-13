@@ -162,49 +162,52 @@ body:not(.ready) .zoom{--z:1.2!important}
 .story{position:relative;height:calc(100svh + 6 * 75svh)}
 .stk{position:sticky;top:0;height:100svh;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);padding:96px max(5vw,16px) 40px;align-items:center;max-width:1400px;margin:0 auto}
 .stitle{margin-bottom:22px}
-.steps{list-style:none;margin:0;padding:0 0 0 22px;position:relative}
-.steps::before{content:"";position:absolute;left:5px;top:8px;bottom:8px;width:1px;background:var(--line)}
-.steps>li{position:relative;padding:7px 0}
-.steps>li::before{content:"";position:absolute;left:-21px;top:15px;width:9px;height:9px;border-radius:50%;background:#fff;border:1.5px solid #cfc6b6;transition:.3s}
-.steps>li.done::before{background:var(--goldsoft);border-color:var(--goldsoft)}
-.steps>li.on::before{background:#1E1E1E;border-color:#1E1E1E;transform:scale(1.25)}
-.steps button{all:unset;cursor:pointer;display:flex;gap:10px;align-items:baseline;font:17px Marcellus,serif;color:var(--mute);transition:color .3s}
-.steps button:focus-visible{outline:3px solid var(--goldsoft);outline-offset:3px}
+.steps{list-style:none;margin:0;padding:0 0 0 26px;position:relative}
+.steps>li{position:relative;padding:16px 0}
+.steps>li::before{content:"";position:absolute;left:-26px;top:25px;width:8px;height:8px;border-radius:50%;background:#6B7340;opacity:.35;transition:opacity .3s,transform .3s}
+.steps>li.done::before{opacity:.7}
+.steps>li.on::before{opacity:1;transform:scale(1.4)}
+.steps button{all:unset;cursor:pointer;display:flex;gap:12px;align-items:baseline;font:18px Marcellus,serif;color:var(--mute);transition:color .3s}
+.steps button:focus-visible{outline:3px solid #8A8F55;outline-offset:3px}
 .steps>li.on button{color:var(--ink);font-size:clamp(24px,2.4vw,32px)}
-.steps button em{font:500 14px "Instrument Sans",sans-serif;font-style:normal;color:var(--gold)}
+.steps button em{font:500 14px "Instrument Sans",sans-serif;font-style:normal;color:#6B7340}
 .sbody{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s ease}
 .steps>li.on .sbody{grid-template-rows:1fr}
 .sbody>div{overflow:hidden}
-.sbody p{margin:10px 0 6px;color:var(--mute);font-size:15.5px;max-width:46ch}
-.sbody ul{margin:0 0 6px;padding-left:18px;font-size:15px}
-.sbody .btn{margin:8px 0 4px;min-height:42px}
-.snote{margin-top:18px}
-.smap{position:relative;height:min(78svh,680px);border-radius:10px;overflow:hidden;background:#F5F3EF;border:1px solid var(--line)}
+.sbody p{margin:12px 0 8px;color:var(--mute);font-size:15.5px;max-width:46ch;line-height:1.6}
+.sbody ul{margin:0 0 8px;padding-left:18px;font-size:15px;line-height:1.7}
+.sbody .btn{margin:10px 0 4px;min-height:42px}
+.snote{margin-top:22px}
+.smap{position:relative;height:min(82svh,720px);overflow:hidden;background:#fff;-webkit-mask-image:radial-gradient(ellipse 72% 70% at 50% 50%,#000 58%,transparent 100%);mask-image:radial-gradient(ellipse 72% 70% at 50% 50%,#000 58%,transparent 100%)}
 #svmap{position:absolute;inset:0;width:100%;height:100%}
-#svmap .sea{fill:#F5F3EF}
-#svmap .land{fill:#fff;stroke:#d6cdbd;stroke-width:1.5;stroke-linejoin:round;vector-effect:non-scaling-stroke}
-#svmap .rt{fill:none;stroke:#B8995A;stroke-width:2.5;stroke-linecap:round;vector-effect:non-scaling-stroke}
-#svmap .rt.on{stroke:#1E1E1E}
-.ov{position:absolute;inset:0;pointer-events:none}
+#svmap .sea{fill:#fff}
+#svmap .land{fill:#F3F4EB;stroke:#D9DBC6;stroke-width:1;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+#roads path{fill:none;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke;transition:opacity .4s}
+#roads .r1{stroke:#B9BC96;stroke-width:1.3}
+#roads .r2{stroke:#CCCFB0;stroke-width:.9}
+#roads .r3{stroke:#D8DAC3;stroke-width:.7}
+#svmap .rt{fill:none;stroke:#8A8F55;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke;opacity:.75}
+#svmap .rt.on{stroke:#4F5528;stroke-width:3.2;opacity:1}
 .mk{position:absolute;transform:translate(-50%,-50%);transition:opacity .4s}
-.mk i{display:block;width:12px;height:12px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 3px #fff}
-.mk.hp i{width:16px;height:16px;background:#1E1E1E}
-.mk b{position:absolute;left:18px;top:50%;transform:translateY(-50%);white-space:nowrap;background:#fff;border:1px solid var(--line);border-radius:10px;padding:5px 10px;font:600 14px "Instrument Sans",sans-serif;opacity:0;transition:opacity .4s}
-.mk b small{display:block;font-weight:500;color:var(--gold);font-size:13px}
-.mk.hp b{background:#1E1E1E;color:#fff;border-color:#1E1E1E;font:17px Marcellus,serif;opacity:1}
-.mk.hp b small{color:#e2cfa4;font-family:"Instrument Sans",sans-serif}
+.mk i{display:block;width:11px;height:11px;border-radius:50%;background:#6B7340;box-shadow:0 0 0 3px rgba(255,255,255,.9)}
+.mk.hp i{width:15px;height:15px;background:#4F5528}
+.mk b{position:absolute;left:18px;top:50%;transform:translateY(-50%);white-space:nowrap;background:rgba(255,255,255,.92);border-radius:10px;box-shadow:0 4px 14px rgba(60,64,30,.12);padding:5px 10px;font:600 14px "Instrument Sans",sans-serif;opacity:0;transition:opacity .4s}
+.mk b small{display:block;font-weight:500;color:#6B7340;font-size:13px}
+.mk.hp b{background:#4F5528;color:#fff;font:17px Marcellus,serif;opacity:1}
+.mk.hp b small{color:#dfe2c4;font-family:"Instrument Sans",sans-serif}
 .mk.left b{left:auto;right:18px}
 .mk.on b{opacity:1}
 .mk.off{opacity:0}
-.ctx{position:absolute;transform:translate(-50%,-50%);font:italic 14px Marcellus,serif;color:#a89d8b;white-space:nowrap}
+.ctx{position:absolute;transform:translate(-50%,-50%);font:italic 14px Marcellus,serif;color:#9a9d7c;transition:opacity .4s;white-space:nowrap}
 @media(max-width:860px){
  .story{height:calc(100svh + 6 * 65svh)}
  .stk{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr);padding:72px 16px 16px;gap:12px;align-items:start}
- .smap{order:-1;height:42svh}
+ .smap{order:-1;height:44svh;-webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent)}
  .stitle{display:none}
  .steps>li:not(.on){display:none}
- .steps{padding-left:0}.steps::before,.steps>li::before{display:none}
+ .steps{padding-left:0}.steps>li::before{display:none}.steps>li{padding:4px 0}
  .snote{display:none}
+ .ov.z .mk.hp b{opacity:0}
 }
 /* instagram */
 .ig{background:var(--stone)}
@@ -329,7 +332,7 @@ footer a{color:#F1EDE4}
    <p class="note snote">Approximate drive times from Hati Padi, without heavy traffic. Scroll to explore.</p>
   </div>
   <div class="smap" id="smap">
-   <svg id="svmap" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect x="-500" y="-500" width="2000" height="1600" class="sea"/><path class="land" d="M850.8 447.0L869.4 450.8L880.1 468.5L888.1 486.2L901.4 501.4L906.8 522.9L893.4 536.8L880.1 552.0L858.8 545.6L818.8 517.8L805.4 502.6L794.8 498.9L792.1 495.1L794.8 490.0L818.8 455.9L826.8 449.5L840.1 452.1L850.8 447.0ZM904.1 163.8L928.1 186.5L957.4 205.5L973.4 228.2L962.8 261.1L954.8 268.7L933.4 288.9L917.4 296.5L901.4 316.8L893.4 323.1L840.1 326.9L832.1 330.7L826.8 347.1L813.4 358.5L714.8 395.2L682.8 414.1L658.8 440.7L642.8 471.0L632.1 482.4L616.1 487.5L602.8 492.5L594.8 506.4L597.4 524.1L608.1 538.1L613.4 533.0L610.8 530.5L602.8 517.8L616.1 512.8L621.4 525.4L618.8 562.1L613.4 569.7L602.8 576.0L589.4 582.3L578.8 584.8L560.1 586.1L544.1 584.8L528.1 581.0L514.8 572.2L514.8 560.8L530.8 549.4L562.8 533.0L570.8 522.9L578.8 506.4L581.4 488.7L576.1 474.8L573.4 469.8L560.1 443.2L554.8 440.7L546.8 438.2L541.4 435.6L520.1 419.2L512.1 407.8L506.8 397.7L501.4 386.3L488.1 374.9L461.4 358.5L410.8 310.4L389.4 297.8L293.4 251.0L264.1 245.9L176.1 245.9L152.1 237.1L128.1 219.4L109.4 197.9L50.8 110.6L34.8 38.6L40.1 18.3L61.4 14.5L77.4 15.8L88.1 22.1L93.4 32.2L104.1 43.6L114.8 47.4L125.4 44.9L146.8 31.0L157.4 38.6L173.4 42.4L202.8 46.2L216.1 48.7L338.8 91.7L365.4 82.8L432.1 82.8L461.4 76.5L490.8 55.0L544.1 1.9L573.4 -10.7L586.8 -10.7L602.8 -8.2L618.8 -1.9L632.1 7.0L642.8 14.5L693.4 25.9L816.1 76.5L840.1 92.9L864.1 113.2L904.1 163.8Z"/><g id="routes"></g></svg>
+   <svg id="svmap" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect x="-500" y="-500" width="2000" height="1600" class="sea"/><path class="land" d="M850.8 447.0L869.4 450.8L880.1 468.5L888.1 486.2L901.4 501.4L906.8 522.9L893.4 536.8L880.1 552.0L858.8 545.6L818.8 517.8L805.4 502.6L794.8 498.9L792.1 495.1L794.8 490.0L818.8 455.9L826.8 449.5L840.1 452.1L850.8 447.0ZM904.1 163.8L928.1 186.5L957.4 205.5L973.4 228.2L962.8 261.1L954.8 268.7L933.4 288.9L917.4 296.5L901.4 316.8L893.4 323.1L840.1 326.9L832.1 330.7L826.8 347.1L813.4 358.5L714.8 395.2L682.8 414.1L658.8 440.7L642.8 471.0L632.1 482.4L616.1 487.5L602.8 492.5L594.8 506.4L597.4 524.1L608.1 538.1L613.4 533.0L610.8 530.5L602.8 517.8L616.1 512.8L621.4 525.4L618.8 562.1L613.4 569.7L602.8 576.0L589.4 582.3L578.8 584.8L560.1 586.1L544.1 584.8L528.1 581.0L514.8 572.2L514.8 560.8L530.8 549.4L562.8 533.0L570.8 522.9L578.8 506.4L581.4 488.7L576.1 474.8L573.4 469.8L560.1 443.2L554.8 440.7L546.8 438.2L541.4 435.6L520.1 419.2L512.1 407.8L506.8 397.7L501.4 386.3L488.1 374.9L461.4 358.5L410.8 310.4L389.4 297.8L293.4 251.0L264.1 245.9L176.1 245.9L152.1 237.1L128.1 219.4L109.4 197.9L50.8 110.6L34.8 38.6L40.1 18.3L61.4 14.5L77.4 15.8L88.1 22.1L93.4 32.2L104.1 43.6L114.8 47.4L125.4 44.9L146.8 31.0L157.4 38.6L173.4 42.4L202.8 46.2L216.1 48.7L338.8 91.7L365.4 82.8L432.1 82.8L461.4 76.5L490.8 55.0L544.1 1.9L573.4 -10.7L586.8 -10.7L602.8 -8.2L618.8 -1.9L632.1 7.0L642.8 14.5L693.4 25.9L816.1 76.5L840.1 92.9L864.1 113.2L904.1 163.8Z"/><g id="roads"><path class="r3"/><path class="r2"/><path class="r1"/></g><g id="routes"></g></svg>
    <div class="ov" id="ov"></div>
   </div>
  </div>
@@ -514,43 +517,48 @@ sync();
 const svg=$('svmap'),box=$('smap'),ov=$('ov'),routes=$('routes');
 const PT={"hp": [631.7, 276.7], "teg": [651.1, 271.5], "camp": [632.6, 324.3], "pal": [638.9, 327.2], "mf": [635.9, 336.1], "dps": [568.5, 507.9]};
 const places=[
- {k:'hp',n:'Hati Padi Cottages',t:'Kelusa, Payangan',cam:[628,292,320],side:'l',html:`<p>Kelusa sits in the green hills of Payangan. Close enough for dinner in Ubud, far enough to hear only water moving between the terraces.</p><p><b>Jl. Raya Kelusa No. 18, Payangan, Gianyar, Bali 80572</b></p><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Hati+Padi+Cottages+Kelusa+Payangan+Bali">Open in Google Maps</a>`},
- {k:'teg',n:'Tegallalang Rice Terrace',t:'~7 min',side:'r',cam:[642,278,150],html:`<p>Bali's most photographed rice terraces, carved into a steep valley and still watered by the centuries-old subak irrigation system.</p><ul><li>Go at sunrise, before the tour buses</li><li>Valley swings and walking trails between the paddies</li><li>Cafés along the ridge with terrace views</li></ul>`},
- {k:'camp',n:'Campuhan Ridge Walk',t:'~11 min',side:'l',cam:[634,304,180],html:`<p>An easy paved path along a grassy ridge between two river valleys, right at the edge of Ubud.</p><ul><li>About 2 km, mostly flat</li><li>Best at sunrise or late afternoon light</li><li>Ends near rice-field cafés in Bangkiang Sidem</li></ul>`},
- {k:'pal',n:'Ubud Palace',t:'~12–15 min',side:'r',cam:[637,306,180],html:`<p>Puri Saren Agung, the royal palace in the centre of Ubud and the heart of its arts scene.</p><ul><li>Carved stone gates and courtyards</li><li>Evening Legong and Barong dance performances</li><li>Ubud Art Market right across the street</li></ul>`},
- {k:'mf',n:'Sacred Monkey Forest',t:'~15 min',side:'r',cam:[634,310,190],html:`<p>A temple forest sanctuary home to hundreds of long-tailed macaques, at the south end of Ubud.</p><ul><li>Moss-covered temples and giant banyan trees</li><li>A walkway across a jungle ravine</li><li>Keep sunglasses and snacks out of reach</li></ul>`},
- {k:'dps',n:'Ngurah Rai Airport',t:'~90 min',side:'r',cam:[600,392,560],html:`<p>Bali's international airport in the south, about an hour and a half from the paddies.</p><ul><li>We can arrange a car, about IDR 425,000 each way (to confirm)</li><li>Allow extra time in afternoon traffic</li><li>Share your flight time when you book</li></ul>`}
+ {k:'hp',n:'Hati Padi Cottages',t:'Kelusa, Payangan',cam:[630,290,260],side:'l',html:`<p>Kelusa sits in the green hills of Payangan. Close enough for dinner in Ubud, far enough to hear only water moving between the terraces.</p><p><b>Jl. Raya Kelusa No. 18, Payangan, Gianyar, Bali 80572</b></p><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Hati+Padi+Cottages+Kelusa+Payangan+Bali">Open in Google Maps</a>`},
+ {k:'teg',n:'Tegallalang Rice Terrace',t:'~15 min',side:'r',cam:[644,280,150],html:`<p>Bali's most photographed rice terraces, carved into a steep valley and still watered by the centuries-old subak irrigation system.</p><ul><li>Go at sunrise, before the tour buses</li><li>Valley swings and walking trails between the paddies</li><li>Cafés along the ridge with terrace views</li></ul>`},
+ {k:'camp',n:'Campuhan Ridge Walk',t:'~20 min',side:'l',cam:[634,302,170],html:`<p>An easy paved path along a grassy ridge between two river valleys, right at the edge of Ubud.</p><ul><li>About 2 km, mostly flat</li><li>Best at sunrise or late afternoon light</li><li>Ends near rice-field cafés in Bangkiang Sidem</li></ul>`},
+ {k:'pal',n:'Ubud Palace',t:'~20 min',side:'r',cam:[637,304,175],html:`<p>Puri Saren Agung, the royal palace in the centre of Ubud and the heart of its arts scene.</p><ul><li>Carved stone gates and courtyards</li><li>Evening Legong and Barong dance performances</li><li>Ubud Art Market right across the street</li></ul>`},
+ {k:'mf',n:'Sacred Monkey Forest',t:'~25 min',side:'r',cam:[634,308,185],html:`<p>A temple forest sanctuary home to hundreds of long-tailed macaques, at the south end of Ubud.</p><ul><li>Moss-covered temples and giant banyan trees</li><li>A walkway across a jungle ravine</li><li>Keep sunglasses and snacks out of reach</li></ul>`},
+ {k:'dps',n:'Ngurah Rai Airport',t:'~75–90 min',side:'r',cam:[505,300,1060],html:`<p>Bali's international airport in the south, about 45 km and 75 to 90 minutes from the paddies.</p><ul><li>We can arrange a car, about IDR 425,000 each way (to confirm)</li><li>Allow extra time in afternoon traffic</li><li>Share your flight time when you book</li></ul>`}
 ];
-const ctx=[['Bali Sea',430,70],['Indian Ocean',420,520],['Mount Batur',722,130],['Denpasar',604,436],['Kuta',552,470],['Ubud',660,318],['Payangan',600,250]];
+const ctx=[['Bali Sea',560,-40,1],['Indian Ocean',420,560,1],['Mount Batur',722,130,1],['Denpasar',604,436,1],['Kuta',552,480,1],['Singaraja',511,52,1],['Ubud',662,318],['Payangan',604,255]];
 $('steps').innerHTML=places.map((p,i)=>`<li data-i="${i}"><button type="button">${p.n}${i?`<em>${p.t}</em>`:''}</button><div class="sbody"><div>${p.html}</div></div></li>`).join('');
 const lis=[...$('steps').children];
-ov.innerHTML=ctx.map(c=>`<span class="ctx" data-x="${c[1]}" data-y="${c[2]}">${c[0]}</span>`).join('')+places.map((p,i)=>`<div class="mk ${p.k==='hp'?'hp on':''} ${p.side==='l'?'left':''}" data-i="${i}" data-x="${PT[p.k][0]}" data-y="${PT[p.k][1]}"><i></i><b>${p.n}<small>${p.t}</small></b></div>`).join('');
+ov.innerHTML=ctx.map(c=>`<span class="ctx" data-far="${c[3]||0}" data-x="${c[1]}" data-y="${c[2]}">${c[0]}</span>`).join('')+places.map((p,i)=>`<div class="mk ${p.k==='hp'?'hp on':''} ${p.side==='l'?'left':''}" data-side="${p.side}" data-i="${i}" data-x="${PT[p.k][0]}" data-y="${PT[p.k][1]}"><i></i><b>${p.n}<small>${p.t}</small></b></div>`).join('');
 const mks=[...ov.querySelectorAll('.mk')],ctxs=[...ov.querySelectorAll('.ctx')];
-// curved routes from HP
-const H=PT.hp;
-const curve=k=>{const D=PT[k],mx=(H[0]+D[0])/2,my=(H[1]+D[1])/2,dx=D[0]-H[0],dy=D[1]-H[1];const bend=.28;return [H,[mx-dy*bend,my+dx*bend],D]};
-const qpt=(c,t)=>{const [a,b,d]=c,u=1-t;return [u*u*a[0]+2*u*t*b[0]+t*t*d[0],u*u*a[1]+2*u*t*b[1]+t*t*d[1]]};
+// real road routes from HP (OpenStreetMap via Overture)
 routes.innerHTML=places.slice(1).map(p=>`<path class="rt" data-k="${p.k}"/>`).join('');
-const rts=[...routes.children],curves=places.slice(1).map(p=>curve(p.k));
-const prog=curves.map(()=>0),tgt=curves.map(()=>0);
-const drawRoute=i=>{const c=curves[i],n=48,m=Math.round(n*prog[i]);if(m<1){rts[i].setAttribute('d','');return}let d='';for(let j=0;j<=m;j++){const q=qpt(c,j/n);d+=(j?'L':'M')+q[0].toFixed(1)+' '+q[1].toFixed(1)}rts[i].setAttribute('d',d)};
+const rts=[...routes.children];let lines=places.slice(1).map(p=>[PT.hp,PT[p.k]]),cum=[];
+const mkCum=()=>{cum=lines.map(l=>{const c=[0];for(let j=1;j<l.length;j++)c.push(c[j-1]+Math.hypot(l[j][0]-l[j-1][0],l[j][1]-l[j-1][1]));return c})};mkCum();
+const prog=lines.map(()=>0),tgt=lines.map(()=>0);
+const drawRoute=i=>{const l=lines[i],c=cum[i],T=c[c.length-1]*prog[i];if(prog[i]<=0){rts[i].setAttribute('d','');return}
+ let d='M'+l[0][0]+' '+l[0][1];for(let j=1;j<l.length;j++){if(c[j]<=T){d+='L'+l[j][0]+' '+l[j][1]}else{const f=(T-c[j-1])/(c[j]-c[j-1]||1);d+='L'+(l[j-1][0]+(l[j][0]-l[j-1][0])*f).toFixed(2)+' '+(l[j-1][1]+(l[j][1]-l[j-1][1])*f).toFixed(2);break}}rts[i].setAttribute('d',d)};
+const roadEls=[...$('roads').children];
+fetch('data/map.json').then(r=>r.json()).then(m=>{roadEls[0].setAttribute('d',m.roads.min);roadEls[1].setAttribute('d',m.roads.mid);roadEls[2].setAttribute('d',m.roads.maj);
+ lines=places.slice(1).map(p=>[PT.hp,...m.routes[p.k],PT[p.k]]);mkCum();rts.forEach((r,i)=>drawRoute(i));place()}).catch(()=>{});
 // camera
-let cam=places[0].cam.slice(),from=cam.slice(),to=cam.slice(),t0=0;const DUR=RM?1:1300;
+let cam=places[0].cam.slice(),from=cam.slice(),to=cam.slice(),t0=0,DUR=RM?1:1300;
 const ease=x=>x<.5?4*x*x*x:1-((-2*x+2)**3)/2;
-const place=()=>{const W=box.clientWidth,Hh=box.clientHeight;if(!W)return;const w=cam[2]*(W<560?1.1:1),h=w*Hh/W,x0=cam[0]-w/2,y0=cam[1]-h/2;
+const place=()=>{const W=box.clientWidth,Hh=box.clientHeight;if(!W)return;const w=cam[2]*(W<560?(cam[2]<600?1.5:.98):1),h=w*Hh/W,x0=cam[0]-w/2,y0=cam[1]-h/2;
  svg.setAttribute('viewBox',`${x0} ${y0} ${w} ${h}`);
- for(const el of [...mks,...ctxs]){el.style.left=((+el.dataset.x-x0)/w*W)+'px';el.style.top=((+el.dataset.y-y0)/h*Hh)+'px'}};
+ const cl=v=>Math.max(0,Math.min(1,v));roadEls[0].style.opacity=cl((520-w)/240);roadEls[1].style.opacity=cl((1100-w)/500);
+ ctxs.forEach(c=>c.style.opacity=(c.dataset.far==='1'?cl((w-380)/250):cl((560-w)/200)));
+ for(const el of [...mks,...ctxs]){const px=(+el.dataset.x-x0)/w*W;el.style.left=px+'px';el.style.top=((+el.dataset.y-y0)/h*Hh)+'px';
+  if(el.classList.contains('mk')){const lw=el.lastElementChild.offsetWidth+24;const pref=el.dataset.side==='l';el.classList.toggle('left',pref?px-lw>=0||px+lw>W:px+lw>W)}}};
 let raf=null;
 const loop=now=>{const k=Math.min(1,(now-t0)/DUR),e=ease(k);for(let j=0;j<3;j++)cam[j]=from[j]+(to[j]-from[j])*e;
- let busy=k<1;prog.forEach((v,i)=>{if(v!==tgt[i]){const step=RM?1:.025;prog[i]=tgt[i]>v?Math.min(tgt[i],v+step):Math.max(tgt[i],v-step*2);busy=true}drawRoute(i)});
+ let busy=k<1;prog.forEach((v,i)=>{if(v!==tgt[i]){const step=RM?1:(i===4?.008:.022);prog[i]=tgt[i]>v?Math.min(tgt[i],v+step):Math.max(tgt[i],v-step*2);busy=true}drawRoute(i)});
  place();raf=busy?requestAnimationFrame(loop):null};
 let cur=-1;
 const setStep=i=>{if(i===cur)return;cur=i;
  lis.forEach((l,j)=>{l.classList.toggle('on',j===i);l.classList.toggle('done',j<i)});
- mks.forEach((m,j)=>{m.classList.toggle('on',j===0||j===i);m.classList.toggle('off',j>i)});
+ ov.classList.toggle('z',i>0);mks.forEach((m,j)=>{m.classList.toggle('on',j===0||j===i);m.classList.toggle('off',j>i)});
  rts.forEach((r,j)=>r.classList.toggle('on',j+1===i));
  tgt.forEach((_,j)=>tgt[j]=j+1<=i?1:0);
- from=cam.slice();to=places[i].cam.slice();t0=performance.now();if(!raf)raf=requestAnimationFrame(loop)};
+ from=cam.slice();to=places[i].cam.slice();DUR=RM?1:(i===5?2600:1300);t0=performance.now();if(!raf)raf=requestAnimationFrame(loop)};
 const story=$('location');
 const onS=()=>{const r=story.getBoundingClientRect(),range=story.offsetHeight-innerHeight;const p=Math.min(.999,Math.max(0,-r.top/Math.max(1,range)));setStep(Math.floor(p*places.length))};
 addEventListener('scroll',onS,{passive:true});
