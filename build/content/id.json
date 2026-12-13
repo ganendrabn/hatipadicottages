@@ -1,161 +1,800 @@
 {
-"lang":"id","hreflang":"id","locale":"id-ID","og_locale":"id_ID","label":"Bahasa Indonesia","short":"ID",
-"meta":{
- "home_title":"Hati Padi Cottages | Bungalow di Tengah Sawah dekat Ubud, Bali",
- "home_desc":"Tujuh bungalow kayu antik di tengah sawah Kelusa, dua puluh menit di utara Ubud. Kolam infinity, pijat Bali, dan dapur kami sendiri. Pesan langsung.",
- "suffix":"Hati Padi Cottages, Ubud",
- "schema_desc":"Penginapan butik kecil berisi tujuh bungalow kayu antik di tengah sawah Kelusa, Payangan, dua puluh menit di utara Ubud, Bali, dengan kolam infinity, restoran, pijat Bali, dan perpustakaan."
-},
-"ui":{
- "nav":["Menginap","Pengalaman","Penawaran"],"nav_label":"Utama","lang":"Bahasa","bali":"Bali","clock":"Waktu setempat di Bali (WITA, GMT+8)",
- "logo_alt":"Logo Hati Padi Cottages","wa_label":"Chat lewat WhatsApp","photos":"Foto","photo_prev":"Foto sebelumnya","photo_next":"Foto berikutnya",
- "view_room":"Lihat kamar","view_offer":"Lihat penawaran","ask_dates":"Tanyakan tanggal","prev_offer":"Penawaran sebelumnya","next_offer":"Penawaran berikutnya","show":"Tampilkan","slide":"Geser","dur":"±{} menit"
-},
-"home":{
- "kicker":"Hati Padi Cottages · Ubud, Bali",
- "tag":["Menepi ke ","sawah",""],
- "h1":"Hati Padi Cottages: bungalow kayu antik di tengah sawah Ubud, Bali",
- "cover_alt":"Kolam renang di samping vila putih di antara tanaman tropis",
- "intro_alt":"Bungalow beratap ilalang di sekitar kolam kecil",
- "intro_h":["“Hati padi” berarti ","jantungnya padi.",""],
- "intro_lede":"Tujuh rumah kayu ukir antik khas Indonesia, berdiri di antara terasering sawah Kelusa, dua puluh menit di utara Ubud.",
- "intro_p":"Kami sengaja membuatnya kecil. Berenang hingga tepi sawah, bersantap dari dapur kami sendiri, luangkan sore untuk pijat Bali atau sebuah buku dari perpustakaan. Transfer bandara dan jalan-jalan di sekitar Ubud, biar kami yang atur.",
- "facil":["Kolam infinity","Restoran dan layanan kamar","Pijat Bali","Perpustakaan","Taman tropis","Wi-Fi gratis","Parkir gratis","Pengasuh anak atas permintaan"],
- "stay_h":"Tiga cara menginap di tengah sawah",
- "stay_lede":"Setiap bungalow adalah rumah kayu antik dengan teras pribadi. Harga mengikuti musim dan tanggal menginap Anda, jadi setiap pertanyaan kami jawab secara personal.",
- "stay_note":"Luas kamar, tempat tidur, dan kapasitas sesuai daftar di Expedia dan Hotels.com, Desember 2026.",
- "exp_label":"Suasana di Hati Padi",
- "slides":[
-  {"w":"Menginap","h":"Rumah antik di antara sawah","p":"Tujuh bungalow kayu, masing-masing dengan teras yang terbuka ke arah sawah.","b1":"Cek ketersediaan","b2":"Lihat bungalow","alt":"Ranjang berkelambu di bungalow kayu dengan pemandangan taman"},
-  {"w":"Bersantap","h":"Dapur kami, di meja Anda atau di teras","p":"Hidangan dimasak saat dipesan di restoran, atau diantar ke bungalow Anda.","b1":"Rencanakan liburan","b2":"Lihat penawaran","alt":"Sarapan di meja kayu di teras"},
-  {"w":"Berenang","h":"Kolam infinity di atas sawah","p":"Berenang sampai ke tepi dan pandangi terasering tanpa penghalang.","b1":"Cek ketersediaan","b2":"Temukan kami","alt":"Kolam renang di samping vila putih"},
-  {"w":"Bersantai","h":"Senja, pijat, dan buku yang bagus","p":"Pijat Bali di area penginapan, perpustakaan yang tenang, dan sawah yang berubah keemasan menjelang pukul lima.","b1":"Rencanakan liburan","b2":"Baca ulasan","alt":"Kamar putih dengan sprei linen"}],
- "off_h":"Undangan dan penawaran",
- "off_lede":"Khusus untuk tamu yang memesan langsung kepada kami: sedikit lebih banyak waktu, sedikit lebih banyak perhatian.",
- "off_badge":"Usulan penawaran, menunggu konfirmasi pemilik",
- "off_label":"Penawaran",
- "rev_h":"Kata para tamu","rev_count":"274 ulasan di",
- "rev_note":"Pilihan ulasan Google terkini, sedikit diringkas. Bagian ini akan terhubung langsung ke Google saat peluncuran.",
- "rev_from":"Ditulis dalam bahasa Indonesia","rev_orig":"Ditulis dalam bahasa Inggris dan Indonesia",
- "reviews":[
-  {"m":"Local Guide · 5 tahun lalu","t":"Tempat menginap yang sangat menenangkan. Kalau Anda lelah dengan bisingnya kota, saya sangat merekomendasikan menginap di sini. Terutama di malam hari, suasana dan suara hewan malam membuat tidur jadi lebih nyenyak."},
-  {"m":"Local Guide · 6 tahun lalu","t":"Vila yang sangat nyaman di tengah sawah, suasananya damai. Konsep kayunya membuat kita serasa tinggal di desa zaman dulu. Sangat tradisional, tapi tidak ketinggalan zaman."},
-  {"m":"Local Guide · 5 tahun lalu","t":"Pemandangan pedesaan yang menyegarkan mata, ada kolam renang, kamar bersih dengan desain unik yang sangat instagramable, disediakan sabun, sampo, dan handuk, plus beberapa kucing yang menggemaskan."},
-  {"m":"9 tahun lalu","t":"Tempat yang sangat direkomendasikan di Ubud. Sangat cocok untuk pengantin baru yang mencari suasana tenang."}],
- "pband_alt":"Meja makan malam yang ditata saat senja","pband_h":"Senja, lalu makan malam.",
- "pband_p":"Menjelang pukul lima, cahaya turun di balik pohon kelapa dan sawah berubah keemasan. Tetaplah di sini untuk makan malam dari dapur kami.",
- "loc_label":"Lokasi dan tempat terdekat","loc_h":"Sawah yang tenang, dekat ke mana saja",
- "loc_note":"Perkiraan waktu tempuh dari Hati Padi, di luar jam macet. Gulir untuk menjelajah.",
- "maps_btn":"Buka di Google Maps",
- "places":[
-  {"n":"Hati Padi Cottages","t":"Kelusa, Payangan","p":"Kelusa berada di perbukitan hijau Payangan: cukup dekat untuk makan malam di Ubud, cukup jauh sehingga yang terdengar hanya gemericik air di antara terasering.","li":[]},
-  {"n":"Terasering Tegallalang","t":"15","p":"Terasering sawah paling banyak difoto di Bali, terpahat di lembah curam dan masih diairi oleh sistem subak yang berusia berabad-abad.","li":["Datang saat matahari terbit, sebelum bus wisata tiba","Ayunan lembah dan jalan setapak di antara sawah","Kafe di sepanjang punggung bukit dengan pemandangan terasering"]},
-  {"n":"Bukit Campuhan","t":"20","p":"Jalan setapak beraspal yang mudah di sepanjang punggung bukit berumput di antara dua lembah sungai, di tepi Ubud.","li":["Sekitar 2 km, sebagian besar datar","Paling indah saat matahari terbit atau cahaya sore","Berakhir di dekat kafe-kafe tepi sawah di Bangkiang Sidem"]},
-  {"n":"Puri Ubud","t":"20","p":"Puri Saren Agung, istana kerajaan di pusat Ubud sekaligus jantung kehidupan seninya.","li":["Gerbang dan halaman batu berukir","Tari Legong dan Barong di malam hari","Pasar Seni Ubud tepat di seberang jalan"]},
-  {"n":"Hutan Monyet Ubud","t":"25","p":"Hutan suci dengan pura di ujung selatan Ubud, rumah bagi ratusan monyet ekor panjang.","li":["Pura berlumut dan pohon beringin raksasa","Jembatan di atas jurang hutan","Simpan kacamata hitam dan camilan dari jangkauan monyet"]},
-  {"n":"Bandara Internasional Ngurah Rai","t":"75–90","p":"Bandara internasional Bali di selatan pulau, sekitar 45 km atau 75 hingga 90 menit dari sawah.","li":["Transfer bandara pulang-pergi atas permintaan (biaya tambahan)","Sediakan waktu ekstra saat lalu lintas sore","Sampaikan jadwal penerbangan Anda saat bertanya"]}],
- "ctx":["Laut Bali","Samudra Hindia","Gunung Batur","Denpasar","Kuta","Singaraja","Ubud","Payangan"],
- "ig_h":"Ikuti kami di Instagram","ig_note":"Akun menunggu konfirmasi · grid menampilkan unggahan terbaru setelah situs aktif","ig_btn":"Ikuti di Instagram","ig_alt":"Unggahan Instagram",
- "book_h":"Tanyakan tanggal menginap Anda",
- "book_lede":"Isi detailnya dan WhatsApp akan terbuka dengan pesan yang siap dikirim. Tanpa pembayaran, tanpa kewajiban.",
- "faq_h":"Informasi penting",
- "faq":[
-  ["Check-in dan check-out","Check-in mulai pukul 14:00 hingga tengah malam; check-out sebelum pukul 12:00. Tersedia check-in dan check-out ekspres. Usia minimum untuk check-in adalah 17 tahun."],
-  ["Transfer bandara","Kami dapat mengatur transfer pulang-pergi dari Bandara Internasional Ngurah Rai dengan biaya tambahan. Perjalanan memakan waktu sekitar 75 hingga 90 menit."],
-  ["Apakah Hati Padi cocok untuk anak-anak?","Ya. Bungalow Keluarga dapat ditempati empat orang dengan dua tempat tidur queen, dan pengasuh anak dapat diatur dengan biaya tambahan."],
-  ["Parkir dan Wi-Fi","Parkir gratis di lokasi dan Wi-Fi gratis di setiap kamar."],
-  ["Sarapan","Sarapan dimasak saat dipesan dan tersedia dengan biaya tambahan."],
-  ["Pembayaran","Kami menerima Visa dan Mastercard."],
-  ["Hewan peliharaan","Mohon maaf, kami tidak dapat menerima hewan peliharaan."]]
-},
-"form":{
- "ci":"Check-in","co":"Check-out","guests":"Tamu",
- "gopts":["1 dewasa","2 dewasa","2 dewasa + 1 anak","2 dewasa + 2 anak","3 dewasa","4 orang atau lebih"],
- "room":"Kamar","not_sure":"Belum yakin","name":"Nama Anda","name_ph":"Nama","notes":"Catatan lain",
- "notes_ph":"Transfer bandara, jam kedatangan, penawaran yang Anda lihat…","send":"Kirim lewat WhatsApp",
- "wa_note":"WhatsApp +62 852 3842 4055 (menunggu konfirmasi)","addon":"Tambahkan pengalaman",
- "detail_h":"Tanyakan tanggal Anda","detail_lede":"Tidak ada pembayaran di sini. WhatsApp terbuka dengan pesan siap kirim, dan kami membalas secara personal.",
- "msg":{"hi":"Halo Hati Padi, saya ingin menanyakan ketersediaan kamar.","ci":"Check-in","co":"Check-out","night":"malam","nights":"malam","guests":"Tamu","room":"Kamar","offer":"Penawaran","addon":"Tambahan","name":"Nama","notes":"Catatan"}
-},
-"footer":{
- "contact":"Kontak","come":["Ayo ","menginap",""],
- "intro":"Tujuh bungalow kayu antik di tengah sawah Kelusa. Beri tahu tanggal Anda; setiap pesan kami balas secara personal.",
- "bookings":"Reservasi","visit":"Alamat","explore":"Jelajahi","book_direct":"Pesan langsung","stay":"Menginap","location":"Lokasi",
- "small":"Cottages · Ubud","copy":"© 2026 Hati Padi Cottages | Kelusa, Bali",
- "credit":"Prototipe · foto stok dari Unsplash sampai foto asli dari pemilik tersedia · Instagram terhubung langsung saat peluncuran."
-},
-"room_ui":{
- "crumb":"Menginap","includes":"Sudah termasuk","excludes":"Tidak termasuk",
- "policy":"Check-in mulai pukul 14:00 hingga tengah malam, check-out sebelum pukul 12:00. Usia minimum check-in 17 tahun. Tidak boleh membawa hewan peliharaan. Menerima Visa dan Mastercard. Detail kamar sesuai daftar di Expedia dan Hotels.com.",
- "also_k":"Juga di Hati Padi","also_h":"Kamar lainnya",
- "facts":["Luas","Tamu","Tempat tidur","Pemandangan"],"facts_family":["Luas","Tamu","Tempat tidur","Pemandangan"],
- "addons":["Tidak ada dulu","Pijat Bali","Makan malam di tepi kolam","Pijat dan makan malam","Sarapan setiap hari"]
-},
-"rooms":{
- "bungalow":{"name":"Bungalow","short":"Rumah kayu antik dengan ranjang berkelambu dan teras pribadi yang menghadap taman dan sawah.",
-  "card":["35 m² · untuk 2 orang","1 tempat tidur queen","Pemandangan taman, area duduk"],
-  "title":"Bungalow dengan Ranjang Berkelambu dan Teras Taman",
-  "meta":"Bungalow kayu antik 35 m² untuk dua orang dekat Ubud: ranjang queen berkelambu, area duduk, dan teras pribadi menghadap taman dan sawah. Pesan langsung.",
-  "facts":["35 m²","Untuk 2 orang","1 tempat tidur queen","Taman"],
-  "desc":"Rumah kayu ukir antik khas Indonesia, dengan ranjang berkelambu, area duduk yang tenang, dan teras pribadi di atas taman. Pagi dimulai dengan pelan di sini: kopi di teras, gemericik air di saluran irigasi, dan tak ada yang perlu dilakukan sampai Anda memutuskan sebaliknya.",
-  "inc":[["Wi-Fi gratis",""],["Air minum kemasan gratis",""],["Area duduk terpisah",""],["Kipas angin langit-langit",""],["Kamar mandi dengan shower dan bidet",""],["Kamar dibersihkan setiap hari",""],["Kolam infinity, taman, dan perpustakaan",""],["Parkir gratis",""]],
-  "exc":[["Sarapan","Dimasak saat dipesan, biaya tambahan"],["Transfer bandara","Pulang-pergi, biaya tambahan"],["Pijat dan perawatan spa",""],["Restoran dan bar",""],["Layanan cuci dan dry cleaning",""]],
-  "alts":["Ranjang berkelambu putih di kamar kayu yang terang","Interior bungalow kayu dengan tempat tidur dan pintu teras","Kamar mandi terang dengan tanaman","Sawah di dekat bungalow","Sarapan terapung di kolam"]},
- "family":{"name":"Bungalow Keluarga","short":"Rumah terbesar di properti, cukup lapang untuk keluarga atau dua pasangan yang bepergian bersama.",
-  "card":["100 m² · untuk 4 orang","2 tempat tidur queen","Pemandangan taman, area duduk terpisah"],
-  "title":"Bungalow Keluarga untuk Empat Orang dekat Ubud",
-  "meta":"Rumah terbesar di Hati Padi: 100 m², dua tempat tidur queen, dan area duduk terpisah untuk keluarga atau dua pasangan, beberapa langkah dari kolam infinity. Pesan langsung.",
-  "facts":["100 m²","Untuk 4 orang","2 tempat tidur queen","Taman"],
-  "desc":"Rumah terbesar di properti, dengan dua tempat tidur queen dan area duduk terpisah, dibuat untuk keluarga atau dua pasangan yang bepergian bersama. Anak-anak berenang di kolam sementara Anda bersantai di teras dengan secangkir kopi. Kayu antik dan ketenangan sawah yang sama, dengan ruang yang jauh lebih lega.",
-  "inc":[["Wi-Fi gratis",""],["Air minum kemasan gratis",""],["Area duduk terpisah",""],["Kipas angin langit-langit",""],["Kamar mandi dengan shower dan bidet",""],["Kamar dibersihkan setiap hari",""],["Kolam infinity, taman, dan perpustakaan",""],["Parkir gratis",""]],
-  "exc":[["Sarapan","Dimasak saat dipesan, biaya tambahan"],["Pengasuh anak","Biaya tambahan"],["Transfer bandara","Pulang-pergi, biaya tambahan"],["Pijat dan perawatan spa",""],["Restoran dan bar",""]],
-  "alts":["Kamar terang dengan dua tempat tidur","Ruang duduk dengan furnitur kayu","Kamar mandi terang dengan tanaman","Tamu bersantai di tepi kolam","Mangkuk sarapan di meja kayu"]},
- "double":{"name":"Kamar Double","short":"Kamar yang tenang dan nyaman untuk dua orang, beberapa langkah dari kolam dan taman.",
-  "card":["25 m² · untuk 2 orang","1 tempat tidur queen","Pemandangan taman"],
-  "title":"Kamar Double untuk Dua Orang di Tepi Taman",
-  "meta":"Kamar double 25 m² dekat Ubud dengan tempat tidur queen dan area duduk, beberapa langkah dari kolam dan taman Hati Padi. Pesan langsung lewat WhatsApp.",
-  "facts":["25 m²","Untuk 2 orang","1 tempat tidur queen","Taman"],
-  "desc":"Kamar yang tenang dan nyaman untuk dua orang, beberapa langkah dari kolam dan taman. Semua yang Anda butuhkan untuk beberapa malam yang damai di Kelusa, dengan ritme yang sama santainya, dan sawah tepat di balik tembok taman.",
-  "inc":[["Wi-Fi gratis",""],["Air minum kemasan gratis",""],["Area duduk",""],["Kipas angin langit-langit",""],["Kamar mandi dengan shower dan bidet",""],["Kamar dibersihkan setiap hari",""],["Kolam infinity, taman, dan perpustakaan",""],["Parkir gratis",""]],
-  "exc":[["Sarapan","Dimasak saat dipesan, biaya tambahan"],["Transfer bandara","Pulang-pergi, biaya tambahan"],["Pijat dan perawatan spa",""],["Restoran dan bar",""],["Layanan cuci dan dry cleaning",""]],
-  "alts":["Kamar dengan furnitur kayu dan ubin bermotif","Kamar terang dengan sprei putih","Kamar mandi terang dengan tanaman","Kolam infinity di atas sawah hijau","Sarapan di tepi kolam"]}
-},
-"offer_ui":{
- "crumb":"Penawaran","tag":"Usulan penawaran · menunggu konfirmasi pemilik","includes":"Penawaran ini termasuk","excludes":"Tidak termasuk","terms":"Syarat dan ketentuan",
- "policy":"Check-in mulai pukul 14:00 hingga tengah malam, check-out sebelum pukul 12:00. Usia minimum check-in 17 tahun. Tidak boleh membawa hewan peliharaan. Menerima Visa dan Mastercard.",
- "also_k":"Juga di Hati Padi","also_h":"Penawaran lainnya"
-},
-"offers":{
- "long":{"name":"Menginap lebih lama, lebih pelan","short":"Empat malam atau lebih, dipesan langsung: sarapan setiap pagi dan late check-out di hari terakhir.",
-  "title":"Menginap Lebih Lama: Sarapan Harian dan Late Check-out",
-  "meta":"Menginap empat malam atau lebih di Hati Padi Cottages dekat Ubud, dipesan langsung, dengan sarapan harian untuk dua orang dan late check-out di hari terakhir.",
-  "facts_l":["Minimal menginap","Kamar","Pemesanan","Berlaku"],"facts":["4 malam","Semua tipe kamar","Hanya pemesanan langsung","Sepanjang tahun (menunggu konfirmasi)"],
-  "desc":"Sawah baru benar-benar terasa setelah beberapa hari. Menginaplah empat malam atau lebih, pesan langsung kepada kami, dan sarapan setiap pagi kami tanggung, ditambah check-out yang lebih siang di hari terakhir agar Anda tak perlu buru-buru meninggalkan teras.",
-  "inc":[["Sarapan harian untuk dua orang","Biasanya dikenakan biaya tambahan"],["Late check-out di hari terakhir","Hingga pukul 14:00, tergantung ketersediaan"],["Wi-Fi dan parkir gratis",""],["Kolam infinity, taman, dan perpustakaan",""]],
-  "exc":[["Transfer bandara","Biaya tambahan"],["Pijat dan perawatan spa",""],["Makan siang, makan malam, dan minuman",""]],
-  "terms":["Minimal empat malam berturut-turut.","Pesan langsung lewat WhatsApp; tidak dapat digabung dengan penawaran lain.","Late check-out bergantung pada pemesanan berikutnya.","Usulan penawaran; detail menunggu konfirmasi pemilik."],
-  "alts":["Ruang tamu terang dengan detail rotan","Ranjang berkelambu di bungalow kayu","Sarapan di tepi kolam","Sawah di sekitar Kelusa","Tamu membaca di tepi kolam"],
-  "addons":["Tidak ada dulu","Pijat Bali","Makan malam di tepi kolam","Pijat dan makan malam"]},
- "golden":{"name":"Senja untuk berdua","short":"Pijat Bali untuk berdua, lalu makan malam di tepi kolam saat sawah berubah keemasan. Minimal dua malam.",
-  "title":"Senja untuk Berdua: Pijat dan Makan Malam di Tepi Kolam",
-  "meta":"Liburan romantis dekat Ubud: dua malam atau lebih di Bungalow, pijat Bali untuk berdua, makan malam di tepi kolam saat senja, sarapan harian, dan bunga saat tiba.",
-  "facts_l":["Minimal menginap","Kamar","Cocok untuk","Berlaku"],"facts":["2 malam","Bungalow","Pasangan","Sepanjang tahun (menunggu konfirmasi)"],
-  "desc":"Untuk pasangan, pengantin baru, dan siapa pun yang butuh akhir pekan yang lebih pelan. Habiskan sore dengan pijat Bali berdua, lalu duduk untuk makan malam di tepi kolam saat cahaya turun di balik pohon kelapa dan sawah berubah keemasan.",
-  "inc":[["Pijat Bali untuk berdua","60 menit (menunggu konfirmasi)"],["Makan malam berdua di tepi kolam","Menu set, satu malam"],["Sarapan harian untuk dua orang",""],["Bunga di kamar saat tiba",""]],
-  "exc":[["Minuman saat makan malam",""],["Transfer bandara","Biaya tambahan"],["Perawatan tambahan",""]],
-  "terms":["Minimal dua malam berturut-turut di Bungalow.","Pijat dan makan malam dijadwalkan untuk satu malam selama Anda menginap.","Pesan langsung lewat WhatsApp; tidak dapat digabung dengan penawaran lain.","Usulan penawaran; detail menunggu konfirmasi pemilik."],
-  "alts":["Pijat minyak ala Bali","Meja makan malam yang ditata saat senja","Ranjang berkelambu di bungalow kayu","Sarapan terapung di kolam","Kamar mandi terang dengan tanaman"],
-  "addons":["Tidak ada dulu","Pijat tambahan","Makan malam kedua di tepi kolam"]},
- "family":{"name":"Hari keluarga di tengah sawah","short":"Tiga malam atau lebih di Bungalow Keluarga, sarapan untuk empat orang, dan satu sesi pengasuhan anak agar orang tua juga punya waktu berdua.",
-  "title":"Hari Keluarga di Tengah Sawah: Penawaran Bungalow Keluarga",
-  "meta":"Tiga malam atau lebih di Bungalow Keluarga 100 m² dekat Ubud, dengan sarapan harian untuk empat orang dan satu sesi pengasuhan anak agar orang tua juga punya waktu berdua.",
-  "facts_l":["Minimal menginap","Kamar","Kapasitas","Berlaku"],"facts":["3 malam","Bungalow Keluarga","Hingga 4 orang","Libur sekolah (menunggu konfirmasi)"],
-  "desc":"Bungalow Keluarga muat untuk empat orang, kolam hanya beberapa langkah, dan sawah adalah taman bermain terbaik sejauh mata memandang. Menginaplah tiga malam atau lebih dan kami tambahkan sarapan untuk seluruh keluarga serta satu sesi pengasuhan anak, agar orang tua punya malam untuk diri sendiri.",
-  "inc":[["Sarapan harian hingga empat orang",""],["Satu sesi pengasuhan anak","2 jam (menunggu konfirmasi)"],["Bungalow Keluarga, 100 m²","Dua tempat tidur queen"],["Kolam infinity, taman, dan perpustakaan",""]],
-  "exc":[["Transfer bandara","Biaya tambahan"],["Pengasuhan anak tambahan","Biaya tambahan"],["Makan siang, makan malam, dan minuman",""]],
-  "terms":["Minimal tiga malam berturut-turut di Bungalow Keluarga.","Pengasuh anak dipesan di muka, tergantung ketersediaan.","Pesan langsung lewat WhatsApp; tidak dapat digabung dengan penawaran lain.","Usulan penawaran; detail menunggu konfirmasi pemilik."],
-  "alts":["Tamu bersantai di tepi kolam","Bungalow Keluarga dengan dua tempat tidur queen","Mangkuk sarapan di meja kayu","Kolam infinity di atas sawah hijau","Sawah di sekitar Kelusa"],
-  "addons":["Tidak ada dulu","Pijat Bali","Makan malam di tepi kolam","Pengasuhan anak tambahan"]}
-},
-"e404":{"title":"Halaman tidak ditemukan","h":"Jalan ini berujung di sawah.","p":"Halaman yang Anda cari sudah dipindahkan atau tidak ada lagi.","btn":"Kembali ke beranda"}
+ "lang": "id",
+ "hreflang": "id",
+ "locale": "id-ID",
+ "og_locale": "id_ID",
+ "label": "Bahasa Indonesia",
+ "short": "ID",
+ "meta": {
+  "home_title": "Hati Padi Cottages | Bungalow di Tengah Sawah dekat Ubud, Bali",
+  "home_desc": "Tujuh bungalow kayu antik di tengah sawah Kelusa, dua puluh menit di utara Ubud. Kolam infinity, pijat Bali, dan dapur kami sendiri. Pesan langsung.",
+  "suffix": "Hati Padi Cottages, Ubud",
+  "schema_desc": "Penginapan butik kecil berisi tujuh bungalow kayu antik di tengah sawah Kelusa, Payangan, dua puluh menit di utara Ubud, Bali, dengan kolam infinity, restoran, pijat Bali, dan perpustakaan."
+ },
+ "ui": {
+  "nav": [
+   "Menginap",
+   "Pengalaman",
+   "Penawaran"
+  ],
+  "nav_label": "Utama",
+  "lang": "Bahasa",
+  "bali": "Bali",
+  "clock": "Waktu setempat di Bali (WITA, GMT+8)",
+  "logo_alt": "Logo Hati Padi Cottages",
+  "wa_label": "Chat lewat WhatsApp",
+  "photos": "Foto",
+  "photo_prev": "Foto sebelumnya",
+  "photo_next": "Foto berikutnya",
+  "view_room": "Lihat kamar",
+  "view_offer": "Lihat penawaran",
+  "ask_dates": "Tanyakan tanggal",
+  "prev_offer": "Penawaran sebelumnya",
+  "next_offer": "Penawaran berikutnya",
+  "show": "Tampilkan",
+  "slide": "Geser",
+  "dur": "±{} menit",
+  "price": "Mulai {} / malam"
+ },
+ "home": {
+  "kicker": "Hati Padi Cottages · Ubud, Bali",
+  "tag": [
+   "Menepi ke ",
+   "sawah",
+   ""
+  ],
+  "h1": "Hati Padi Cottages: bungalow kayu antik di tengah sawah Ubud, Bali",
+  "cover_alt": "Kolam renang di samping vila putih di antara tanaman tropis",
+  "intro_alt": "Bungalow beratap ilalang di sekitar kolam kecil",
+  "intro_h": [
+   "“Hati padi” berarti ",
+   "jantungnya padi.",
+   ""
+  ],
+  "intro_lede": "Tujuh rumah kayu ukir antik khas Indonesia, berdiri di antara terasering sawah Kelusa, dua puluh menit di utara Ubud.",
+  "intro_p": "Kami sengaja membuatnya kecil. Berenang hingga tepi sawah, bersantap dari dapur kami sendiri, luangkan sore untuk pijat Bali atau sebuah buku dari perpustakaan. Transfer bandara dan jalan-jalan di sekitar Ubud, biar kami yang atur.",
+  "facil": [
+   "Kolam infinity",
+   "Restoran dan layanan kamar",
+   "Pijat Bali",
+   "Perpustakaan",
+   "Taman tropis",
+   "Wi-Fi gratis",
+   "Parkir gratis",
+   "Pengasuh anak atas permintaan"
+  ],
+  "stay_h": "Tiga cara menginap di tengah sawah",
+  "stay_lede": "Setiap bungalow adalah rumah kayu antik dengan teras pribadi. Harga mengikuti musim dan tanggal menginap Anda, jadi setiap pertanyaan kami jawab secara personal.",
+  "stay_note": "Luas kamar, tempat tidur, dan kapasitas sesuai daftar di Expedia dan Hotels.com, Desember 2026.",
+  "exp_label": "Suasana di Hati Padi",
+  "slides": [
+   {
+    "w": "Menginap",
+    "h": "Rumah antik di antara sawah",
+    "p": "Tujuh bungalow kayu, masing-masing dengan teras yang terbuka ke arah sawah.",
+    "b1": "Cek ketersediaan",
+    "b2": "Lihat bungalow",
+    "alt": "Ranjang berkelambu di bungalow kayu dengan pemandangan taman"
+   },
+   {
+    "w": "Bersantap",
+    "h": "Dapur kami, di meja Anda atau di teras",
+    "p": "Hidangan dimasak saat dipesan di restoran, atau diantar ke bungalow Anda.",
+    "b1": "Rencanakan liburan",
+    "b2": "Lihat penawaran",
+    "alt": "Sarapan di meja kayu di teras"
+   },
+   {
+    "w": "Berenang",
+    "h": "Kolam infinity di atas sawah",
+    "p": "Berenang sampai ke tepi dan pandangi terasering tanpa penghalang.",
+    "b1": "Cek ketersediaan",
+    "b2": "Temukan kami",
+    "alt": "Kolam renang di samping vila putih"
+   },
+   {
+    "w": "Bersantai",
+    "h": "Senja, pijat, dan buku yang bagus",
+    "p": "Pijat Bali di area penginapan, perpustakaan yang tenang, dan sawah yang berubah keemasan menjelang pukul lima.",
+    "b1": "Rencanakan liburan",
+    "b2": "Baca ulasan",
+    "alt": "Kamar putih dengan sprei linen"
+   }
+  ],
+  "off_h": "Undangan dan penawaran",
+  "off_lede": "Khusus untuk tamu yang memesan langsung kepada kami: sedikit lebih banyak waktu, sedikit lebih banyak perhatian.",
+  "off_badge": "Usulan penawaran, menunggu konfirmasi pemilik",
+  "off_label": "Penawaran",
+  "rev_h": "Kata para tamu",
+  "rev_count": "274 ulasan di",
+  "rev_note": "Pilihan ulasan Google terkini, sedikit diringkas. Bagian ini akan terhubung langsung ke Google saat peluncuran.",
+  "rev_from": "Ditulis dalam bahasa Indonesia",
+  "rev_orig": "Ditulis dalam bahasa Inggris dan Indonesia",
+  "reviews": [
+   {
+    "m": "Local Guide · 5 tahun lalu",
+    "t": "Tempat menginap yang sangat menenangkan. Kalau Anda lelah dengan bisingnya kota, saya sangat merekomendasikan menginap di sini. Terutama di malam hari, suasana dan suara hewan malam membuat tidur jadi lebih nyenyak."
+   },
+   {
+    "m": "Local Guide · 6 tahun lalu",
+    "t": "Vila yang sangat nyaman di tengah sawah, suasananya damai. Konsep kayunya membuat kita serasa tinggal di desa zaman dulu. Sangat tradisional, tapi tidak ketinggalan zaman."
+   },
+   {
+    "m": "Local Guide · 5 tahun lalu",
+    "t": "Pemandangan pedesaan yang menyegarkan mata, ada kolam renang, kamar bersih dengan desain unik yang sangat instagramable, disediakan sabun, sampo, dan handuk, plus beberapa kucing yang menggemaskan."
+   },
+   {
+    "m": "9 tahun lalu",
+    "t": "Tempat yang sangat direkomendasikan di Ubud. Sangat cocok untuk pengantin baru yang mencari suasana tenang."
+   }
+  ],
+  "pband_alt": "Meja makan malam yang ditata saat senja",
+  "pband_h": "Senja, lalu makan malam.",
+  "pband_p": "Menjelang pukul lima, cahaya turun di balik pohon kelapa dan sawah berubah keemasan. Tetaplah di sini untuk makan malam dari dapur kami.",
+  "loc_label": "Lokasi dan tempat terdekat",
+  "loc_h": "Sawah yang tenang, dekat ke mana saja",
+  "loc_note": "Perkiraan waktu tempuh dari Hati Padi, di luar jam macet. Gulir untuk menjelajah.",
+  "maps_btn": "Buka di Google Maps",
+  "places": [
+   {
+    "n": "Hati Padi Cottages",
+    "t": "Kelusa, Payangan",
+    "p": "Kelusa berada di perbukitan hijau Payangan: cukup dekat untuk makan malam di Ubud, cukup jauh sehingga yang terdengar hanya gemericik air di antara terasering.",
+    "li": []
+   },
+   {
+    "n": "Terasering Tegallalang",
+    "t": "15",
+    "p": "Terasering sawah paling banyak difoto di Bali, terpahat di lembah curam dan masih diairi oleh sistem subak yang berusia berabad-abad.",
+    "li": [
+     "Datang saat matahari terbit, sebelum bus wisata tiba",
+     "Ayunan lembah dan jalan setapak di antara sawah",
+     "Kafe di sepanjang punggung bukit dengan pemandangan terasering"
+    ]
+   },
+   {
+    "n": "Bukit Campuhan",
+    "t": "20",
+    "p": "Jalan setapak beraspal yang mudah di sepanjang punggung bukit berumput di antara dua lembah sungai, di tepi Ubud.",
+    "li": [
+     "Sekitar 2 km, sebagian besar datar",
+     "Paling indah saat matahari terbit atau cahaya sore",
+     "Berakhir di dekat kafe-kafe tepi sawah di Bangkiang Sidem"
+    ]
+   },
+   {
+    "n": "Puri Ubud",
+    "t": "20",
+    "p": "Puri Saren Agung, istana kerajaan di pusat Ubud sekaligus jantung kehidupan seninya.",
+    "li": [
+     "Gerbang dan halaman batu berukir",
+     "Tari Legong dan Barong di malam hari",
+     "Pasar Seni Ubud tepat di seberang jalan"
+    ]
+   },
+   {
+    "n": "Hutan Monyet Ubud",
+    "t": "25",
+    "p": "Hutan suci dengan pura di ujung selatan Ubud, rumah bagi ratusan monyet ekor panjang.",
+    "li": [
+     "Pura berlumut dan pohon beringin raksasa",
+     "Jembatan di atas jurang hutan",
+     "Simpan kacamata hitam dan camilan dari jangkauan monyet"
+    ]
+   },
+   {
+    "n": "Bandara Internasional Ngurah Rai",
+    "t": "75–90",
+    "p": "Bandara internasional Bali di selatan pulau, sekitar 45 km atau 75 hingga 90 menit dari sawah.",
+    "li": [
+     "Transfer bandara pulang-pergi atas permintaan (biaya tambahan)",
+     "Sediakan waktu ekstra saat lalu lintas sore",
+     "Sampaikan jadwal penerbangan Anda saat bertanya"
+    ]
+   }
+  ],
+  "ctx": [
+   "Laut Bali",
+   "Samudra Hindia",
+   "Gunung Batur",
+   "Denpasar",
+   "Kuta",
+   "Singaraja",
+   "Ubud",
+   "Payangan"
+  ],
+  "ig_h": "Ikuti kami di Instagram",
+  "ig_note": "Akun menunggu konfirmasi · grid menampilkan unggahan terbaru setelah situs aktif",
+  "ig_btn": "Ikuti di Instagram",
+  "ig_alt": "Unggahan Instagram",
+  "book_h": "Tanyakan tanggal menginap Anda",
+  "book_lede": "Isi detailnya dan WhatsApp akan terbuka dengan pesan yang siap dikirim. Tanpa pembayaran, tanpa kewajiban.",
+  "faq_h": "Informasi penting",
+  "faq": [
+   [
+    "Check-in dan check-out",
+    "Check-in mulai pukul 14:00 hingga tengah malam; check-out sebelum pukul 12:00. Tersedia check-in dan check-out ekspres. Usia minimum untuk check-in adalah 17 tahun."
+   ],
+   [
+    "Transfer bandara",
+    "Kami dapat mengatur transfer pulang-pergi dari Bandara Internasional Ngurah Rai dengan biaya tambahan. Perjalanan memakan waktu sekitar 75 hingga 90 menit."
+   ],
+   [
+    "Apakah Hati Padi cocok untuk anak-anak?",
+    "Ya. Bungalow Keluarga dapat ditempati empat orang dengan dua tempat tidur queen, dan pengasuh anak dapat diatur dengan biaya tambahan."
+   ],
+   [
+    "Parkir dan Wi-Fi",
+    "Parkir gratis di lokasi dan Wi-Fi gratis di setiap kamar."
+   ],
+   [
+    "Sarapan",
+    "Sarapan dimasak saat dipesan dan tersedia dengan biaya tambahan."
+   ],
+   [
+    "Pembayaran",
+    "Kami menerima Visa dan Mastercard."
+   ],
+   [
+    "Hewan peliharaan",
+    "Mohon maaf, kami tidak dapat menerima hewan peliharaan."
+   ]
+  ]
+ },
+ "form": {
+  "ci": "Check-in",
+  "co": "Check-out",
+  "guests": "Tamu",
+  "gopts": [
+   "1 dewasa",
+   "2 dewasa",
+   "2 dewasa + 1 anak",
+   "2 dewasa + 2 anak",
+   "3 dewasa",
+   "4 orang atau lebih"
+  ],
+  "room": "Kamar",
+  "not_sure": "Belum yakin",
+  "name": "Nama Anda",
+  "name_ph": "Nama",
+  "notes": "Catatan lain",
+  "notes_ph": "Transfer bandara, jam kedatangan, penawaran yang Anda lihat…",
+  "send": "Kirim lewat WhatsApp",
+  "wa_note": "WhatsApp +62 852 3842 4055 (menunggu konfirmasi)",
+  "addon": "Tambahkan pengalaman",
+  "detail_h": "Tanyakan tanggal Anda",
+  "detail_lede": "Tidak ada pembayaran di sini. WhatsApp terbuka dengan pesan siap kirim, dan kami membalas secara personal.",
+  "msg": {
+   "hi": "Halo Hati Padi, saya ingin menanyakan ketersediaan kamar.",
+   "ci": "Check-in",
+   "co": "Check-out",
+   "night": "malam",
+   "nights": "malam",
+   "guests": "Tamu",
+   "room": "Kamar",
+   "offer": "Penawaran",
+   "addon": "Tambahan",
+   "name": "Nama",
+   "notes": "Catatan"
+  }
+ },
+ "footer": {
+  "contact": "Kontak",
+  "come": [
+   "Ayo ",
+   "menginap",
+   ""
+  ],
+  "intro": "Tujuh bungalow kayu antik di tengah sawah Kelusa. Beri tahu tanggal Anda; setiap pesan kami balas secara personal.",
+  "bookings": "Reservasi",
+  "visit": "Alamat",
+  "explore": "Jelajahi",
+  "book_direct": "Pesan langsung",
+  "stay": "Menginap",
+  "location": "Lokasi",
+  "small": "Cottages · Ubud",
+  "copy": "© 2026 Hati Padi Cottages | Kelusa, Bali",
+  "credit": "Prototipe · foto stok dari Unsplash sampai foto asli dari pemilik tersedia · Instagram terhubung langsung saat peluncuran."
+ },
+ "room_ui": {
+  "crumb": "Menginap",
+  "includes": "Sudah termasuk",
+  "excludes": "Tidak termasuk",
+  "policy": "Check-in mulai pukul 14:00 hingga tengah malam, check-out sebelum pukul 12:00. Usia minimum check-in 17 tahun. Tidak boleh membawa hewan peliharaan. Menerima Visa dan Mastercard. Detail kamar sesuai daftar di Expedia dan Hotels.com.",
+  "also_k": "Juga di Hati Padi",
+  "also_h": "Kamar lainnya",
+  "facts": [
+   "Luas",
+   "Tamu",
+   "Tempat tidur",
+   "Pemandangan"
+  ],
+  "facts_family": [
+   "Luas",
+   "Tamu",
+   "Tempat tidur",
+   "Pemandangan"
+  ],
+  "addons": [
+   "Tidak ada dulu",
+   "Pijat Bali",
+   "Makan malam di tepi kolam",
+   "Pijat dan makan malam",
+   "Sarapan setiap hari"
+  ],
+  "best_rate": "Harga terbaik saat pesan langsung",
+  "indicative": "Harga indikatif (menunggu konfirmasi)"
+ },
+ "rooms": {
+  "bungalow": {
+   "name": "Bungalow",
+   "short": "Rumah kayu antik dengan ranjang berkelambu dan teras pribadi yang menghadap taman dan sawah.",
+   "card": [
+    "35 m² · untuk 2 orang",
+    "1 tempat tidur queen",
+    "Pemandangan taman, area duduk"
+   ],
+   "title": "Bungalow dengan Ranjang Berkelambu dan Teras Taman",
+   "meta": "Bungalow kayu antik 35 m² untuk dua orang dekat Ubud: ranjang queen berkelambu, area duduk, dan teras pribadi menghadap taman dan sawah. Pesan langsung.",
+   "facts": [
+    "35 m²",
+    "Untuk 2 orang",
+    "1 tempat tidur queen",
+    "Taman"
+   ],
+   "desc": "Rumah kayu ukir antik khas Indonesia, dengan ranjang berkelambu, area duduk yang tenang, dan teras pribadi di atas taman. Pagi dimulai dengan pelan di sini: kopi di teras, gemericik air di saluran irigasi, dan tak ada yang perlu dilakukan sampai Anda memutuskan sebaliknya.",
+   "inc": [
+    [
+     "Wi-Fi gratis",
+     ""
+    ],
+    [
+     "Air minum kemasan gratis",
+     ""
+    ],
+    [
+     "Area duduk terpisah",
+     ""
+    ],
+    [
+     "Kipas angin langit-langit",
+     ""
+    ],
+    [
+     "Kamar mandi dengan shower dan bidet",
+     ""
+    ],
+    [
+     "Kamar dibersihkan setiap hari",
+     ""
+    ],
+    [
+     "Kolam infinity, taman, dan perpustakaan",
+     ""
+    ],
+    [
+     "Parkir gratis",
+     ""
+    ]
+   ],
+   "exc": [
+    [
+     "Sarapan",
+     "Dimasak saat dipesan, biaya tambahan"
+    ],
+    [
+     "Transfer bandara",
+     "Pulang-pergi, biaya tambahan"
+    ],
+    [
+     "Pijat dan perawatan spa",
+     ""
+    ],
+    [
+     "Restoran dan bar",
+     ""
+    ],
+    [
+     "Layanan cuci dan dry cleaning",
+     ""
+    ]
+   ],
+   "alts": [
+    "Ranjang berkelambu putih di kamar kayu yang terang",
+    "Interior bungalow kayu dengan tempat tidur dan pintu teras",
+    "Kamar mandi terang dengan tanaman",
+    "Sawah di dekat bungalow",
+    "Sarapan terapung di kolam"
+   ]
+  },
+  "family": {
+   "name": "Bungalow Keluarga",
+   "short": "Rumah terbesar di properti, cukup lapang untuk keluarga atau dua pasangan yang bepergian bersama.",
+   "card": [
+    "100 m² · untuk 4 orang",
+    "2 tempat tidur queen",
+    "Pemandangan taman, area duduk terpisah"
+   ],
+   "title": "Bungalow Keluarga untuk Empat Orang dekat Ubud",
+   "meta": "Rumah terbesar di Hati Padi: 100 m², dua tempat tidur queen, dan area duduk terpisah untuk keluarga atau dua pasangan, beberapa langkah dari kolam infinity. Pesan langsung.",
+   "facts": [
+    "100 m²",
+    "Untuk 4 orang",
+    "2 tempat tidur queen",
+    "Taman"
+   ],
+   "desc": "Rumah terbesar di properti, dengan dua tempat tidur queen dan area duduk terpisah, dibuat untuk keluarga atau dua pasangan yang bepergian bersama. Anak-anak berenang di kolam sementara Anda bersantai di teras dengan secangkir kopi. Kayu antik dan ketenangan sawah yang sama, dengan ruang yang jauh lebih lega.",
+   "inc": [
+    [
+     "Wi-Fi gratis",
+     ""
+    ],
+    [
+     "Air minum kemasan gratis",
+     ""
+    ],
+    [
+     "Area duduk terpisah",
+     ""
+    ],
+    [
+     "Kipas angin langit-langit",
+     ""
+    ],
+    [
+     "Kamar mandi dengan shower dan bidet",
+     ""
+    ],
+    [
+     "Kamar dibersihkan setiap hari",
+     ""
+    ],
+    [
+     "Kolam infinity, taman, dan perpustakaan",
+     ""
+    ],
+    [
+     "Parkir gratis",
+     ""
+    ]
+   ],
+   "exc": [
+    [
+     "Sarapan",
+     "Dimasak saat dipesan, biaya tambahan"
+    ],
+    [
+     "Pengasuh anak",
+     "Biaya tambahan"
+    ],
+    [
+     "Transfer bandara",
+     "Pulang-pergi, biaya tambahan"
+    ],
+    [
+     "Pijat dan perawatan spa",
+     ""
+    ],
+    [
+     "Restoran dan bar",
+     ""
+    ]
+   ],
+   "alts": [
+    "Kamar terang dengan dua tempat tidur",
+    "Ruang duduk dengan furnitur kayu",
+    "Kamar mandi terang dengan tanaman",
+    "Tamu bersantai di tepi kolam",
+    "Mangkuk sarapan di meja kayu"
+   ]
+  },
+  "double": {
+   "name": "Kamar Double",
+   "short": "Kamar yang tenang dan nyaman untuk dua orang, beberapa langkah dari kolam dan taman.",
+   "card": [
+    "25 m² · untuk 2 orang",
+    "1 tempat tidur queen",
+    "Pemandangan taman"
+   ],
+   "title": "Kamar Double untuk Dua Orang di Tepi Taman",
+   "meta": "Kamar double 25 m² dekat Ubud dengan tempat tidur queen dan area duduk, beberapa langkah dari kolam dan taman Hati Padi. Pesan langsung lewat WhatsApp.",
+   "facts": [
+    "25 m²",
+    "Untuk 2 orang",
+    "1 tempat tidur queen",
+    "Taman"
+   ],
+   "desc": "Kamar yang tenang dan nyaman untuk dua orang, beberapa langkah dari kolam dan taman. Semua yang Anda butuhkan untuk beberapa malam yang damai di Kelusa, dengan ritme yang sama santainya, dan sawah tepat di balik tembok taman.",
+   "inc": [
+    [
+     "Wi-Fi gratis",
+     ""
+    ],
+    [
+     "Air minum kemasan gratis",
+     ""
+    ],
+    [
+     "Area duduk",
+     ""
+    ],
+    [
+     "Kipas angin langit-langit",
+     ""
+    ],
+    [
+     "Kamar mandi dengan shower dan bidet",
+     ""
+    ],
+    [
+     "Kamar dibersihkan setiap hari",
+     ""
+    ],
+    [
+     "Kolam infinity, taman, dan perpustakaan",
+     ""
+    ],
+    [
+     "Parkir gratis",
+     ""
+    ]
+   ],
+   "exc": [
+    [
+     "Sarapan",
+     "Dimasak saat dipesan, biaya tambahan"
+    ],
+    [
+     "Transfer bandara",
+     "Pulang-pergi, biaya tambahan"
+    ],
+    [
+     "Pijat dan perawatan spa",
+     ""
+    ],
+    [
+     "Restoran dan bar",
+     ""
+    ],
+    [
+     "Layanan cuci dan dry cleaning",
+     ""
+    ]
+   ],
+   "alts": [
+    "Kamar dengan furnitur kayu dan ubin bermotif",
+    "Kamar terang dengan sprei putih",
+    "Kamar mandi terang dengan tanaman",
+    "Kolam infinity di atas sawah hijau",
+    "Sarapan di tepi kolam"
+   ]
+  }
+ },
+ "offer_ui": {
+  "crumb": "Penawaran",
+  "tag": "Usulan penawaran · menunggu konfirmasi pemilik",
+  "includes": "Penawaran ini termasuk",
+  "excludes": "Tidak termasuk",
+  "terms": "Syarat dan ketentuan",
+  "policy": "Check-in mulai pukul 14:00 hingga tengah malam, check-out sebelum pukul 12:00. Usia minimum check-in 17 tahun. Tidak boleh membawa hewan peliharaan. Menerima Visa dan Mastercard.",
+  "also_k": "Juga di Hati Padi",
+  "also_h": "Penawaran lainnya"
+ },
+ "offers": {
+  "long": {
+   "name": "Menginap lebih lama, lebih pelan",
+   "short": "Empat malam atau lebih, dipesan langsung: sarapan setiap pagi dan late check-out di hari terakhir.",
+   "title": "Menginap Lebih Lama: Sarapan Harian dan Late Check-out",
+   "meta": "Menginap empat malam atau lebih di Hati Padi Cottages dekat Ubud, dipesan langsung, dengan sarapan harian untuk dua orang dan late check-out di hari terakhir.",
+   "facts_l": [
+    "Minimal menginap",
+    "Kamar",
+    "Pemesanan",
+    "Berlaku"
+   ],
+   "facts": [
+    "4 malam",
+    "Semua tipe kamar",
+    "Hanya pemesanan langsung",
+    "Sepanjang tahun (menunggu konfirmasi)"
+   ],
+   "desc": "Sawah baru benar-benar terasa setelah beberapa hari. Menginaplah empat malam atau lebih, pesan langsung kepada kami, dan sarapan setiap pagi kami tanggung, ditambah check-out yang lebih siang di hari terakhir agar Anda tak perlu buru-buru meninggalkan teras.",
+   "inc": [
+    [
+     "Sarapan harian untuk dua orang",
+     "Biasanya dikenakan biaya tambahan"
+    ],
+    [
+     "Late check-out di hari terakhir",
+     "Hingga pukul 14:00, tergantung ketersediaan"
+    ],
+    [
+     "Wi-Fi dan parkir gratis",
+     ""
+    ],
+    [
+     "Kolam infinity, taman, dan perpustakaan",
+     ""
+    ]
+   ],
+   "exc": [
+    [
+     "Transfer bandara",
+     "Biaya tambahan"
+    ],
+    [
+     "Pijat dan perawatan spa",
+     ""
+    ],
+    [
+     "Makan siang, makan malam, dan minuman",
+     ""
+    ]
+   ],
+   "terms": [
+    "Minimal empat malam berturut-turut.",
+    "Pesan langsung lewat WhatsApp; tidak dapat digabung dengan penawaran lain.",
+    "Late check-out bergantung pada pemesanan berikutnya.",
+    "Usulan penawaran; detail menunggu konfirmasi pemilik."
+   ],
+   "alts": [
+    "Ruang tamu terang dengan detail rotan",
+    "Ranjang berkelambu di bungalow kayu",
+    "Sarapan di tepi kolam",
+    "Sawah di sekitar Kelusa",
+    "Tamu membaca di tepi kolam"
+   ],
+   "addons": [
+    "Tidak ada dulu",
+    "Pijat Bali",
+    "Makan malam di tepi kolam",
+    "Pijat dan makan malam"
+   ]
+  },
+  "golden": {
+   "name": "Senja untuk berdua",
+   "short": "Pijat Bali untuk berdua, lalu makan malam di tepi kolam saat sawah berubah keemasan. Minimal dua malam.",
+   "title": "Senja untuk Berdua: Pijat dan Makan Malam di Tepi Kolam",
+   "meta": "Liburan romantis dekat Ubud: dua malam atau lebih di Bungalow, pijat Bali untuk berdua, makan malam di tepi kolam saat senja, sarapan harian, dan bunga saat tiba.",
+   "facts_l": [
+    "Minimal menginap",
+    "Kamar",
+    "Cocok untuk",
+    "Berlaku"
+   ],
+   "facts": [
+    "2 malam",
+    "Bungalow",
+    "Pasangan",
+    "Sepanjang tahun (menunggu konfirmasi)"
+   ],
+   "desc": "Untuk pasangan, pengantin baru, dan siapa pun yang butuh akhir pekan yang lebih pelan. Habiskan sore dengan pijat Bali berdua, lalu duduk untuk makan malam di tepi kolam saat cahaya turun di balik pohon kelapa dan sawah berubah keemasan.",
+   "inc": [
+    [
+     "Pijat Bali untuk berdua",
+     "60 menit (menunggu konfirmasi)"
+    ],
+    [
+     "Makan malam berdua di tepi kolam",
+     "Menu set, satu malam"
+    ],
+    [
+     "Sarapan harian untuk dua orang",
+     ""
+    ],
+    [
+     "Bunga di kamar saat tiba",
+     ""
+    ]
+   ],
+   "exc": [
+    [
+     "Minuman saat makan malam",
+     ""
+    ],
+    [
+     "Transfer bandara",
+     "Biaya tambahan"
+    ],
+    [
+     "Perawatan tambahan",
+     ""
+    ]
+   ],
+   "terms": [
+    "Minimal dua malam berturut-turut di Bungalow.",
+    "Pijat dan makan malam dijadwalkan untuk satu malam selama Anda menginap.",
+    "Pesan langsung lewat WhatsApp; tidak dapat digabung dengan penawaran lain.",
+    "Usulan penawaran; detail menunggu konfirmasi pemilik."
+   ],
+   "alts": [
+    "Pijat minyak ala Bali",
+    "Meja makan malam yang ditata saat senja",
+    "Ranjang berkelambu di bungalow kayu",
+    "Sarapan terapung di kolam",
+    "Kamar mandi terang dengan tanaman"
+   ],
+   "addons": [
+    "Tidak ada dulu",
+    "Pijat tambahan",
+    "Makan malam kedua di tepi kolam"
+   ]
+  },
+  "family": {
+   "name": "Hari keluarga di tengah sawah",
+   "short": "Tiga malam atau lebih di Bungalow Keluarga, sarapan untuk empat orang, dan satu sesi pengasuhan anak agar orang tua juga punya waktu berdua.",
+   "title": "Hari Keluarga di Tengah Sawah: Penawaran Bungalow Keluarga",
+   "meta": "Tiga malam atau lebih di Bungalow Keluarga 100 m² dekat Ubud, dengan sarapan harian untuk empat orang dan satu sesi pengasuhan anak agar orang tua juga punya waktu berdua.",
+   "facts_l": [
+    "Minimal menginap",
+    "Kamar",
+    "Kapasitas",
+    "Berlaku"
+   ],
+   "facts": [
+    "3 malam",
+    "Bungalow Keluarga",
+    "Hingga 4 orang",
+    "Libur sekolah (menunggu konfirmasi)"
+   ],
+   "desc": "Bungalow Keluarga muat untuk empat orang, kolam hanya beberapa langkah, dan sawah adalah taman bermain terbaik sejauh mata memandang. Menginaplah tiga malam atau lebih dan kami tambahkan sarapan untuk seluruh keluarga serta satu sesi pengasuhan anak, agar orang tua punya malam untuk diri sendiri.",
+   "inc": [
+    [
+     "Sarapan harian hingga empat orang",
+     ""
+    ],
+    [
+     "Satu sesi pengasuhan anak",
+     "2 jam (menunggu konfirmasi)"
+    ],
+    [
+     "Bungalow Keluarga, 100 m²",
+     "Dua tempat tidur queen"
+    ],
+    [
+     "Kolam infinity, taman, dan perpustakaan",
+     ""
+    ]
+   ],
+   "exc": [
+    [
+     "Transfer bandara",
+     "Biaya tambahan"
+    ],
+    [
+     "Pengasuhan anak tambahan",
+     "Biaya tambahan"
+    ],
+    [
+     "Makan siang, makan malam, dan minuman",
+     ""
+    ]
+   ],
+   "terms": [
+    "Minimal tiga malam berturut-turut di Bungalow Keluarga.",
+    "Pengasuh anak dipesan di muka, tergantung ketersediaan.",
+    "Pesan langsung lewat WhatsApp; tidak dapat digabung dengan penawaran lain.",
+    "Usulan penawaran; detail menunggu konfirmasi pemilik."
+   ],
+   "alts": [
+    "Tamu bersantai di tepi kolam",
+    "Bungalow Keluarga dengan dua tempat tidur queen",
+    "Mangkuk sarapan di meja kayu",
+    "Kolam infinity di atas sawah hijau",
+    "Sawah di sekitar Kelusa"
+   ],
+   "addons": [
+    "Tidak ada dulu",
+    "Pijat Bali",
+    "Makan malam di tepi kolam",
+    "Pengasuhan anak tambahan"
+   ]
+  }
+ },
+ "e404": {
+  "title": "Halaman tidak ditemukan",
+  "h": "Jalan ini berujung di sawah.",
+  "p": "Halaman yang Anda cari sudah dipindahkan atau tidak ada lagi.",
+  "btn": "Kembali ke beranda"
+ }
 }

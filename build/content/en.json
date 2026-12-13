@@ -33,7 +33,8 @@
   "next_offer": "Next offer",
   "show": "Show",
   "slide": "Slide",
-  "dur": "~{} min"
+  "dur": "~{} min",
+  "price": "From {} / night"
  },
  "home": {
   "kicker": "Hati Padi Cottages · Ubud, Bali",
@@ -320,7 +321,9 @@
    "Dinner by the pool",
    "Massage and dinner",
    "Daily breakfast"
-  ]
+  ],
+  "best_rate": "Best rate when you book direct",
+  "indicative": "Indicative rate (to confirm)"
  },
  "rooms": {
   "bungalow": {

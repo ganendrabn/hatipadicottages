@@ -33,7 +33,8 @@
   "next_offer": "下一个优惠",
   "show": "查看",
   "slide": "幻灯片",
-  "dur": "约{}分钟"
+  "dur": "约{}分钟",
+  "price": "每晚 {} 起"
  },
  "home": {
   "kicker": "Hati Padi Cottages · 巴厘岛乌布",
@@ -320,7 +321,9 @@
    "泳池畔晚餐",
    "按摩与晚餐",
    "每日早餐"
-  ]
+  ],
+  "best_rate": "官网直订，享最优价格",
+  "indicative": "参考价格（待确认）"
  },
  "rooms": {
   "bungalow": {

@@ -33,7 +33,8 @@
   "next_offer": "다음 오퍼",
   "show": "보기",
   "slide": "슬라이드",
-  "dur": "약 {}분"
+  "dur": "약 {}분",
+  "price": "1박 {}부터"
  },
  "home": {
   "kicker": "Hati Padi Cottages · 발리 우붓",
@@ -320,7 +321,9 @@
    "풀사이드 디너",
    "마사지와 디너",
    "매일 아침 식사"
-  ]
+  ],
+  "best_rate": "직접 예약 시 최저가",
+  "indicative": "예상 요금 (확인 중)"
  },
  "rooms": {
   "bungalow": {

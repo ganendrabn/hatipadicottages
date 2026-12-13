@@ -14,6 +14,10 @@ OFFERS={'long':dict(slug='offer-long-stay',gallery=['offer-long','room-bungalow'
  'golden':dict(slug='offer-golden-hour',gallery=['offer-golden','loc','hero-stay','ig3','room-bath'],room_select=False,room='bungalow'),
  'family':dict(slug='offer-family',gallery=['offer-family','room-family','ig5','offer-pickup','exp-walk'],room_select=False,room='family')}
 SLIDE_IMG=['hero-stay','hero-eat','hero-swim','hero-unwind']
+# DUMMY rates (IDR/night) from Kayak/Momondo OTA snapshots, Dec 2026. Placeholders: confirm with owner.
+PRICES={'double':550000,'bungalow':800000,'family':1500000}
+SEP={'en':',','ja':',','ko':',','zh':',','id':'.','es':'.','de':'.','fr':'\u202f','ru':'\u00a0'}
+def price(l,k): return 'IDR\u00a0'+format(PRICES[k],',').replace(',',SEP[l])
 REVIEWERS=[('Kak Redza',5),('Ilfi Achmad Nugraha',5),('Wita',4),('Prabu Rachwandy',5)]
 CHECK='<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l3.6 3.5L16 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>'
 DASH='<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>'
@@ -42,13 +46,13 @@ def build(mode,out):
             alts=[dict(h=CONTENT[x]['hreflang'],url=url(slug,f),rel=link(mode,slug,f,rel),label=CONTENT[x]['label'],short=CONTENT[x]['short'],og=CONTENT[x]['og_locale']) for x,f,_ in LANGS]
             home=link(mode,'index','','') if not folder else link(mode,'index','','')
             hp='' if kind=='home' else home
-            rooms=[dict(name=L['rooms'][k]['name'],short=L['rooms'][k]['short'],card=L['rooms'][k]['card'],img=ROOMS[k]['gallery'][0],alt=L['rooms'][k]['alts'][0],link=link(mode,ROOMS[k]['slug'])) for k in ROOMS]
+            rooms=[dict(name=L['rooms'][k]['name'],short=L['rooms'][k]['short'],card=L['rooms'][k]['card'],price=L['ui']['price'].format(price(l,k)),img=ROOMS[k]['gallery'][0],alt=L['rooms'][k]['alts'][0],link=link(mode,ROOMS[k]['slug'])) for k in ROOMS]
             offers=[dict(name=L['offers'][k]['name'],short=L['offers'][k]['short'],img=OFFERS[k]['gallery'][0],alt=L['offers'][k]['alts'][0],link=link(mode,OFFERS[k]['slug'])) for k in OFFERS]
             canon=url(slug,folder)
             ctx=dict(L=L,rel=rel,home=home,hp=hp,alternates=alts,xdefault=url(slug,''),canon=canon,noindex=not INDEX,
                      font_extra=FONTX.get(l,''),rooms=rooms,offers=offers,is_home=kind=='home',**SN)
             hotel={'@type':'Hotel','@id':BASE+'/#hotel','name':'Hati Padi Cottages','url':BASE+'/',
-                   'telephone':'+62 852 3842 4055','priceRange':'$$',
+                   'telephone':'+62 852 3842 4055','priceRange':'IDR 550,000–1,500,000',
                    'address':{'@type':'PostalAddress','streetAddress':'Jl. Raya Kelusa No. 18','addressLocality':'Payangan','addressRegion':'Bali','postalCode':'80572','addressCountry':'ID'},
                    'geo':{'@type':'GeoCoordinates','latitude':-8.4503247,'longitude':115.2522687}}
             if kind=='home':
@@ -98,7 +102,7 @@ def build(mode,out):
                 else:
                     lds.append({'@context':'https://schema.org','@type':'WebPage','name':T['title'],'description':T['meta'],'url':canon,'inLanguage':L['hreflang'],
                         'primaryImageOfPage':img_abs(S['gallery'][0]),'about':hotel})
-                ctx.update(C=C,item=item,others=others,kind=kind,U=U,title=f"{T['title']} | {L['meta']['suffix']}",desc=T['meta'],og_type='website',
+                ctx.update(C=C,item=item,others=others,kind=kind,U=U,rprice=(L['ui']['price'].format(price(l,key)) if kind=='room' else ''),title=f"{T['title']} | {L['meta']['suffix']}",desc=T['meta'],og_type='website',
                            og_image=img_abs(S['gallery'][0]),og_alt=T['alts'][0],lcp=S['gallery'][0],ldjson=[ld(x) for x in lds],
                            css=CSS_BASE+CSS_DET+CSS_TB,body_class='ready rpage',nav_class='solid')
                 tpl='detail.html'

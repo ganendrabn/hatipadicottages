@@ -23,7 +23,7 @@
 <section class="band stay" id="stay"><div class="wrap">
   <h2>{{ H.stay_h }}</h2>
   <p class="lede">{{ H.stay_lede }}</p>
-  <div class="rooms" id="rooms">{% for r in rooms %}<article class="room"><a href="{{ r.link }}" class="rimg"><img src="{{ rel }}images/{{ r.img }}.jpg" alt="{{ r.alt }}" loading="lazy"></a><h3>{{ r.name }}</h3><p>{{ r.short }}</p><ul>{% for x in r.card %}<li>{{ x }}</li>{% endfor %}</ul><a class="btn ghost" href="{{ r.link }}">{{ L.ui.view_room }}</a> <a class="tlink" href="#book" data-room="{{ r.name }}">{{ L.ui.ask_dates }}</a></article>{% endfor %}</div>
+  <div class="rooms" id="rooms">{% for r in rooms %}<article class="room"><a href="{{ r.link }}" class="rimg"><img src="{{ rel }}images/{{ r.img }}.jpg" alt="{{ r.alt }}" loading="lazy"></a><h3>{{ r.name }}</h3><p class="rprice">{{ r.price }}</p><p>{{ r.short }}</p><ul>{% for x in r.card %}<li>{{ x }}</li>{% endfor %}</ul><a class="btn ghost" href="{{ r.link }}">{{ L.ui.view_room }}</a> <a class="tlink" href="#book" data-room="{{ r.name }}">{{ L.ui.ask_dates }}</a></article>{% endfor %}</div>
   <p class="note" style="margin-top:18px">{{ H.stay_note }}</p>
 </div></section>
 

@@ -22,6 +22,7 @@
   </article>
   <aside class="rbook" id="book">
    <h2>{{ L.form.detail_h }}</h2>
+   {% if rprice %}<div class="bprice"><b>{{ rprice }}</b><span>{{ U.best_rate }}</span><small>{{ U.indicative }}</small></div>{% endif %}
    <p class="lede">{{ L.form.detail_lede }}</p>
    <form id="f">
     <label>{{ L.form.ci }}<input type="date" id="ci"></label>

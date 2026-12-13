@@ -1,5 +1,6 @@
-import json,sys
-en=json.load(open(''+__import__('os').path.dirname(__file__)+'/content/en.json'))
+import json,sys,os
+D=os.path.dirname(os.path.abspath(__file__))
+en=json.load(open(D+'/content/en.json'))
 def cmp(a,b,p=''):
     bad=0
     if type(a)!=type(b): print('TYPE',p);return 1
@@ -12,4 +13,4 @@ def cmp(a,b,p=''):
         for i,(x,y) in enumerate(zip(a,b)): bad+=cmp(x,y,f'{p}[{i}]')
     return bad
 for l in sys.argv[1:]:
-    d=json.load(open(f''+__import__('os').path.dirname(__file__)+'/content/{l}.json'));print(l,'problems:',cmp(en,d))
+    d=json.load(open(f'{D}/content/{l}.json'));print(l,'problems:',cmp(en,d))
