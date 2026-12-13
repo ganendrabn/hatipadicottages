@@ -424,5 +424,6 @@ const build=()=>{const n=$('ci').value&&$('co').value?Math.round((parse($('co').
 $('ci').addEventListener('change',()=>{if($('co').value<=$('ci').value){const d=parse($('ci').value);$('co').value=ymd(new Date(d.getFullYear(),d.getMonth(),d.getDate()+2))}build()});
 build();}
 </script>
+<script src="i18n.js" defer></script>
 </body>
 </html>
